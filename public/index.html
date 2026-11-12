@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EBG_IMPORTS | Perfumes importados e árabes originais</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Outfit:wght@300;400;500;600&family=Pinyon+Script&family=Josefin+Sans:wght@300&family=Bebas+Neue&family=Fredoka:wght@600&family=Cinzel:wght@700&family=Marcellus&family=Abril+Fatface&family=Rozha+One&family=Bodoni+Moda:wght@700&family=Michroma&family=Orbitron:wght@700&family=Archivo+Black&family=Cinzel+Decorative:wght@700&family=Forum&family=Oswald:wght@600&family=Metamorphous&family=DM+Serif+Display&family=Jost:wght@500&family=Tenor+Sans&family=Saira+Stencil+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="topo">
+      <a class="marca" href="#inicio" aria-label="EBG_IMPORTS, início">
+        <img src="img/logo.png" alt="Logotipo EBG_IMPORTS"><span>EBG_IMPORTS</span>
+      </a>
+      <div class="acoes"><a class="ig js-ig" href="#" aria-label="Instagram da EBG_IMPORTS"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a class="btn js-wa" href="#oferta" style="padding:10px 18px;font-size:.92rem">WhatsApp</a></div>
+    </div>
+    <nav aria-label="Seções">
+      <a href="#inicio">Início</a><a href="#importados">Importados</a><a href="#arabes">Árabes</a><a href="#compras">Compras<span id="nb"></span></a><a href="#como">Como funciona</a><a href="#oferta">Oferta e garantia</a><a href="#duvidas">Dúvidas</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ABA 1: INÍCIO -->
+<section class="aba trelica" id="inicio">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <h1>O perfume importado que você quer, com procedência que você pode confiar.</h1>
+        <p class="lead">Fragrâncias árabes e importadas originais, selecionadas pela EBG_IMPORTS e entregues no Brasil com atendimento direto no WhatsApp.</p>
+        <div class="cta-linha"><a class="btn" href="#importados">Ver os perfumes</a><a class="btn vazado" href="#compras">Comprar agora</a></div>
+      </div>
+      <div class="selo" aria-hidden="true"><div class="losango"></div><div class="fita">EBG_IMPORTS</div></div>
+    </div>
+  </div>
+  <!-- Números ilustrativos: troque pelos seus -->
+  <div class="prova"><div class="wrap">
+    <div><b>+500</b><span>clientes atendidos</span></div><div><b>100%</b><span>produtos originais</span></div>
+    <div><b>5 anos</b><span>no mercado de importados</span></div><div><b>4,9/5</b><span>avaliação dos clientes</span></div>
+  </div></div>
+  <div class="wrap" style="margin-top:60px">
+    <h2>Você escolhe com segurança e usa com orgulho</h2>
+    <div class="grade">
+      <div class="cartao"><h3>Fixação que dura o dia</h3><p>Fragrâncias árabes são conhecidas por projeção e longa duração. Você sai de manhã e ainda sente o perfume à noite.</p></div>
+      <div class="cartao"><h3>Originalidade garantida</h3><p>Nada de cópia ou perfume duvidoso. Você recebe o produto lacrado, com procedência.</p></div>
+      <div class="cartao"><h3>Assinatura própria</h3><p>Aromas que quase ninguém usa na sua cidade. Você deixa de ser mais um com o perfume de vitrine.</p></div>
+      <div class="cartao"><h3>Atendimento de gente real</h3><p>Conte o que você gosta e receba indicação personalizada pelo WhatsApp.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABA 2: IMPORTADOS (lista IMPORTADOS no script). Para a aba Árabes: copie esta seção, troque o id e chame carrossel() -->
+<section class="aba" id="importados" hidden>
+  <div class="wrap">
+    <h2>Perfumes importados</h2>
+    <p class="mut">Marcas famosas, originais e lacradas. Deslize para conhecer cada um.</p>
+    <div class="car" id="car-importados"></div>
+  </div>
+</section>
+
+<!-- ABA: ÁRABES (lista ARABES no script) -->
+<section class="aba" id="arabes" hidden>
+  <div class="wrap">
+    <h2>Perfumes árabes</h2>
+    <p class="mut">Fragrâncias árabes originais e lacradas, com a sofisticação que você procura. Deslize para conhecer cada uma.</p>
+    <div class="car" id="car-arabes"></div>
+  </div>
+</section>
+
+<!-- ABA: COMPRAS (carrinho). Preços e link de pagamento: veja PRECOS e LINK_PAGAMENTO no script -->
+<section class="aba" id="compras" hidden>
+  <div class="wrap">
+    <h2>Monte seu pedido</h2>
+    <p class="mut">Escolha os perfumes, revise o carrinho e finalize. O pagamento é por Pix ou cartão, em link seguro.</p>
+    <div class="loja">
+      <div>
+        <div class="filtros"><button type="button" data-f="t" aria-pressed="true">Todos</button><button type="button" data-f="i" aria-pressed="false">Importados</button><button type="button" data-f="a" aria-pressed="false">Árabes</button></div>
+        <div class="prods" id="prods"></div>
+      </div>
+      <aside class="carrinho" id="carrinho" aria-live="polite"></aside>
+    </div>
+  </div>
+</section>
+
+<!-- ABA 3: COMO FUNCIONA -->
+<section class="aba" id="como" hidden>
+  <div class="wrap">
+    <h2>Do primeiro contato ao perfume na sua mão</h2>
+    <div class="passos">
+      <div class="passo"><div><h3>Chame no WhatsApp</h3><p>Conte o tipo de aroma que você prefere: doce, amadeirado, fresco, intenso.</p></div></div>
+      <div class="passo"><div><h3>Receba a indicação</h3><p>Mostramos as opções disponíveis, com preço e notas de cada fragrância.</p></div></div>
+      <div class="passo"><div><h3>Faça o pedido</h3><p>Escolha, confirme o pagamento e informe o endereço de entrega.</p></div></div>
+      <div class="passo"><div><h3>Receba em casa</h3><p>Seu perfume chega lacrado e bem embalado, com código de rastreio.</p></div></div>
+    </div>
+    <h2 style="margin-top:60px">Veja se a EBG_IMPORTS é para você</h2>
+    <div class="duas">
+      <div class="sim"><h3>É para você se</h3><ul><li>Quer um perfume marcante e que fixe de verdade.</li><li>Gosta de fragrâncias árabes e importadas.</li><li>Prefere comprar de quem responde e dá suporte.</li><li>Quer presentear com algo sofisticado.</li></ul></div>
+      <div class="nao"><h3>Não é para você se</h3><ul><li>Procura imitação ou perfume “similar” barato.</li><li>Precisa receber em poucas horas.</li><li>Não quer conversar antes de comprar.</li></ul></div>
+    </div>
+    <h2>Quem já comprou conta como foi</h2>
+    <div class="grade">
+      <blockquote class="dep"><p>“Chegou lacrado e fixa o dia inteiro. Já recebi vários elogios.”</p><cite>Cliente exemplo 1</cite></blockquote>
+      <blockquote class="dep"><p>“Me ajudaram a escolher pelo WhatsApp e acertaram no meu gosto.”</p><cite>Cliente exemplo 2</cite></blockquote>
+      <blockquote class="dep"><p>“Comprei de presente e a embalagem estava impecável.”</p><cite>Cliente exemplo 3</cite></blockquote>
+    </div>
+    <p class="aviso">Depoimentos de exemplo. Substitua pelos reais antes de publicar.</p>
+  </div>
+</section>
+
+<!-- ABA 4: OFERTA E GARANTIA -->
+<section class="aba" id="oferta" hidden>
+  <div class="wrap">
+    <div class="caixa">
+      <h2>Seu perfume importado original</h2>
+      <p class="mut" style="margin-inline:auto">Fragrâncias árabes e importadas lacradas</p>
+      <div class="preco">A partir de R$ 199</div><!-- PREÇO: ajuste -->
+      <ul><li>Produto 100% original e lacrado</li><li>Indicação personalizada pelo WhatsApp</li><li>Envio para todo o Brasil com rastreio</li><li>Suporte antes e depois da compra</li></ul>
+      <a class="btn" href="#compras">Escolher meus perfumes</a><a class="btn vazado js-wa" href="#oferta">Tirar dúvidas no WhatsApp</a>
+    </div>
+    <div class="garantia"><div class="d">7d</div><p><b>Garantia de 7 dias.</b> Se o produto chegar com defeito ou diferente do combinado, você pede a troca ou o reembolso. (Ajuste ao prazo que você oferece.)</p></div>
+  </div>
+</section>
+
+<!-- ABA 5: DÚVIDAS -->
+<section class="aba" id="duvidas" hidden>
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Os perfumes são originais?</summary><p>Sim. Trabalhamos apenas com produtos originais e lacrados. Se tiver dúvida sobre algum item, pergunte antes de comprar.</p></details>
+    <details><summary>Quanto tempo leva a entrega?</summary><p>Depende da sua região e do estoque. Informamos a previsão antes de você fechar o pedido.</p></details>
+    <details><summary>E se eu não gostar do aroma?</summary><p>Por isso indicamos pelo seu gosto antes da compra. Se houver problema com o produto, vale a garantia de 7 dias.</p></details>
+    <details><summary>Quais formas de pagamento?</summary><p>Pix e cartão. Combine os detalhes no WhatsApp. (Ajuste ao que você aceita.)</p></details>
+    <details><summary>Posso comprar para presente?</summary><p>Pode. Avise no pedido e cuidamos para que chegue bem embalado.</p></details>
+    <div class="final trelica"><h2>Encontre a fragrância que vai ser sua assinatura</h2><p class="mut">Fale com a gente e receba a indicação certa para o seu estilo.</p><a class="btn js-wa" href="#oferta" style="margin:12px 6px 0">Falar com a EBG_IMPORTS</a><a class="btn vazado js-ig" href="#" style="margin:12px 6px 0">Instagram</a></div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><a class="js-ig" href="#" style="color:var(--ouro)">Instagram @ebg_imports</a> · © 2026 EBG_IMPORTS. Todos os direitos reservados.</div></footer>
+<div class="modal" id="atend" hidden role="dialog" aria-modal="true" aria-labelledby="atit"><div class="mbox"><button type="button" class="x" id="fx" aria-label="Fechar">×</button><h3 id="atit">Com quem você quer falar?</h3><p class="mut" style="margin-inline:auto">Escolha quem vai te atender no WhatsApp.</p><div id="atops"></div></div></div>
+<a class="fab btn" id="fab" href="#compras" hidden></a>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

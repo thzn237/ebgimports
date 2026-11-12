@@ -1,0 +1,7 @@
+{
+  "name": "ebg-imports",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site da EBG_IMPORTS com carrinho e pagamento Mercado Pago (Netlify)",
+  "scripts": { "dev": "netlify dev" }
+}
