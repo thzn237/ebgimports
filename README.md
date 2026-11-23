@@ -35,4 +35,4 @@ O projeto busca proporcionar uma experiência simples e agradável ao usuário, 
 
 <!-- Adicione aqui um screenshot do site -->
 
-![Preview EBG Imports](./assets/preview.png)
+
