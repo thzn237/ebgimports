@@ -1553,17 +1553,6 @@ function tratarClique(evento) {
     fecharProduto();
     return;
   }
-}
-  const fecharProdutoBotao =
-    evento.target.closest("#produto-modal-fechar");
-
-{
-  const fecharProdutoBotao = evento.target.closest("#produto-modal-fechar");
-
-  if (fecharProdutoBotao || evento.target === elementos.produtoModal) {
-    fecharProduto();
-    return;
-  }
 
   if (evento.target.closest("#produto-modal-carrinho")) {
     fecharProduto({ restaurarFoco: false });
@@ -1573,28 +1562,38 @@ function tratarClique(evento) {
   const adicionar = evento.target.closest(".js-add");
 
   if (adicionar) {
-    const id = adicionar.dataset.produto || adicionar.dataset.k;
+    const id =
+      adicionar.dataset.produto ||
+      adicionar.dataset.k;
+
     adicionarAoCarrinho(id);
 
     if (adicionar.id === "produto-modal-add") {
       adicionar.textContent = "✓ Adicionado";
+
       window.setTimeout(() => {
         if (adicionar.isConnected) {
           adicionar.textContent = "Adicionar ao carrinho";
         }
       }, 1200);
     }
+
     return;
   }
 
-  const detalhes = evento.target.closest("[data-detalhes]");
+  const detalhes =
+    evento.target.closest("[data-detalhes]");
 
   if (detalhes) {
-    abrirProduto(detalhes.dataset.detalhes, detalhes);
+    abrirProduto(
+      detalhes.dataset.detalhes,
+      detalhes
+    );
     return;
   }
 
-  const quantidade = evento.target.closest("[data-quantidade]");
+  const quantidade =
+    evento.target.closest("[data-quantidade]");
 
   if (quantidade) {
     alterarQuantidade(
@@ -1604,25 +1603,32 @@ function tratarClique(evento) {
     return;
   }
 
-  const filtro = evento.target.closest("[data-f]");
+  const filtro =
+    evento.target.closest("[data-f]");
 
   if (filtro) {
     filtroAtual =
       filtro.dataset.f === "i"
         ? "importado"
         : filtro.dataset.f === "a"
-          ? "arabe"
-          : "todos";
+        ? "arabe"
+        : "todos";
 
-    document.querySelectorAll("[data-f]").forEach(botao => {
-      botao.setAttribute("aria-pressed", String(botao === filtro));
-    });
+    document
+      .querySelectorAll("[data-f]")
+      .forEach(botao => {
+        botao.setAttribute(
+          "aria-pressed",
+          String(botao === filtro)
+        );
+      });
 
     renderizarProdutos();
     return;
   }
 
-  const whatsapp = evento.target.closest(".js-wa");
+  const whatsapp =
+    evento.target.closest(".js-wa");
 
   if (whatsapp) {
     evento.preventDefault();
@@ -1630,41 +1636,42 @@ function tratarClique(evento) {
     return;
   }
 
-
-if (evento.target.closest("#copiar-pix")) {
-  const campoCodigo = document.getElementById("codigo-pix");
-  const codigo = campoCodigo?.value || "";
-
-  if (!codigo) {
-    mostrarToast("Código Pix indisponível");
-    return;
-  }
-
-  navigator.clipboard
-    .writeText(codigo)
-    .then(() => {
-      mostrarToast("Código Pix copiado");
-    })
-    .catch(() => {
-      campoCodigo?.select();
-      document.execCommand("copy");
-      mostrarToast("Código Pix copiado");
-    });
-
-  return;
-}
-
-if (evento.target.closest("#voltar-carrinho")) {
-  pedidoFinalizado = null;
-  renderizarCarrinho();
-  return;
-}
-
   if (
     evento.target === elementos.modalAtendente ||
     evento.target.closest("#fx")
   ) {
     fecharModalAtendente();
+    return;
+  }
+
+  if (evento.target.closest("#copiar-pix")) {
+    const campoCodigo =
+      document.getElementById("codigo-pix");
+
+    const codigo = campoCodigo?.value || "";
+
+    if (!codigo) {
+      mostrarToast("Código Pix indisponível");
+      return;
+    }
+
+    navigator.clipboard
+      .writeText(codigo)
+      .then(() => {
+        mostrarToast("Código Pix copiado");
+      })
+      .catch(() => {
+        campoCodigo?.select();
+        document.execCommand("copy");
+        mostrarToast("Código Pix copiado");
+      });
+
+    return;
+  }
+
+  if (evento.target.closest("#voltar-carrinho")) {
+    pedidoFinalizado = null;
+    renderizarCarrinho();
     return;
   }
 
@@ -1675,6 +1682,7 @@ if (evento.target.closest("#voltar-carrinho")) {
 
   if (evento.target.closest("#novo-pedido")) {
     limparCarrinho();
+    return;
   }
 }
 
