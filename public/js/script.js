@@ -1533,7 +1533,23 @@ async function carregarPrecosServidor() {
    16. EVENTOS
 ========================================================= */
 
-function tratarClique(evento) {
+function tratarClique(evento) 
+
+{
+
+  const botaoPix = evento.target.closest("#pagar-pix");
+
+  if (botaoPix) {
+    evento.preventDefault();
+    console.log("BOTÃO PIX ACIONADO");
+    gerarPagamentoPix();
+    return;
+  }
+
+  const fecharProdutoBotao =
+    evento.target.closest("#produto-modal-fechar");
+
+{
   const fecharProdutoBotao = evento.target.closest("#produto-modal-fechar");
 
   if (fecharProdutoBotao || evento.target === elementos.produtoModal) {
@@ -1605,6 +1621,36 @@ function tratarClique(evento) {
     abrirModalAtendente(whatsapp);
     return;
   }
+
+
+if (evento.target.closest("#copiar-pix")) {
+  const campoCodigo = document.getElementById("codigo-pix");
+  const codigo = campoCodigo?.value || "";
+
+  if (!codigo) {
+    mostrarToast("Código Pix indisponível");
+    return;
+  }
+
+  navigator.clipboard
+    .writeText(codigo)
+    .then(() => {
+      mostrarToast("Código Pix copiado");
+    })
+    .catch(() => {
+      campoCodigo?.select();
+      document.execCommand("copy");
+      mostrarToast("Código Pix copiado");
+    });
+
+  return;
+}
+
+if (evento.target.closest("#voltar-carrinho")) {
+  pedidoFinalizado = null;
+  renderizarCarrinho();
+  return;
+}
 
   if (
     evento.target === elementos.modalAtendente ||
