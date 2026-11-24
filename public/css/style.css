@@ -963,3 +963,99 @@ nav a span {
   }
 
 }
+
+/* ===== Carrinho no topo ===== */
+
+.carrinho-topo {
+  position: relative;
+  width: 42px;
+  height: 42px;
+
+  display: grid;
+  place-items: center;
+
+  color: var(--ouro);
+  border: 2px solid var(--ouro);
+  border-radius: 50%;
+
+  text-decoration: none;
+
+  transition:
+    background .2s,
+    color .2s,
+    transform .2s;
+}
+
+.carrinho-topo:hover {
+  background: var(--ouro);
+  color: #14180a;
+  transform: translateY(-1px);
+}
+
+.carrinho-topo svg {
+  width: 22px;
+  height: 22px;
+}
+
+
+/* Contador */
+
+.carrinho-contador {
+  position: absolute;
+
+  top: -7px;
+  right: -7px;
+
+  min-width: 20px;
+  height: 20px;
+
+  padding: 0 5px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--rubi);
+  color: #fff;
+
+  border: 2px solid var(--noite);
+  border-radius: 999px;
+
+  font-size: .7rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+
+/* Esconde o contador quando não há produtos */
+
+.carrinho-contador:empty {
+  display: none;
+}
+
+
+/* Ajuste mobile */
+
+@media (max-width: 520px) {
+
+  .acoes {
+    gap: 7px;
+  }
+
+  .acoes .btn.js-wa {
+    padding: 9px 12px !important;
+    font-size: .82rem !important;
+  }
+
+  .ig,
+  .carrinho-topo {
+    width: 38px;
+    height: 38px;
+  }
+
+  .ig svg,
+  .carrinho-topo svg {
+    width: 20px;
+    height: 20px;
+  }
+}
