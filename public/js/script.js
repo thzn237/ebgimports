@@ -1018,14 +1018,19 @@ async function finalizarPedido() {
     }
 
     window.location.assign(respostaCheckout.url);
-  } catch {
-    pedidoFinalizado = null;
-    renderizarCarrinho();
-    mostrarToast(
-      "Pagamento automático indisponível. Vamos finalizar pelo WhatsApp."
-    );
-    finalizarPeloWhatsApp();
-  }
+  } catch (erro) {
+
+  console.error("ERRO CHECKOUT MERCADO PAGO:", erro);
+
+  pedidoFinalizado = null;
+
+  renderizarCarrinho();
+
+  mostrarToast(
+    "Erro ao iniciar pagamento. Veja o console."
+  );
+
+}
 }
 
 /* =========================================================
