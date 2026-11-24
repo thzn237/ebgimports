@@ -805,3 +805,161 @@ nav a span {
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ===== Modal de detalhes do produto ===== */
+
+.produto-modal {
+  overflow-y: auto;
+}
+
+.produto-modal-box {
+  position: relative;
+  width: min(900px, 95vw);
+  max-height: 90vh;
+  overflow-y: auto;
+
+  background: var(--marinho);
+  border: 2px solid var(--ouro);
+
+  padding: 34px;
+
+  box-shadow:
+    0 25px 70px rgba(0,0,0,.65),
+    0 0 0 1px rgba(242,194,48,.08);
+}
+
+.produto-modal-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, .9fr) 1.1fr;
+  gap: 38px;
+  align-items: center;
+}
+
+.produto-modal-foto {
+  background: #fff;
+  overflow: hidden;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+}
+
+.produto-modal-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.produto-modal-info h2 {
+  max-width: none;
+  margin-bottom: 8px;
+}
+
+.produto-modal-preco {
+  margin: 22px 0;
+
+  color: var(--ouro);
+
+  font-family: var(--titulo);
+  font-size: clamp(1.7rem, 4vw, 2.3rem);
+  font-weight: 700;
+}
+
+.produto-modal-acoes {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+.produto-modal-acoes .btn {
+  flex: 1;
+  min-width: 190px;
+}
+
+.produto-modal-fechar {
+  position: absolute;
+
+  top: 10px;
+  right: 15px;
+
+  z-index: 2;
+
+  border: 0;
+  background: transparent;
+
+  color: var(--neblina);
+
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.produto-modal-fechar:hover {
+  color: var(--ouro);
+}
+
+
+/* ===== Botão Ver detalhes ===== */
+
+.prod .ver-detalhes {
+  margin-top: 6px;
+
+  background: transparent;
+  color: var(--gelo);
+
+  border: 1px solid var(--aco);
+
+  padding: 9px 10px;
+
+  border-radius: 4px;
+
+  cursor: pointer;
+
+  font-family: var(--texto);
+  font-size: .9rem;
+
+  transition:
+    border-color .2s,
+    color .2s;
+}
+
+.prod .ver-detalhes:hover {
+  border-color: var(--ouro);
+  color: var(--ouro);
+}
+
+
+/* ===== Mobile ===== */
+
+@media (max-width: 700px) {
+
+  .produto-modal {
+    padding: 12px;
+    align-items: end;
+  }
+
+  .produto-modal-box {
+    width: 100%;
+    max-height: 92vh;
+    padding: 42px 20px 24px;
+  }
+
+  .produto-modal-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .produto-modal-foto {
+    max-width: 330px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .produto-modal-acoes {
+    flex-direction: column;
+  }
+
+  .produto-modal-acoes .btn {
+    width: 100%;
+  }
+
+}

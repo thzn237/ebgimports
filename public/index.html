@@ -36,11 +36,18 @@
       <div class="selo" aria-hidden="true"><div class="losango"></div><div class="fita">EBG_IMPORTS</div></div>
     </div>
   </div>
-  <!-- Números ilustrativos: troque pelos seus -->
-  <div class="prova"><div class="wrap">
-    <div><b>+500</b><span>clientes atendidos</span></div><div><b>100%</b><span>produtos originais</span></div>
-    <div><b>5 anos</b><span>no mercado de importados</span></div><div><b>4,9/5</b><span>avaliação dos clientes</span></div>
-  </div></div>
+
+  
+  <div class="prova">
+  <div class="wrap">
+    <div><b>100%</b><span>produtos originais</span></div>
+    <div><b>Brasil</b><span>envios para todo o país</span></div>
+    <div><b>WhatsApp</b><span>atendimento personalizado</span></div>
+    <div><b>Importados</b><span>e fragrâncias árabes</span></div>
+  </div>
+</div>
+
+
   <div class="wrap" style="margin-top:60px">
     <h2>Você escolhe com segurança e usa com orgulho</h2>
     <div class="grade">
@@ -141,6 +148,67 @@
 <div class="modal" id="atend" hidden role="dialog" aria-modal="true" aria-labelledby="atit"><div class="mbox"><button type="button" class="x" id="fx" aria-label="Fechar">×</button><h3 id="atit">Com quem você quer falar?</h3><p class="mut" style="margin-inline:auto">Escolha quem vai te atender no WhatsApp.</p><div id="atops"></div></div></div>
 <a class="fab btn" id="fab" href="#compras" hidden></a>
 <div class="toast" id="toast" role="status"></div>
+
+<!-- MODAL: detalhes do perfume -->
+<div
+  class="modal produto-modal"
+  id="produto-modal"
+  hidden
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="produto-modal-nome"
+>
+  <div class="produto-modal-box">
+
+    <button
+      type="button"
+      class="x produto-modal-fechar"
+      id="produto-modal-fechar"
+      aria-label="Fechar detalhes do produto"
+    >
+      ×
+    </button>
+
+    <div class="produto-modal-grid">
+
+      <div class="produto-modal-foto">
+        <img id="produto-modal-img" src="" alt="">
+      </div>
+
+      <div class="produto-modal-info">
+
+        <p class="mrc" id="produto-modal-marca"></p>
+
+        <h2 id="produto-modal-nome"></h2>
+
+        <p class="sub" id="produto-modal-sub"></p>
+
+        <p id="produto-modal-desc"></p>
+
+        <div class="produto-modal-preco" id="produto-modal-preco"></div>
+
+        <div class="produto-modal-acoes">
+
+          <button
+            type="button"
+            class="btn"
+            id="produto-modal-add"
+          >
+            Adicionar ao carrinho
+          </button>
+
+          <a class="btn vazado" href="#compras" id="produto-modal-carrinho">
+            Ver carrinho
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</div>
 
 <script src="js/script.js"></script>
 </body>
