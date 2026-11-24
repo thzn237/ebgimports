@@ -1533,10 +1533,7 @@ async function carregarPrecosServidor() {
    16. EVENTOS
 ========================================================= */
 
-function tratarClique(evento) 
-
-{
-
+function tratarClique(evento) {
   const botaoPix = evento.target.closest("#pagar-pix");
 
   if (botaoPix) {
@@ -1546,6 +1543,17 @@ function tratarClique(evento)
     return;
   }
 
+  const fecharProdutoBotao =
+    evento.target.closest("#produto-modal-fechar");
+
+  if (
+    fecharProdutoBotao ||
+    evento.target === elementos.produtoModal
+  ) {
+    fecharProduto();
+    return;
+  }
+}
   const fecharProdutoBotao =
     evento.target.closest("#produto-modal-fechar");
 
