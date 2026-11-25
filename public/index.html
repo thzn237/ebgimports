@@ -26,6 +26,12 @@
     rel="stylesheet"
     href="css/style.css"
   >
+
+  <!-- Melhorias de experiência, animações e carrinho mobile -->
+  <link
+    rel="stylesheet"
+    href="css/enhancements.css"
+  >
 </head>
 
 <body>
@@ -778,6 +784,84 @@
     </div>
   </div>
 
+
+  <!-- CARRINHO MOBILE: acesso rápido sem rolar até o fim -->
+
+  <div
+    class="mobile-cart-overlay"
+    id="mobile-cart-overlay"
+    aria-hidden="true"
+  ></div>
+
+  <section
+    class="mobile-cart-drawer"
+    id="mobile-cart-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="mobile-cart-title"
+    aria-hidden="true"
+  >
+    <div class="mobile-cart-handle" aria-hidden="true"></div>
+
+    <div class="mobile-cart-head">
+      <div>
+        <span class="mobile-cart-eyebrow">Seu pedido</span>
+        <h2 id="mobile-cart-title">Carrinho</h2>
+      </div>
+
+      <button
+        type="button"
+        class="mobile-cart-close"
+        id="mobile-cart-close"
+        aria-label="Fechar carrinho"
+      >
+        ×
+      </button>
+    </div>
+
+    <div
+      class="mobile-cart-content"
+      id="mobile-cart-content"
+    ></div>
+  </section>
+
+  <div
+    class="mobile-cart-dock"
+    id="mobile-cart-dock"
+    hidden
+  >
+    <button
+      type="button"
+      class="mobile-cart-trigger"
+      id="mobile-cart-trigger"
+      aria-controls="mobile-cart-drawer"
+      aria-expanded="false"
+    >
+      <span class="mobile-cart-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 3h2l2.2 10.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L20.5 7H6.1"/>
+          <circle cx="9" cy="20" r="1.2"/>
+          <circle cx="18" cy="20" r="1.2"/>
+        </svg>
+        <span class="mobile-cart-badge" id="mobile-cart-count">0</span>
+      </span>
+
+      <span class="mobile-cart-copy">
+        <strong>Ver carrinho</strong>
+        <small id="mobile-cart-total">Seu pedido</small>
+      </span>
+    </button>
+
+    <button
+      type="button"
+      class="mobile-cart-checkout"
+      id="mobile-cart-checkout"
+    >
+      Finalizar
+    </button>
+  </div>
+
   <script src="js/script.js"></script>
+  <script src="js/enhancements.js"></script>
 </body>
 </html>
