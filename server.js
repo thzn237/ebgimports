@@ -10,11 +10,10 @@ import { randomUUID } from "node:crypto";
    Servidor Node.js para Hostinger
 
    Rotas disponíveis:
+   GET  /api/health
    GET  /api/precos
    GET  /api/checkout
    POST /api/checkout
-   POST /api/pix
-   GET  /api/health
 
    Variáveis obrigatórias:
    MP_ACCESS_TOKEN
@@ -47,6 +46,7 @@ const TIMEOUT_MERCADO_PAGO_MS = 15_000;
    CATÁLOGO OFICIAL DO BACKEND
 
    O preço sempre é obtido no servidor.
+
    O navegador envia apenas:
    {
      "k": "Marca|Produto",
@@ -188,6 +188,13 @@ const CATALOGO = Object.freeze({
 
 app.disable("x-powered-by");
 
+/*
+ * A Hostinger encaminha as requisições ao Express por proxy.
+ * Isto permite que o Express reconheça corretamente HTTPS,
+ * domínio e protocolo original.
+ */
+app.set("trust proxy", 1);
+
 app.use(
   express.json({
     limit: "30kb",
@@ -196,11 +203,21 @@ app.use(
 );
 
 app.use((request, response, next) => {
-  response.setHeader("X-Content-Type-Options", "nosniff");
-  response.setHeader("Referrer-Policy", "strict-origin-when-cross-origin");
+  response.setHeader(
+    "X-Content-Type-Options",
+    "nosniff"
+  );
+
+  response.setHeader(
+    "Referrer-Policy",
+    "strict-origin-when-cross-origin"
+  );
 
   if (request.path.startsWith("/api/")) {
-    response.setHeader("Cache-Control", "no-store");
+    response.setHeader(
+      "Cache-Control",
+      "no-store"
+    );
   }
 
   next();
@@ -228,37 +245,38 @@ function valorEmReais(valor) {
 
 function precosParaFrontend() {
   return Object.fromEntries(
-    Object.entries(CATALOGO).map(([id, produto]) => [
-      id,
-      produto.preco
-    ])
+    Object.entries(CATALOGO).map(
+      ([id, produto]) => [
+        id,
+        produto.preco
+      ]
+    )
   );
 }
 
-function validarEmail(email) {
-  const emailNormalizado = textoSeguro(email, 254).toLowerCase();
-
-  if (!emailNormalizado) {
-    return "";
-  }
-
-  const formatoValido = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-  if (!formatoValido.test(emailNormalizado)) {
-    throw new Error("Informe um e-mail válido.");
-  }
-
-  return emailNormalizado;
+function obterAccessToken() {
+  return textoSeguro(
+    process.env.MP_ACCESS_TOKEN,
+    1000
+  );
 }
 
 function obterSiteUrl(request) {
-  const siteConfigurado = textoSeguro(process.env.SITE_URL, 500);
+  const siteConfigurado = textoSeguro(
+    process.env.SITE_URL,
+    500
+  );
 
   if (siteConfigurado) {
     const url = new URL(siteConfigurado);
 
-    if (url.protocol !== "https:" && url.protocol !== "http:") {
-      throw new Error("SITE_URL precisa usar http ou https.");
+    if (
+      url.protocol !== "https:" &&
+      url.protocol !== "http:"
+    ) {
+      throw new Error(
+        "SITE_URL precisa usar http ou https."
+      );
     }
 
     return url.origin;
@@ -284,13 +302,22 @@ function obterSiteUrl(request) {
     textoSeguro(request.get("host"), 300);
 
   if (!host) {
-    throw new Error("Não foi possível determinar o endereço do site.");
+    throw new Error(
+      "Não foi possível determinar o endereço do site."
+    );
   }
 
-  const url = new URL(`${protocolo}://${host}`);
+  const url = new URL(
+    `${protocolo}://${host}`
+  );
 
-  if (url.protocol !== "https:" && url.protocol !== "http:") {
-    throw new Error("O endereço do site possui protocolo inválido.");
+  if (
+    url.protocol !== "https:" &&
+    url.protocol !== "http:"
+  ) {
+    throw new Error(
+      "O endereço do site possui protocolo inválido."
+    );
   }
 
   return url.origin;
@@ -299,25 +326,44 @@ function obterSiteUrl(request) {
 function urlRetorno(siteUrl, status) {
   const url = new URL("/", siteUrl);
 
-  url.searchParams.set("pagamento", status);
+  url.searchParams.set(
+    "pagamento",
+    status
+  );
 
   return url.toString();
 }
 
 function normalizarItens(itensRecebidos) {
-  if (!Array.isArray(itensRecebidos) || itensRecebidos.length === 0) {
-    throw new Error("O carrinho está vazio.");
+  if (
+    !Array.isArray(itensRecebidos) ||
+    itensRecebidos.length === 0
+  ) {
+    throw new Error(
+      "O carrinho está vazio."
+    );
   }
 
-  if (itensRecebidos.length > LIMITE_TIPOS_DE_PRODUTO) {
-    throw new Error("O carrinho contém produtos demais.");
+  if (
+    itensRecebidos.length >
+    LIMITE_TIPOS_DE_PRODUTO
+  ) {
+    throw new Error(
+      "O carrinho contém produtos demais."
+    );
   }
 
   const quantidadesPorId = new Map();
 
   for (const item of itensRecebidos) {
-    if (!item || typeof item !== "object" || Array.isArray(item)) {
-      throw new Error("Há um item inválido no carrinho.");
+    if (
+      !item ||
+      typeof item !== "object" ||
+      Array.isArray(item)
+    ) {
+      throw new Error(
+        "Há um item inválido no carrinho."
+      );
     }
 
     const id = textoSeguro(item.k, 180);
@@ -325,7 +371,9 @@ function normalizarItens(itensRecebidos) {
 
     if (!Object.hasOwn(CATALOGO, id)) {
       throw new Error(
-        `Produto não encontrado no catálogo: ${id || "sem código"}.`
+        `Produto não encontrado no catálogo: ${
+          id || "sem código"
+        }.`
       );
     }
 
@@ -341,51 +389,72 @@ function normalizarItens(itensRecebidos) {
     }
 
     const quantidadeAcumulada =
-      (quantidadesPorId.get(id) || 0) + quantidade;
+      (quantidadesPorId.get(id) || 0) +
+      quantidade;
 
-    if (quantidadeAcumulada > LIMITE_POR_PRODUTO) {
+    if (
+      quantidadeAcumulada >
+      LIMITE_POR_PRODUTO
+    ) {
       throw new Error(
         `A quantidade total de ${CATALOGO[id].nome} excede ` +
         `o limite de ${LIMITE_POR_PRODUTO}.`
       );
     }
 
-    quantidadesPorId.set(id, quantidadeAcumulada);
+    quantidadesPorId.set(
+      id,
+      quantidadeAcumulada
+    );
   }
 
-  const totalUnidades = [...quantidadesPorId.values()].reduce(
-    (total, quantidade) => total + quantidade,
-    0
-  );
+  const totalUnidades =
+    [...quantidadesPorId.values()].reduce(
+      (total, quantidade) =>
+        total + quantidade,
+      0
+    );
 
-  if (totalUnidades > LIMITE_TOTAL_DE_UNIDADES) {
+  if (
+    totalUnidades >
+    LIMITE_TOTAL_DE_UNIDADES
+  ) {
     throw new Error(
       `O carrinho excede o limite de ` +
       `${LIMITE_TOTAL_DE_UNIDADES} unidades.`
     );
   }
 
-  return [...quantidadesPorId.entries()].map(([id, quantidade]) => {
-    const produto = CATALOGO[id];
+  return [...quantidadesPorId.entries()].map(
+    ([id, quantidade]) => {
+      const produto = CATALOGO[id];
 
-    return {
-      id,
-      nome: produto.nome,
-      marca: produto.marca,
-      quantidade,
-      preco: produto.preco
-    };
-  });
+      return {
+        id,
+        nome: produto.nome,
+        marca: produto.marca,
+        quantidade,
+        preco: produto.preco
+      };
+    }
+  );
 }
 
 function calcularTotal(itens) {
   const total = itens.reduce(
-    (soma, item) => soma + item.preco * item.quantidade,
+    (soma, item) =>
+      soma +
+      item.preco * item.quantidade,
     0
   );
 
-  if (!Number.isFinite(total) || total <= 0) {
-    throw new Error("O valor total do pedido é inválido.");
+  if (
+    !Number.isFinite(total) ||
+    total <= 0
+  ) {
+    throw new Error(
+      "O valor total do pedido é inválido."
+    );
   }
 
   return total;
@@ -393,13 +462,24 @@ function calcularTotal(itens) {
 
 function montarItensMercadoPago(itens) {
   return itens.map((item) => ({
-    title: `${item.marca} ${item.nome}`.slice(0, 256),
-    unit_price: valorEmReais(item.preco),
+    title:
+      `${item.marca} ${item.nome}`.slice(
+        0,
+        256
+      ),
+
+    unit_price: valorEmReais(
+      item.preco
+    ),
+
     quantity: item.quantidade
   }));
 }
 
-function resumirErroMercadoPago(dados, status) {
+function resumirErroMercadoPago(
+  dados,
+  status
+) {
   const causas = Array.isArray(dados?.cause)
     ? dados.cause
         .slice(0, 3)
@@ -428,70 +508,118 @@ function resumirErroMercadoPago(dados, status) {
         .filter(Boolean)
     : [];
 
-  const detalhes = [...causas, ...erros].slice(0, 3);
+  const detalhes = [
+    ...causas,
+    ...erros
+  ].slice(0, 3);
 
   return {
     status,
+
     codigo:
-      textoSeguro(dados?.error || dados?.code, 100) ||
-      undefined,
+      textoSeguro(
+        dados?.error || dados?.code,
+        100
+      ) || undefined,
+
     mensagem:
       textoSeguro(
-        dados?.message || dados?.status_detail,
+        dados?.message ||
+        dados?.status_detail,
         240
-      ) || "O Mercado Pago recusou a criação do pagamento.",
-    causas: detalhes.length ? detalhes : undefined
+      ) ||
+      "O Mercado Pago recusou a criação do pagamento.",
+
+    causas:
+      detalhes.length
+        ? detalhes
+        : undefined
   };
 }
 
-function obterAccessToken() {
-  return textoSeguro(process.env.MP_ACCESS_TOKEN, 1000);
+function erroFoiCausadoPeloCliente(
+  mensagem
+) {
+  const inicios = [
+    "O carrinho",
+    "Carrinho",
+    "Há um item",
+    "Produto não encontrado",
+    "Produto inválido",
+    "Quantidade inválida",
+    "A quantidade total",
+    "O valor total"
+  ];
+
+  return inicios.some((inicio) =>
+    mensagem.startsWith(inicio)
+  );
 }
 
-async function enviarParaMercadoPago(corpo) {
-  const accessToken = obterAccessToken();
+async function enviarParaMercadoPago(
+  corpo
+) {
+  const accessToken =
+    obterAccessToken();
 
   if (!accessToken) {
     const erro = new Error(
       "A variável MP_ACCESS_TOKEN não foi configurada."
     );
 
-    erro.codigoInterno = "MP_ACCESS_TOKEN_AUSENTE";
+    erro.codigoInterno =
+      "MP_ACCESS_TOKEN_AUSENTE";
 
     throw erro;
   }
 
-  const controller = new AbortController();
+  const controller =
+    new AbortController();
 
   const timeout = setTimeout(() => {
     controller.abort();
   }, TIMEOUT_MERCADO_PAGO_MS);
 
   try {
-    const resposta = await fetch(MERCADO_PAGO_ORDERS_URL, {
-      method: "POST",
+    const resposta = await fetch(
+      MERCADO_PAGO_ORDERS_URL,
+      {
+        method: "POST",
 
-      headers: {
-        Accept: "application/json",
-        "Content-Type": "application/json",
-        Authorization: `Bearer ${accessToken}`,
-        "X-Idempotency-Key": randomUUID()
-      },
+        headers: {
+          Accept: "application/json",
 
-      body: JSON.stringify(corpo),
-      signal: controller.signal
-    });
+          "Content-Type":
+            "application/json",
 
-    const textoResposta = await resposta.text();
+          Authorization:
+            `Bearer ${accessToken}`,
+
+          "X-Idempotency-Key":
+            randomUUID()
+        },
+
+        body: JSON.stringify(corpo),
+        signal: controller.signal
+      }
+    );
+
+    const textoResposta =
+      await resposta.text();
 
     let dados = {};
 
     if (textoResposta) {
       try {
-        dados = JSON.parse(textoResposta);
+        dados =
+          JSON.parse(textoResposta);
       } catch {
         dados = {
-          message: textoResposta.slice(0, 500)
+          message:
+            textoResposta.slice(
+              0,
+              500
+            )
         };
       }
     }
@@ -501,10 +629,11 @@ async function enviarParaMercadoPago(corpo) {
         "O Mercado Pago recusou a criação do pagamento."
       );
 
-      erro.mercadoPago = resumirErroMercadoPago(
-        dados,
-        resposta.status
-      );
+      erro.mercadoPago =
+        resumirErroMercadoPago(
+          dados,
+          resposta.status
+        );
 
       throw erro;
     }
@@ -518,361 +647,315 @@ async function enviarParaMercadoPago(corpo) {
   }
 }
 
-function erroFoiCausadoPeloCliente(mensagem) {
-  const inicios = [
-    "O carrinho",
-    "Carrinho",
-    "Há um item",
-    "Produto não encontrado",
-    "Produto inválido",
-    "Quantidade inválida",
-    "A quantidade total",
-    "Informe um e-mail",
-    "O valor total"
-  ];
-
-  return inicios.some((inicio) => mensagem.startsWith(inicio));
-}
-
 /* =========================================================
    HEALTH CHECK
 ========================================================= */
 
-app.get("/api/health", (request, response) => {
-  response.status(200).json({
-    sucesso: true,
-    servico: "EBG Imports",
-    ambiente: process.env.NODE_ENV || "production",
-    mercadoPagoConfigurado: Boolean(obterAccessToken()),
-    data: new Date().toISOString()
-  });
-});
+app.get(
+  "/api/health",
+  (request, response) => {
+    response.status(200).json({
+      sucesso: true,
+      servico: "EBG Imports",
+      ambiente:
+        process.env.NODE_ENV ||
+        "production",
+
+      mercadoPagoConfigurado:
+        Boolean(obterAccessToken()),
+
+      data: new Date().toISOString()
+    });
+  }
+);
 
 /* =========================================================
    PREÇOS
 ========================================================= */
 
-app.get("/api/precos", (request, response) => {
-  response.status(200).json({
-    precos: precosParaFrontend()
-  });
-});
+app.get(
+  "/api/precos",
+  (request, response) => {
+    response.status(200).json({
+      precos: precosParaFrontend()
+    });
+  }
+);
 
 /*
- * Mantém compatibilidade caso o script.js faça GET no mesmo
- * endpoint usado para criar o Checkout Pro.
+ * Mantém compatibilidade com o script.js atual,
+ * que também pode consultar os preços usando
+ * GET /api/checkout.
  */
-app.get("/api/checkout", (request, response) => {
-  response.status(200).json({
-    precos: precosParaFrontend()
-  });
-});
+app.get(
+  "/api/checkout",
+  (request, response) => {
+    response.status(200).json({
+      precos: precosParaFrontend()
+    });
+  }
+);
 
 /* =========================================================
    CHECKOUT PRO
 ========================================================= */
 
-app.post("/api/checkout", async (request, response) => {
-  if (!obterAccessToken()) {
-    console.error(
-      "MP_ACCESS_TOKEN não configurado no servidor."
-    );
-
-    return response.status(503).json({
-      erro: "O checkout ainda não foi configurado no servidor."
-    });
-  }
-
-  try {
-    const corpo = request.body || {};
-    const itens = normalizarItens(corpo.itens);
-    const total = calcularTotal(itens);
-    const siteUrl = obterSiteUrl(request);
-
-    const referencia =
-      `EBG-${Date.now()}-${randomUUID().slice(0, 8)}`;
-
-    const order = {
-      type: "online",
-      processing_mode: "manual",
-      total_amount: valorEmReais(total),
-      external_reference: referencia,
-      description:
-        `Pedido EBG Imports - ${itens.length} produto(s)`,
-      expiration_time: "P1D",
-
-      items: montarItensMercadoPago(itens),
-
-      config: {
-        online: {
-          success_url: urlRetorno(siteUrl, "sucesso"),
-          failure_url: urlRetorno(siteUrl, "falha"),
-          pending_url: urlRetorno(siteUrl, "pendente"),
-          auto_return: "all"
-        }
-      }
-    };
-
-    const resultado = await enviarParaMercadoPago(order);
-    const dados = resultado.dados;
-
-    if (
-      typeof dados.checkout_url !== "string" ||
-      !dados.checkout_url
-    ) {
-      const erro = new Error(
-        "O Mercado Pago criou a order, mas não devolveu checkout_url."
+app.post(
+  "/api/checkout",
+  async (request, response) => {
+    if (!obterAccessToken()) {
+      console.error(
+        "MP_ACCESS_TOKEN não configurado no servidor."
       );
 
-      erro.mercadoPago = {
-        status: resultado.statusHTTP,
-        orderId: textoSeguro(dados.id, 100) || undefined
+      return response.status(503).json({
+        erro:
+          "O checkout ainda não foi configurado no servidor."
+      });
+    }
+
+    try {
+      const corpo =
+        request.body || {};
+
+      const itens =
+        normalizarItens(corpo.itens);
+
+      const total =
+        calcularTotal(itens);
+
+      const siteUrl =
+        obterSiteUrl(request);
+
+      const referencia =
+        `EBG-${Date.now()}-` +
+        randomUUID().slice(0, 8);
+
+      /*
+       * O Checkout Pro será responsável por
+       * apresentar as formas de pagamento:
+       * Pix, cartão e demais meios disponíveis
+       * na conta Mercado Pago.
+       */
+      const order = {
+        type: "online",
+
+        processing_mode: "manual",
+
+        total_amount:
+          valorEmReais(total),
+
+        external_reference:
+          referencia,
+
+        description:
+          `Pedido EBG Imports - ` +
+          `${itens.length} produto(s)`,
+
+        expiration_time: "P1D",
+
+        items:
+          montarItensMercadoPago(itens),
+
+        config: {
+          online: {
+            success_url:
+              urlRetorno(
+                siteUrl,
+                "sucesso"
+              ),
+
+            failure_url:
+              urlRetorno(
+                siteUrl,
+                "falha"
+              ),
+
+            pending_url:
+              urlRetorno(
+                siteUrl,
+                "pendente"
+              ),
+
+            auto_return: "all"
+          }
+        }
       };
 
-      throw erro;
-    }
-
-    const checkoutUrl = new URL(dados.checkout_url);
-
-    if (checkoutUrl.protocol !== "https:") {
-      throw new Error(
-        "O Mercado Pago devolveu uma URL de checkout inválida."
-      );
-    }
-
-    return response.status(201).json({
-      sucesso: true,
-      url: checkoutUrl.toString(),
-      orderId: textoSeguro(dados.id, 100) || null,
-      referencia,
-      total
-    });
-  } catch (erro) {
-    if (erro?.name === "AbortError") {
-      console.error(
-        "Timeout ao criar order no Mercado Pago."
-      );
-
-      return response.status(504).json({
-        erro:
-          "O Mercado Pago demorou para responder. " +
-          "Tente novamente."
-      });
-    }
-
-    if (erro?.mercadoPago) {
-      console.error(
-        "Erro da Orders API no checkout:",
-        JSON.stringify(erro.mercadoPago)
-      );
-
-      return response.status(502).json({
-        erro:
-          "Não foi possível criar o pagamento no Mercado Pago.",
-        detalhes: erro.mercadoPago
-      });
-    }
-
-    const mensagem =
-      textoSeguro(erro?.message, 300) ||
-      "Não foi possível iniciar o checkout.";
-
-    console.error("Erro no checkout:", mensagem);
-
-    const status = erroFoiCausadoPeloCliente(mensagem)
-      ? 400
-      : 500;
-
-    return response.status(status).json({
-      erro: mensagem
-    });
-  }
-});
-
-/* =========================================================
-   PIX
-========================================================= */
-
-app.post("/api/pix", async (request, response) => {
-  if (!obterAccessToken()) {
-    console.error(
-      "MP_ACCESS_TOKEN não configurado no servidor."
-    );
-
-    return response.status(503).json({
-      erro: "Configuração de pagamento indisponível."
-    });
-  }
-
-  try {
-    const corpoRecebido = request.body || {};
-    const itens = normalizarItens(corpoRecebido.itens);
-    const total = calcularTotal(itens);
-
-    const valorTotal = valorEmReais(total);
-
-    const externalReference =
-      `EBG-PIX-${Date.now()}-${randomUUID().slice(0, 8)}`;
-
-    /*
-     * Em produção não usamos APRO nem test_payer.
-     * O nome e o e-mail precisam vir do formulário real.
-     */
-    const nomePagador = textoSeguro(
-      corpoRecebido.nome,
-      120
-    );
-
-    const emailPagador = validarEmail(
-      corpoRecebido.email
-    );
-
-    if (!nomePagador) {
-      throw new Error(
-        "Informe o nome do comprador para gerar o Pix."
-      );
-    }
-
-    if (!emailPagador) {
-      throw new Error(
-        "Informe um e-mail válido para gerar o Pix."
-      );
-    }
-
-    const corpoMercadoPago = {
-      type: "online",
-      processing_mode: "automatic",
-      external_reference: externalReference,
-      total_amount: valorTotal,
-
-      payer: {
-        email: emailPagador,
-        first_name: nomePagador
-      },
-
-      transactions: {
-        payments: [
-          {
-            amount: valorTotal,
-
-            payment_method: {
-              id: "pix",
-              type: "bank_transfer"
-            }
-          }
-        ]
-      }
-    };
-
-    console.log("Criando pedido Pix:", {
-      externalReference,
-      valorTotal,
-      quantidadeDeItens: itens.reduce(
-        (totalItens, item) =>
-          totalItens + item.quantidade,
-        0
-      )
-    });
-
-    const resultado = await enviarParaMercadoPago(
-      corpoMercadoPago
-    );
-
-    const dados = resultado.dados;
-
-    const pagamento =
-      dados?.transactions?.payments?.[0] || null;
-
-    const metodoPagamento =
-      pagamento?.payment_method || null;
-
-    const qrCode =
-      metodoPagamento?.qr_code ||
-      pagamento?.point_of_interaction
-        ?.transaction_data?.qr_code ||
-      null;
-
-    const qrCodeBase64 =
-      metodoPagamento?.qr_code_base64 ||
-      pagamento?.point_of_interaction
-        ?.transaction_data?.qr_code_base64 ||
-      null;
-
-    const ticketUrl =
-      metodoPagamento?.ticket_url ||
-      pagamento?.point_of_interaction
-        ?.transaction_data?.ticket_url ||
-      null;
-
-    if (!qrCode && !qrCodeBase64 && !ticketUrl) {
-      console.warn(
-        "Pix criado, mas os dados de pagamento não foram encontrados:",
+      console.log(
+        "Criando Checkout Pro:",
         {
-          orderId: dados?.id || null,
-          paymentId: pagamento?.id || null,
-          status: dados?.status || pagamento?.status || null
+          referencia,
+          total:
+            valorEmReais(total),
+
+          tiposDeProduto:
+            itens.length,
+
+          totalDeUnidades:
+            itens.reduce(
+              (
+                quantidadeTotal,
+                item
+              ) =>
+                quantidadeTotal +
+                item.quantidade,
+              0
+            )
         }
       );
-    }
 
-    return response.status(201).json({
-      sucesso: true,
-      orderId: dados?.id || null,
-      paymentId: pagamento?.id || null,
-      status:
-        dados?.status ||
-        pagamento?.status ||
-        null,
-      statusDetail:
-        dados?.status_detail ||
-        pagamento?.status_detail ||
-        null,
-      qrCode,
-      qrCodeBase64,
-      ticketUrl,
-      total: valorTotal,
-      referencia: externalReference
-    });
-  } catch (erro) {
-    if (erro?.name === "AbortError") {
-      console.error(
-        "Timeout ao gerar Pix no Mercado Pago."
+      const resultado =
+        await enviarParaMercadoPago(
+          order
+        );
+
+      const dados =
+        resultado.dados;
+
+      if (
+        typeof dados.checkout_url !==
+          "string" ||
+        !dados.checkout_url
+      ) {
+        const erro = new Error(
+          "O Mercado Pago criou a order, mas não devolveu checkout_url."
+        );
+
+        erro.mercadoPago = {
+          status:
+            resultado.statusHTTP,
+
+          orderId:
+            textoSeguro(
+              dados.id,
+              100
+            ) || undefined
+        };
+
+        throw erro;
+      }
+
+      const checkoutUrl =
+        new URL(
+          dados.checkout_url
+        );
+
+      if (
+        checkoutUrl.protocol !==
+        "https:"
+      ) {
+        throw new Error(
+          "O Mercado Pago devolveu uma URL de checkout inválida."
+        );
+      }
+
+      console.log(
+        "Checkout Pro criado:",
+        {
+          referencia,
+
+          orderId:
+            textoSeguro(
+              dados.id,
+              100
+            ) || null,
+
+          total:
+            valorEmReais(total)
+        }
       );
 
-      return response.status(504).json({
-        erro:
-          "O Mercado Pago demorou para gerar o Pix. " +
-          "Tente novamente."
-      });
-    }
+      return response
+        .status(201)
+        .json({
+          sucesso: true,
 
-    if (erro?.mercadoPago) {
+          url:
+            checkoutUrl.toString(),
+
+          orderId:
+            textoSeguro(
+              dados.id,
+              100
+            ) || null,
+
+          referencia,
+          total
+        });
+    } catch (erro) {
+      if (
+        erro?.name ===
+        "AbortError"
+      ) {
+        console.error(
+          "Timeout ao criar order no Mercado Pago."
+        );
+
+        return response
+          .status(504)
+          .json({
+            erro:
+              "O Mercado Pago demorou para responder. Tente novamente."
+          });
+      }
+
+      if (erro?.mercadoPago) {
+        console.error(
+          "Erro da Orders API no checkout:",
+          JSON.stringify(
+            erro.mercadoPago
+          )
+        );
+
+        return response
+          .status(502)
+          .json({
+            erro:
+              "Não foi possível criar o pagamento no Mercado Pago.",
+
+            detalhes:
+              erro.mercadoPago
+          });
+      }
+
+      const mensagem =
+        textoSeguro(
+          erro?.message,
+          300
+        ) ||
+        "Não foi possível iniciar o checkout.";
+
       console.error(
-        "Mercado Pago recusou o Pix:",
-        JSON.stringify(erro.mercadoPago)
+        "Erro no checkout:",
+        mensagem
       );
 
-      return response.status(502).json({
-        erro: "Mercado Pago recusou a criação do Pix.",
-        detalhes: erro.mercadoPago
-      });
+      const status =
+        erroFoiCausadoPeloCliente(
+          mensagem
+        )
+          ? 400
+          : 500;
+
+      return response
+        .status(status)
+        .json({
+          erro: mensagem
+        });
     }
-
-    const mensagem =
-      textoSeguro(erro?.message, 300) ||
-      "Erro ao gerar Pix.";
-
-    console.error("Erro ao gerar Pix:", mensagem);
-
-    const status = erroFoiCausadoPeloCliente(mensagem)
-      ? 400
-      : 500;
-
-    return response.status(status).json({
-      erro: mensagem
-    });
   }
-});
+);
+
+/* =========================================================
+   ROTA PIX REMOVIDA
+
+   Não existe mais:
+   POST /api/pix
+
+   Pix e cartão serão apresentados dentro do
+   Checkout Pro do Mercado Pago.
+========================================================= */
 
 /* =========================================================
    ARQUIVOS ESTÁTICOS
@@ -881,10 +964,16 @@ app.post("/api/pix", async (request, response) => {
 app.use(
   express.static(PUBLIC_DIR, {
     index: "index.html",
-    extensions: ["html"],
-    maxAge: process.env.NODE_ENV === "production"
-      ? "1h"
-      : 0
+
+    extensions: [
+      "html"
+    ],
+
+    maxAge:
+      process.env.NODE_ENV ===
+      "production"
+        ? "1h"
+        : 0
   })
 );
 
@@ -892,52 +981,112 @@ app.use(
  * Fallback para o site principal.
  * Não interfere nas rotas /api.
  */
-app.get(/^(?!\/api\/).*/, (request, response) => {
-  response.sendFile(path.join(PUBLIC_DIR, "index.html"));
-});
+app.get(
+  /^(?!\/api\/).*/,
+  (request, response) => {
+    response.sendFile(
+      path.join(
+        PUBLIC_DIR,
+        "index.html"
+      )
+    );
+  }
+);
+
+/* =========================================================
+   ROTA 404 DA API
+========================================================= */
+
+app.use(
+  "/api",
+  (request, response) => {
+    response.status(404).json({
+      erro:
+        "Rota da API não encontrada."
+    });
+  }
+);
 
 /* =========================================================
    TRATAMENTO DE ERROS
 ========================================================= */
 
-app.use((erro, request, response, next) => {
-  if (erro?.type === "entity.too.large") {
-    return response.status(413).json({
-      erro: "O pedido enviado é grande demais."
-    });
+app.use(
+  (
+    erro,
+    request,
+    response,
+    next
+  ) => {
+    if (
+      erro?.type ===
+      "entity.too.large"
+    ) {
+      return response
+        .status(413)
+        .json({
+          erro:
+            "O pedido enviado é grande demais."
+        });
+    }
+
+    if (
+      erro instanceof SyntaxError &&
+      "body" in erro
+    ) {
+      return response
+        .status(400)
+        .json({
+          erro:
+            "O JSON enviado é inválido."
+        });
+    }
+
+    console.error(
+      "Erro não tratado no servidor:",
+      erro
+    );
+
+    return response
+      .status(500)
+      .json({
+        erro:
+          "Erro interno do servidor."
+      });
   }
-
-  if (erro instanceof SyntaxError && "body" in erro) {
-    return response.status(400).json({
-      erro: "O JSON enviado é inválido."
-    });
-  }
-
-  console.error("Erro não tratado no servidor:", erro);
-
-  return response.status(500).json({
-    erro: "Erro interno do servidor."
-  });
-});
+);
 
 /* =========================================================
    INICIALIZAÇÃO
 ========================================================= */
 
-app.listen(PORT, "0.0.0.0", () => {
-  console.log(`EBG Imports iniciada na porta ${PORT}.`);
-  console.log(`Pasta pública: ${PUBLIC_DIR}`);
-
-  if (!obterAccessToken()) {
-    console.warn(
-      "ATENÇÃO: MP_ACCESS_TOKEN não foi configurado."
+app.listen(
+  PORT,
+  "0.0.0.0",
+  () => {
+    console.log(
+      `EBG Imports iniciada na porta ${PORT}.`
     );
-  }
 
-  if (!process.env.SITE_URL) {
-    console.warn(
-      "ATENÇÃO: SITE_URL não foi configurada. " +
-      "O servidor tentará detectar o domínio automaticamente."
+    console.log(
+      `Pasta pública: ${PUBLIC_DIR}`
     );
+
+    console.log(
+      "Checkout disponível em POST /api/checkout."
+    );
+
+    if (!obterAccessToken()) {
+      console.warn(
+        "ATENÇÃO: MP_ACCESS_TOKEN não foi configurado."
+      );
+    }
+
+    if (!process.env.SITE_URL) {
+      console.warn(
+        "ATENÇÃO: SITE_URL não foi configurada. " +
+        "O servidor tentará detectar o domínio automaticamente."
+      );
+    }
   }
-});
+);
