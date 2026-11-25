@@ -1668,7 +1668,7 @@ function tratarClique(evento) {
 
     return;
   }
-
+ 
   if (evento.target.closest("#voltar-carrinho")) {
     pedidoFinalizado = null;
     renderizarCarrinho();
