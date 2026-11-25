@@ -17,8 +17,8 @@ const CONFIG = {
   instagramUrl:
     "https://www.instagram.com/ebg_imports?utm_source=ig_web_button_share_sheet&xtok=ZDNlZDc0MzIxNw==",
 
-  checkoutEndpoint: "/.netlify/functions/checkout",
-  pixEndpoint: "/.netlify/functions/pix",
+  checkoutEndpoint: "/api/checkout",
+  pixEndpoint: "/api/pix",
 
   storageCart: "ebg_cart",
   storageOrder: "ebg_pedido",
