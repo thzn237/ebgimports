@@ -16,9 +16,7 @@
 const CONFIG = {
   instagramUrl:
     "https://www.instagram.com/ebg_imports?utm_source=ig_web_button_share_sheet&xtok=ZDNlZDc0MzIxNw==",
-
-  checkoutEndpoint: "/api/checkout",
-
+  checkoutEndpoint: "/.netlify/functions/checkout",
   storageCart: "ebg_cart",
   storageOrder: "ebg_pedido",
   paymentLink: ""
@@ -778,26 +776,16 @@ function renderizarCarrinho() {
       `).join("")}
     </div>
 
-    <div
-      style="
-        display:grid;
-        gap:10px;
-        margin-top:18px;
-      "
-    >
-      <button
-        type="button"
-        class="btn"
-        id="finalizar-pedido"
-        style="width:100%"
-      >
-        Ir para pagamento
-      </button>
-    </div>
+    <button
+      type="button"
+      class="btn"
+      id="finalizar-pedido"
+      style="width:100%;margin-top:18px"
+    >Finalizar pedido</button>
 
     <p class="aviso">
-      Você será direcionado ao Mercado Pago para escolher
-      a forma de pagamento disponível.
+      Você será levado ao Mercado Pago para pagar com Pix ou cartão.
+      Depois do pagamento, combinamos a entrega pelo WhatsApp.
     </p>
   `;
 
@@ -1003,7 +991,7 @@ async function finalizarPedido() {
   elementos.carrinho.innerHTML = `
     <h3>Gerando seu pagamento…</h3>
     <p class="mut">
-      Você será levado ao Mercado Pago para escolher a forma de pagamento.
+      Você será levado ao Mercado Pago para pagar com Pix ou cartão.
     </p>
   `;
 
@@ -1030,19 +1018,14 @@ async function finalizarPedido() {
     }
 
     window.location.assign(respostaCheckout.url);
-  } catch (erro) {
-
-  console.error("ERRO CHECKOUT MERCADO PAGO:", erro);
-
-  pedidoFinalizado = null;
-
-  renderizarCarrinho();
-
-  mostrarToast(
-    "Erro ao iniciar pagamento. Veja o console."
-  );
-
-}
+  } catch {
+    pedidoFinalizado = null;
+    renderizarCarrinho();
+    mostrarToast(
+      "Pagamento automático indisponível. Vamos finalizar pelo WhatsApp."
+    );
+    finalizarPeloWhatsApp();
+  }
 }
 
 /* =========================================================
@@ -1097,7 +1080,7 @@ function finalizarPeloWhatsApp() {
     </p>
     <ol class="como">
       <li>Envie a mensagem para ${atendente.nome}.</li>
-      <li>Receba o link do Mercado Pago e escolha a forma de pagamento.</li>
+      <li>Receba o link do Mercado Pago e escolha Pix ou cartão.</li>
       <li>Pague e envie o comprovante. Depois enviamos o código de rastreio.</li>
     </ol>
     ${CONFIG.paymentLink ? `
@@ -1292,13 +1275,9 @@ async function carregarPrecosServidor() {
 ========================================================= */
 
 function tratarClique(evento) {
-  const fecharProdutoBotao =
-    evento.target.closest("#produto-modal-fechar");
+  const fecharProdutoBotao = evento.target.closest("#produto-modal-fechar");
 
-  if (
-    fecharProdutoBotao ||
-    evento.target === elementos.produtoModal
-  ) {
+  if (fecharProdutoBotao || evento.target === elementos.produtoModal) {
     fecharProduto();
     return;
   }
@@ -1311,38 +1290,28 @@ function tratarClique(evento) {
   const adicionar = evento.target.closest(".js-add");
 
   if (adicionar) {
-    const id =
-      adicionar.dataset.produto ||
-      adicionar.dataset.k;
-
+    const id = adicionar.dataset.produto || adicionar.dataset.k;
     adicionarAoCarrinho(id);
 
     if (adicionar.id === "produto-modal-add") {
       adicionar.textContent = "✓ Adicionado";
-
       window.setTimeout(() => {
         if (adicionar.isConnected) {
           adicionar.textContent = "Adicionar ao carrinho";
         }
       }, 1200);
     }
-
     return;
   }
 
-  const detalhes =
-    evento.target.closest("[data-detalhes]");
+  const detalhes = evento.target.closest("[data-detalhes]");
 
   if (detalhes) {
-    abrirProduto(
-      detalhes.dataset.detalhes,
-      detalhes
-    );
+    abrirProduto(detalhes.dataset.detalhes, detalhes);
     return;
   }
 
-  const quantidade =
-    evento.target.closest("[data-quantidade]");
+  const quantidade = evento.target.closest("[data-quantidade]");
 
   if (quantidade) {
     alterarQuantidade(
@@ -1352,32 +1321,25 @@ function tratarClique(evento) {
     return;
   }
 
-  const filtro =
-    evento.target.closest("[data-f]");
+  const filtro = evento.target.closest("[data-f]");
 
   if (filtro) {
     filtroAtual =
       filtro.dataset.f === "i"
         ? "importado"
         : filtro.dataset.f === "a"
-        ? "arabe"
-        : "todos";
+          ? "arabe"
+          : "todos";
 
-    document
-      .querySelectorAll("[data-f]")
-      .forEach(botao => {
-        botao.setAttribute(
-          "aria-pressed",
-          String(botao === filtro)
-        );
-      });
+    document.querySelectorAll("[data-f]").forEach(botao => {
+      botao.setAttribute("aria-pressed", String(botao === filtro));
+    });
 
     renderizarProdutos();
     return;
   }
 
-  const whatsapp =
-    evento.target.closest(".js-wa");
+  const whatsapp = evento.target.closest(".js-wa");
 
   if (whatsapp) {
     evento.preventDefault();
@@ -1400,7 +1362,6 @@ function tratarClique(evento) {
 
   if (evento.target.closest("#novo-pedido")) {
     limparCarrinho();
-    return;
   }
 }
 
