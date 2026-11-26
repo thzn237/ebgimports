@@ -16,7 +16,10 @@
 const CONFIG = {
   instagramUrl:
     "https://www.instagram.com/ebg_imports?utm_source=ig_web_button_share_sheet&xtok=ZDNlZDc0MzIxNw==",
-  checkoutEndpoint: "/.netlify/functions/checkout",
+
+  checkoutEndpoint: "/api/checkout",
+  pixEndpoint: "/api/pix",
+
   storageCart: "ebg_cart",
   storageOrder: "ebg_pedido",
   paymentLink: ""
@@ -776,17 +779,36 @@ function renderizarCarrinho() {
       `).join("")}
     </div>
 
-    <button
-      type="button"
-      class="btn"
-      id="finalizar-pedido"
-      style="width:100%;margin-top:18px"
-    >Finalizar pedido</button>
+    <div
+  style="
+    display:grid;
+    gap:10px;
+    margin-top:18px;
+  "
+>
+  <button
+    type="button"
+    class="btn"
+    id="pagar-pix"
+    style="width:100%"
+  >
+    Pagar com Pix
+  </button>
+
+  <button
+    type="button"
+    class="btn vazado"
+    id="finalizar-pedido"
+    style="width:100%"
+  >
+    Pagar com cartão
+  </button>
+</div>
 
     <p class="aviso">
-      Você será levado ao Mercado Pago para pagar com Pix ou cartão.
-      Depois do pagamento, combinamos a entrega pelo WhatsApp.
-    </p>
+  Escolha Pix para gerar o pagamento diretamente ou cartão
+  para continuar pelo checkout do Mercado Pago.
+</p>
   `;
 
   restaurarDadosCliente();
@@ -951,6 +973,238 @@ function gerarLinhasPedido() {
   });
 }
 
+async function gerarPagamentoPix() {
+  const ids = idsCarrinho();
+
+  if (!ids.length) {
+    mostrarToast("Seu carrinho está vazio");
+    return;
+  }
+
+  const inputNome = document.getElementById("cnome");
+  const inputCep = document.getElementById("ccep");
+
+  const nome = (inputNome?.value || "").trim();
+  const cep = (inputCep?.value || "").trim();
+
+  if (!nome) {
+    mostrarToast("Informe seu nome para continuar");
+    inputNome?.focus();
+    return;
+  }
+
+  const atendente = obterAtendenteSelecionado();
+  const linhas = gerarLinhasPedido();
+
+  dadosCliente.nome = nome;
+  dadosCliente.cep = cep;
+  dadosCliente.atendente = atendente.id;
+
+  const pedido = {
+    linhas,
+    total: valorTotal(),
+    nome,
+    atendente: atendente.id
+  };
+
+  try {
+    localStorage.setItem(
+      CONFIG.storageOrder,
+      JSON.stringify(pedido)
+    );
+  } catch {
+    // O pagamento continua normalmente sem salvar localmente.
+  }
+
+  elementos.carrinho.innerHTML = `
+    <h3>Gerando seu Pix…</h3>
+
+    <p class="mut">
+      Aguarde enquanto o Mercado Pago prepara o QR Code.
+    </p>
+  `;
+
+  try {
+    const resposta = await fetch(CONFIG.pixEndpoint, {
+      method: "POST",
+
+      headers: {
+        "Content-Type": "application/json"
+      },
+
+      /*
+       * Durante o teste, não enviamos o nome para o pix.mjs.
+       * Assim, o backend mantém first_name como "APRO",
+       * conforme o cenário de teste do Mercado Pago.
+       */
+      body: JSON.stringify({
+        itens: ids.map(id => ({
+          k: id,
+          q: carrinho[id]
+        })),
+
+        email: "test_payer@example.com"
+      })
+    });
+
+    const dados = await resposta.json();
+
+    console.log("Resposta completa do Pix:", dados);
+
+    if (!resposta.ok) {
+      const detalhe =
+        typeof dados?.detalhe === "string"
+          ? dados.detalhe
+          : JSON.stringify(dados?.detalhe || dados);
+
+      throw new Error(
+        dados?.erro
+          ? `${dados.erro} ${detalhe}`
+          : `Erro ao gerar Pix (${resposta.status})`
+      );
+    }
+
+    if (!dados?.qrCode && !dados?.ticketUrl) {
+      throw new Error(
+        "O Mercado Pago criou o pedido, mas não retornou o QR Code."
+      );
+    }
+
+    exibirPagamentoPix(dados);
+  } catch (erro) {
+    console.error("ERRO AO GERAR PIX:", erro);
+
+    pedidoFinalizado = null;
+    renderizarCarrinho();
+
+    mostrarToast("Não foi possível gerar o Pix.");
+
+    window.setTimeout(() => {
+      alert(
+        erro instanceof Error
+          ? erro.message
+          : "Erro desconhecido ao gerar Pix."
+      );
+    }, 100);
+  }
+}
+
+function exibirPagamentoPix(dados) {
+  const valor = moeda(dados.total);
+  const codigoPix = dados.qrCode || "";
+  const qrCodeBase64 = dados.qrCodeBase64 || "";
+  const ticketUrl = dados.ticketUrl || "";
+
+  const imagemQrCode = qrCodeBase64
+    ? `
+      <img
+        src="data:image/png;base64,${qrCodeBase64}"
+        alt="QR Code para pagamento Pix"
+        style="
+          display:block;
+          width:min(260px, 100%);
+          margin:18px auto;
+          padding:10px;
+          background:#fff;
+          border-radius:8px;
+        "
+      >
+    `
+    : "";
+
+  const linkPagamento = ticketUrl
+    ? `
+      <a
+        class="btn"
+        href="${ticketUrl}"
+        target="_blank"
+        rel="noopener"
+        style="
+          display:block;
+          width:100%;
+          margin-top:12px;
+          text-align:center;
+        "
+      >
+        Abrir pagamento Pix
+      </a>
+    `
+    : "";
+
+  pedidoFinalizado = `
+    <h3>Pix gerado</h3>
+
+    <p class="mut">
+      Valor do pagamento:
+    </p>
+
+    <p
+      style="
+        color:var(--ouro, #f2c230);
+        font-size:1.8rem;
+        font-weight:700;
+        margin:8px 0 16px;
+      "
+    >
+      ${valor}
+    </p>
+
+    ${imagemQrCode}
+
+    ${
+      codigoPix
+        ? `
+          <label class="t" for="codigo-pix">
+            Pix Copia e Cola
+          </label>
+
+          <textarea
+            id="codigo-pix"
+            readonly
+            rows="5"
+            style="
+              width:100%;
+              resize:none;
+              word-break:break-all;
+            "
+          >${codigoPix}</textarea>
+
+          <button
+            type="button"
+            class="btn"
+            id="copiar-pix"
+            style="width:100%;margin-top:10px"
+          >
+            Copiar código Pix
+          </button>
+        `
+        : ""
+    }
+
+    ${linkPagamento}
+
+    <p class="aviso">
+      Status: ${dados.status || "aguardando pagamento"}
+    </p>
+
+    <p class="mut">
+      Referência: ${dados.referencia || "não informada"}
+    </p>
+
+    <button
+      type="button"
+      class="btn vazado"
+      id="voltar-carrinho"
+      style="width:100%;margin-top:12px"
+    >
+      Voltar ao carrinho
+    </button>
+  `;
+
+  renderizarCarrinho();
+}
+
+
 async function finalizarPedido() {
   if (!idsCarrinho().length) {
     mostrarToast("Seu carrinho está vazio");
@@ -1018,14 +1272,19 @@ async function finalizarPedido() {
     }
 
     window.location.assign(respostaCheckout.url);
-  } catch {
-    pedidoFinalizado = null;
-    renderizarCarrinho();
-    mostrarToast(
-      "Pagamento automático indisponível. Vamos finalizar pelo WhatsApp."
-    );
-    finalizarPeloWhatsApp();
-  }
+  } catch (erro) {
+
+  console.error("ERRO CHECKOUT MERCADO PAGO:", erro);
+
+  pedidoFinalizado = null;
+
+  renderizarCarrinho();
+
+  mostrarToast(
+    "Erro ao iniciar pagamento. Veja o console."
+  );
+
+}
 }
 
 /* =========================================================
@@ -1275,9 +1534,22 @@ async function carregarPrecosServidor() {
 ========================================================= */
 
 function tratarClique(evento) {
-  const fecharProdutoBotao = evento.target.closest("#produto-modal-fechar");
+  const botaoPix = evento.target.closest("#pagar-pix");
 
-  if (fecharProdutoBotao || evento.target === elementos.produtoModal) {
+  if (botaoPix) {
+    evento.preventDefault();
+    console.log("BOTÃO PIX ACIONADO");
+    gerarPagamentoPix();
+    return;
+  }
+
+  const fecharProdutoBotao =
+    evento.target.closest("#produto-modal-fechar");
+
+  if (
+    fecharProdutoBotao ||
+    evento.target === elementos.produtoModal
+  ) {
     fecharProduto();
     return;
   }
@@ -1290,28 +1562,38 @@ function tratarClique(evento) {
   const adicionar = evento.target.closest(".js-add");
 
   if (adicionar) {
-    const id = adicionar.dataset.produto || adicionar.dataset.k;
+    const id =
+      adicionar.dataset.produto ||
+      adicionar.dataset.k;
+
     adicionarAoCarrinho(id);
 
     if (adicionar.id === "produto-modal-add") {
       adicionar.textContent = "✓ Adicionado";
+
       window.setTimeout(() => {
         if (adicionar.isConnected) {
           adicionar.textContent = "Adicionar ao carrinho";
         }
       }, 1200);
     }
+
     return;
   }
 
-  const detalhes = evento.target.closest("[data-detalhes]");
+  const detalhes =
+    evento.target.closest("[data-detalhes]");
 
   if (detalhes) {
-    abrirProduto(detalhes.dataset.detalhes, detalhes);
+    abrirProduto(
+      detalhes.dataset.detalhes,
+      detalhes
+    );
     return;
   }
 
-  const quantidade = evento.target.closest("[data-quantidade]");
+  const quantidade =
+    evento.target.closest("[data-quantidade]");
 
   if (quantidade) {
     alterarQuantidade(
@@ -1321,25 +1603,32 @@ function tratarClique(evento) {
     return;
   }
 
-  const filtro = evento.target.closest("[data-f]");
+  const filtro =
+    evento.target.closest("[data-f]");
 
   if (filtro) {
     filtroAtual =
       filtro.dataset.f === "i"
         ? "importado"
         : filtro.dataset.f === "a"
-          ? "arabe"
-          : "todos";
+        ? "arabe"
+        : "todos";
 
-    document.querySelectorAll("[data-f]").forEach(botao => {
-      botao.setAttribute("aria-pressed", String(botao === filtro));
-    });
+    document
+      .querySelectorAll("[data-f]")
+      .forEach(botao => {
+        botao.setAttribute(
+          "aria-pressed",
+          String(botao === filtro)
+        );
+      });
 
     renderizarProdutos();
     return;
   }
 
-  const whatsapp = evento.target.closest(".js-wa");
+  const whatsapp =
+    evento.target.closest(".js-wa");
 
   if (whatsapp) {
     evento.preventDefault();
@@ -1355,6 +1644,37 @@ function tratarClique(evento) {
     return;
   }
 
+  if (evento.target.closest("#copiar-pix")) {
+    const campoCodigo =
+      document.getElementById("codigo-pix");
+
+    const codigo = campoCodigo?.value || "";
+
+    if (!codigo) {
+      mostrarToast("Código Pix indisponível");
+      return;
+    }
+
+    navigator.clipboard
+      .writeText(codigo)
+      .then(() => {
+        mostrarToast("Código Pix copiado");
+      })
+      .catch(() => {
+        campoCodigo?.select();
+        document.execCommand("copy");
+        mostrarToast("Código Pix copiado");
+      });
+
+    return;
+  }
+ 
+  if (evento.target.closest("#voltar-carrinho")) {
+    pedidoFinalizado = null;
+    renderizarCarrinho();
+    return;
+  }
+
   if (evento.target.closest("#finalizar-pedido")) {
     finalizarPedido();
     return;
@@ -1362,6 +1682,7 @@ function tratarClique(evento) {
 
   if (evento.target.closest("#novo-pedido")) {
     limparCarrinho();
+    return;
   }
 }
 
