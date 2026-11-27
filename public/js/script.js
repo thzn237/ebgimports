@@ -109,6 +109,9 @@
   let carrinho = carregarCarrinho();
   let filtroAtual = "todos";
   let termoBusca = "";
+  const MEDIA_MOBILE = window.matchMedia("(max-width: 720px)");
+  const PRODUTOS_POR_PAGINA_MOBILE = 24;
+  let quantidadeProdutosVisiveis = PRODUTOS_POR_PAGINA_MOBILE;
   let pedidoFinalizado = null;
   let toastTimer = null;
   let produtoAbertoId = null;
@@ -401,6 +404,13 @@
   /* =======================================================
      6. PRODUTOS
   ======================================================= */
+  function estaNoMobile() {
+   return MEDIA_MOBILE.matches;
+  }
+
+  function reiniciarPaginacaoProdutos() {
+   quantidadeProdutosVisiveis = PRODUTOS_POR_PAGINA_MOBILE;
+  }
   function produtosFiltrados() {
   const produtosDaCategoria =
     filtroAtual === "todos"
@@ -429,12 +439,13 @@
   function renderizarProdutos() {
   if (!elementos.produtos) return;
 
-  const produtos = produtosFiltrados();
+  const produtosEncontrados = produtosFiltrados();
 
-  if (!produtos.length) {
+  if (!produtosEncontrados.length) {
     elementos.produtos.innerHTML = `
       <div class="busca-sem-resultados">
         <h3>Nenhum perfume encontrado</h3>
+
         <p class="mut">
           Tente pesquisar por outro nome, marca ou volume.
         </p>
@@ -444,7 +455,11 @@
     return;
   }
 
-  elementos.produtos.innerHTML = produtos
+  const produtosExibidos = estaNoMobile()
+    ? produtosEncontrados.slice(0, quantidadeProdutosVisiveis)
+    : produtosEncontrados;
+
+  const cardsHTML = produtosExibidos
     .map(produto => {
       const nome = escaparHTML(produto.n);
       const marca = escaparHTML(produto.m);
@@ -457,10 +472,12 @@
             src="${foto}"
             alt="Frasco e caixa do perfume ${nome}, ${marca}"
             loading="lazy"
+            decoding="async"
           >
 
           <div>
             <small>${marca}</small>
+
             <b>${nome}</b>
 
             <span class="pr">
@@ -487,6 +504,32 @@
       `;
     })
     .join("");
+
+  const aindaTemProdutos =
+    estaNoMobile() &&
+    produtosExibidos.length < produtosEncontrados.length;
+
+  const carregarMaisHTML = aindaTemProdutos
+    ? `
+      <div class="carregar-mais-produtos">
+        <p class="mut">
+          Exibindo ${produtosExibidos.length} de
+          ${produtosEncontrados.length} perfumes
+        </p>
+
+        <button
+          type="button"
+          class="btn vazado"
+          id="carregar-mais-produtos"
+        >
+          Carregar mais perfumes
+        </button>
+      </div>
+    `
+    : "";
+
+  elementos.produtos.innerHTML =
+    cardsHTML + carregarMaisHTML;
  }
   /* =======================================================
      7. CARRINHO
@@ -992,17 +1035,22 @@
     }
   }
   function configurarBuscaGlobal() {
-  const campoBusca = document.getElementById("busca-global");
+  const campoBusca =
+    document.getElementById("busca-global");
 
   if (!campoBusca) return;
 
   campoBusca.addEventListener("input", evento => {
     termoBusca = evento.target.value;
+
+    reiniciarPaginacaoProdutos();
     renderizarProdutos();
   });
 
   campoBusca.addEventListener("search", evento => {
     termoBusca = evento.target.value;
+
+    reiniciarPaginacaoProdutos();
     renderizarProdutos();
   });
  }
@@ -1014,6 +1062,14 @@
   function tratarClique(evento) {
     const alvo = evento.target instanceof Element ? evento.target : null;
     if (!alvo) return;
+    const carregarMais = alvo.closest("#carregar-mais-produtos");
+
+    if (carregarMais) {
+      quantidadeProdutosVisiveis += PRODUTOS_POR_PAGINA_MOBILE;
+      renderizarProdutos();
+      return;
+    }
+
     const fecharProdutoBotao = alvo.closest("#produto-modal-fechar");
     if (
       fecharProdutoBotao ||
@@ -1061,6 +1117,7 @@
           : filtro.dataset.f === "a"
             ? "arabe"
             : "todos";
+       reiniciarPaginacaoProdutos();      
       document.querySelectorAll("[data-f]").forEach(botao => {
         botao.setAttribute("aria-pressed", String(botao === filtro));
       });

@@ -1128,3 +1128,34 @@ nav a span {
 .busca-produtos input::-webkit-search-cancel-button {
   cursor: pointer;
 }
+
+/* =========================================================
+   CARREGAR MAIS PRODUTOS - MOBILE
+========================================================= */
+
+.carregar-mais-produtos {
+  grid-column: 1 / -1;
+  width: 100%;
+  padding: 22px 0 10px;
+  text-align: center;
+}
+
+.carregar-mais-produtos p {
+  margin: 0 0 14px;
+}
+
+.carregar-mais-produtos .btn {
+  min-width: 240px;
+}
+
+@media (max-width: 720px) {
+  .carregar-mais-produtos {
+    padding: 18px 0 6px;
+  }
+
+  .carregar-mais-produtos .btn {
+    width: 100%;
+    min-width: 0;
+    min-height: 48px;
+  }
+}
