@@ -1017,11 +1017,11 @@
     criarProdutoArabe(394, "BIDAYA", "MAKTUB LA VIE UNISSEX - BIDAYA", "100 ml", 299)
   ];
   if (ARABES.length !== 393) {
-    throw new Error(`Catálogo árabe completo incompleto: ${ARABES.length} de 402 produtos carregados.`);
+    throw new Error(`Catálogo árabe completo incompleto: ${ARABES.length} de 393 produtos carregados.`);
   }
   /*
    * Estrutura efetivamente consumida pelo frontend para os preços árabes.
-   * As 402 chaves abaixo são os identificadores exatos enviados pelo carrinho.
+   * As 393 chaves abaixo são os identificadores exatos enviados pelo carrinho.
    */
   const PRECOS_ARABES = Object.freeze({
     "AFNAN|SUPREMACY COLLECTORS AFNAN — 100 ml": 489,
@@ -1418,8 +1418,8 @@
     "BIDAYA|HABIBI KING MASCULINO - BIDAYA — 100 ml": 299,
     "BIDAYA|MAKTUB LA VIE UNISSEX - BIDAYA — 100 ml": 299
   });
-  if (Object.keys(PRECOS_ARABES).length !== 402) {
-    throw new Error(`Mapa de preços árabes incompleto: ${Object.keys(PRECOS_ARABES).length} de 402 preços carregados.`);
+  if (Object.keys(PRECOS_ARABES).length !== 393) {
+    throw new Error(`Mapa de preços árabes incompleto: ${Object.keys(PRECOS_ARABES).length} de 393 preços carregados.`);
   }
   const PRECOS = Object.freeze({
     ...Object.fromEntries(
