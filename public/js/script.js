@@ -998,36 +998,16 @@
 
   campoBusca.addEventListener("input", evento => {
     termoBusca = evento.target.value;
-
-    // Busca sempre nos importados + árabes
-    filtroAtual = "todos";
-
-    // Atualiza visualmente os filtros
-    document.querySelectorAll("[data-f]").forEach(botao => {
-      botao.setAttribute(
-        "aria-pressed",
-        String(botao.dataset.f !== "i" && botao.dataset.f !== "a")
-      );
-    });
-
     renderizarProdutos();
-
-    // Se começou a pesquisar, abre a aba onde #prods está
-    if (termoBusca.trim() && elementos.produtos) {
-      const abaResultados = elementos.produtos.closest(".aba");
-
-      if (abaResultados?.id) {
-        location.hash = `#${abaResultados.id}`;
-      }
-    }
   });
 
   campoBusca.addEventListener("search", evento => {
     termoBusca = evento.target.value;
-    filtroAtual = "todos";
     renderizarProdutos();
   });
  }
+  
+ 
   /* =======================================================
      14. EVENTOS
   ======================================================= */

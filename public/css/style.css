@@ -1059,3 +1059,72 @@ nav a span {
     height: 20px;
   }
 }
+
+/* =========================================================
+   BUSCA DE PERFUMES
+========================================================= */
+
+.busca-produtos {
+  position: relative;
+  width: 100%;
+  max-width: 620px;
+  margin: 22px auto 30px;
+}
+
+.busca-produtos input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 52px;
+  padding: 0 50px;
+
+  color: #ffffff;
+  background: #101e30;
+
+  border: 1px solid rgba(242, 194, 48, 0.45);
+  border-radius: 14px;
+
+  font-size: 16px;
+  font-family: inherit;
+
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.busca-produtos input::placeholder {
+  color: #8fa0b7;
+}
+
+.busca-produtos input:hover {
+  border-color: #f2c230;
+}
+
+.busca-produtos input:focus {
+  background: #14243a;
+  border-color: #f2c230;
+
+  box-shadow:
+    0 0 0 3px rgba(242, 194, 48, 0.12),
+    0 8px 25px rgba(0, 0, 0, 0.18);
+}
+
+.busca-icone {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  color: #f2c230;
+  font-size: 22px;
+
+  pointer-events: none;
+  z-index: 1;
+}
+
+.busca-produtos input::-webkit-search-cancel-button {
+  cursor: pointer;
+}
