@@ -1023,7 +1023,6 @@
    * As 393 chaves abaixo são os identificadores exatos enviados pelo carrinho.
    */
   const PRECOS_ARABES = Object.freeze({
-    "EBG TESTE|PAGAMENTO TESTE — 1 ml": 1,
     "AFNAN|SUPREMACY COLLECTORS AFNAN — 100 ml": 489,
     "AFNAN|KIT 9PM REBEL 3PCS AFNAN": 450,
     "AFNAN|NIGHT OUT 9PM AFNAN — 100 ml": 419,
