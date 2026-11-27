@@ -23,7 +23,7 @@
     const marcaSvg = escaparSvg(marca);
     const nomeCurto = escaparSvg(
   nome.length > 44 ? `${nome.slice(0, 41)}...` : nome
-);
+ );
 
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
       <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
@@ -568,7 +568,7 @@
     criarProdutoImportado("YVES SAINT LAURENT", "Y LE PARFUM MASC", "100 ml", 820)
   ];
 
-  /* Categoria árabes mantida separada até a chegada da planilha específica. */
+  
   const ARABES = [
     {
       "n": "Fakhar Lattafa Black",
