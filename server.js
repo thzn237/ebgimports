@@ -2356,6 +2356,12 @@ const CATALOGO = Object.freeze({
     preco: 820
   }),
   
+  "EBG TESTE|PAGAMENTO TESTE — 1 ml": Object.freeze({
+   nome: "PAGAMENTO TESTE — 1 ml",
+   marca: "EBG TESTE",
+   preco: 1
+  }),
+
   "AFNAN|SUPREMACY COLLECTORS AFNAN — 100 ml": Object.freeze({
     nome: "SUPREMACY COLLECTORS AFNAN — 100 ml",
     marca: "AFNAN",
