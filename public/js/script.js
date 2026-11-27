@@ -108,6 +108,7 @@
   ======================================================= */
   let carrinho = carregarCarrinho();
   let filtroAtual = "todos";
+  let termoBusca = "";
   let pedidoFinalizado = null;
   let toastTimer = null;
   let produtoAbertoId = null;
@@ -157,6 +158,13 @@
       .replaceAll(">", "&gt;")
       .replaceAll('"', "&quot;")
       .replaceAll("'", "&#039;");
+  }
+  function normalizarBusca(valor) {
+    return String(valor ?? "")
+     .normalize("NFD")
+     .replace(/[\u0300-\u036f]/g, "")
+     .toLowerCase()
+     .trim();
   }
   function mostrarToast(mensagem) {
     if (!elementos.toast) return;
@@ -394,44 +402,92 @@
      6. PRODUTOS
   ======================================================= */
   function produtosFiltrados() {
-    if (filtroAtual === "todos") return TODOS;
-    return TODOS.filter(produto => produto.categoria === filtroAtual);
+  const produtosDaCategoria =
+    filtroAtual === "todos"
+      ? TODOS
+      : TODOS.filter(
+          produto => produto.categoria === filtroAtual
+        );
+
+  const busca = normalizarBusca(termoBusca);
+
+  if (!busca) {
+    return produtosDaCategoria;
   }
+
+  return produtosDaCategoria.filter(produto => {
+    const conteudoPesquisavel = normalizarBusca([
+      produto.m,
+      produto.n,
+      produto.s,
+      produto.categoria
+    ].join(" "));
+
+    return conteudoPesquisavel.includes(busca);
+  });
+ }
   function renderizarProdutos() {
-    if (!elementos.produtos) return;
-    elementos.produtos.innerHTML = produtosFiltrados()
-      .map(produto => {
-        const nome = escaparHTML(produto.n);
-        const marca = escaparHTML(produto.m);
-        const id = escaparHTML(produto.id);
-        const foto = escaparHTML(produto.foto);
-        return `
-          <article class="prod">
-            <img
-              src="${foto}"
-              alt="Frasco e caixa do perfume ${nome}, ${marca}"
-              loading="lazy"
-            >
-            <div>
-              <small>${marca}</small>
-              <b>${nome}</b>
-              <span class="pr">${moeda(produto.preco)}</span>
-              <button
-                type="button"
-                class="btn vazado"
-                data-detalhes="${id}"
-              >Ver detalhes</button>
-              <button
-                type="button"
-                class="btn js-add"
-                data-produto="${id}"
-              >Adicionar</button>
-            </div>
-          </article>
-        `;
-      })
-      .join("");
+  if (!elementos.produtos) return;
+
+  const produtos = produtosFiltrados();
+
+  if (!produtos.length) {
+    elementos.produtos.innerHTML = `
+      <div class="busca-sem-resultados">
+        <h3>Nenhum perfume encontrado</h3>
+        <p class="mut">
+          Tente pesquisar por outro nome, marca ou volume.
+        </p>
+      </div>
+    `;
+
+    return;
   }
+
+  elementos.produtos.innerHTML = produtos
+    .map(produto => {
+      const nome = escaparHTML(produto.n);
+      const marca = escaparHTML(produto.m);
+      const id = escaparHTML(produto.id);
+      const foto = escaparHTML(produto.foto);
+
+      return `
+        <article class="prod">
+          <img
+            src="${foto}"
+            alt="Frasco e caixa do perfume ${nome}, ${marca}"
+            loading="lazy"
+          >
+
+          <div>
+            <small>${marca}</small>
+            <b>${nome}</b>
+
+            <span class="pr">
+              ${moeda(produto.preco)}
+            </span>
+
+            <button
+              type="button"
+              class="btn vazado"
+              data-detalhes="${id}"
+            >
+              Ver detalhes
+            </button>
+
+            <button
+              type="button"
+              class="btn js-add"
+              data-produto="${id}"
+            >
+              Adicionar
+            </button>
+          </div>
+        </article>
+      `;
+    })
+    .join("");
+ }
   /* =======================================================
      7. CARRINHO
   ======================================================= */
@@ -935,6 +991,43 @@
       // Mantém os preços fornecidos pelo produtos.js.
     }
   }
+  function configurarBuscaGlobal() {
+  const campoBusca = document.getElementById("busca-global");
+
+  if (!campoBusca) return;
+
+  campoBusca.addEventListener("input", evento => {
+    termoBusca = evento.target.value;
+
+    if (termoBusca.trim()) {
+      filtroAtual = "todos";
+
+      document.querySelectorAll("[data-f]").forEach(botao => {
+        botao.setAttribute(
+          "aria-pressed",
+          String(botao.dataset.f !== "i" && botao.dataset.f !== "a")
+        );
+      });
+
+      const abaDosProdutos =
+        elementos.produtos?.closest(".aba");
+
+      if (
+        abaDosProdutos?.id &&
+        location.hash !== `#${abaDosProdutos.id}`
+      ) {
+        location.hash = `#${abaDosProdutos.id}`;
+      }
+    }
+
+    renderizarProdutos();
+  });
+
+  campoBusca.addEventListener("search", evento => {
+    termoBusca = evento.target.value;
+    renderizarProdutos();
+  });
+ }
   /* =======================================================
      14. EVENTOS
   ======================================================= */
@@ -1051,6 +1144,7 @@
     criarModalProduto();
     configurarLinksInstagram();
     configurarAtendentes();
+    configurarBuscaGlobal();
     criarCarrossel("car-importados", IMPORTADOS);
     criarCarrossel("car-arabes", ARABES, "ar");
     document.addEventListener("click", tratarClique);
