@@ -109,8 +109,8 @@
   }
 
   function cartSectionIsActive() {
-    const section = document.getElementById("compras");
-    return Boolean(section && !section.hidden);
+   const section = document.getElementById("carrinho-pagina");
+   return Boolean(section && !section.hidden);
   }
 
   function pulseDock() {
@@ -129,7 +129,7 @@
     const shouldShow = isMobile() && (
       quantity > 0 ||
       cartSectionIsActive() ||
-      location.hash === "#compras"
+      location.hash === "#carrinho-pagina"
     );
 
     dock.hidden = !shouldShow;
