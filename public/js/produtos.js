@@ -621,87 +621,7 @@
     };
   };
   const ARABES = [
-{
-      "n": "Fakhar Lattafa Black",
-      "m": "Lattafa",
-      "f": "'Cinzel Decorative',serif",
-      "x": "font-weight:700;font-size:clamp(1.8rem,5.5vw,2.7rem)",
-      "s": "Orgulho e tradição",
-      "d": "O prateado trabalhado na caixa e no frasco passa elegância e tradição. Um perfume de presença refinada, para quem gosta de ser visto com classe.",
-      "foto": "img/arabe-01-lattafa-fakhar-lattafa-black.jpg"
-    },
-    {
-      "n": "Asad (Tradicional)",
-      "m": "Lattafa",
-      "f": "'Forum',serif",
-      "x": "font-size:clamp(1.9rem,5.5vw,2.7rem)",
-      "s": "Força de leão",
-      "d": "O leão dourado domina a embalagem. Um árabe de personalidade forte e marcante, para quem quer chegar mostrando confiança.",
-      "foto": "img/arabe-02-lattafa-asad-tradicional.jpg"
-    },
-    {
-      "n": "9 PM",
-      "m": "Afnan",
-      "f": "'Oswald',sans-serif",
-      "x": "font-weight:600;letter-spacing:.06em;font-size:clamp(2.4rem,7vw,3.4rem)",
-      "s": "Para a noite começar",
-      "d": "Preto, prata e atitude de quem sai à noite. Um perfume masculino para encontros, festas e programas depois do pôr do sol.",
-      "foto": "img/arabe-03-afnan-9-pm.jpg"
-    },
-    {
-      "n": "Asad Elixir",
-      "m": "Lattafa",
-      "f": "'Cinzel Decorative',serif",
-      "x": "font-weight:700;font-size:clamp(1.8rem,5.5vw,2.7rem)",
-      "s": "Intenso e misterioso",
-      "d": "A versão toda preta do leão. Mais sombria e envolvente, para quem prefere um perfume de presença profunda.",
-      "foto": "img/arabe-04-lattafa-asad-elixir.jpg"
-    },
-    {
-      "n": "Vulcan Feu",
-      "m": "French Avenue",
-      "f": "'Metamorphous',serif",
-      "x": "font-size:clamp(2rem,6vw,3rem)",
-      "s": "Ousado e hipnótico",
-      "d": "A serpente dourada envolve o frasco turquesa e mostra que não é um perfume comum. Para quem gosta de se destacar.",
-      "foto": "img/arabe-05-french-avenue-vulcan-feu.jpg"
-    },
-    {
-      "n": "Liquid Brun",
-      "m": "French Avenue",
-      "f": "'DM Serif Display',serif",
-      "x": "font-size:clamp(2.2rem,6.5vw,3.2rem)",
-      "s": "Quente e sofisticado",
-      "d": "Tons de bronze, dourado e cristal. Um perfume de visual luxuoso e clima acolhedor, para ocasiões especiais.",
-      "foto": "img/arabe-06-french-avenue-liquid-brun.jpg"
-    },
-    {
-      "n": "Club de Nuit Intense Man",
-      "m": "Armaf",
-      "f": "'Jost',sans-serif",
-      "x": "font-weight:500;letter-spacing:.03em;font-size:clamp(1.7rem,5vw,2.5rem)",
-      "s": "Noite, intensidade e estilo",
-      "d": "Frasco preto com pingente e cristais. Um dos árabes mais conhecidos, para quem gosta de projeção e personalidade.",
-      "foto": "img/arabe-07-armaf-club-de-nuit-intense-man.jpg"
-    },
-    {
-      "n": "Club de Nuit Iconic",
-      "m": "Armaf",
-      "f": "'Tenor Sans',sans-serif",
-      "x": "font-size:clamp(1.8rem,5.5vw,2.7rem)",
-      "s": "Azul profundo, estilo marcante",
-      "d": "Frasco azul com detalhes prateados e pingente. Um visual que chama atenção e combina com quem gosta de se destacar.",
-      "foto": "img/arabe-08-armaf-club-de-nuit-iconic.jpg"
-    },
-    {
-      "n": "Club de Nuit Urban Man Elixir",
-      "m": "Armaf",
-      "f": "'Saira Stencil One',sans-serif",
-      "x": "font-size:clamp(1.5rem,4.5vw,2.2rem)",
-      "s": "Urbano e intenso",
-      "d": "Estética urbana, preto e camuflado na caixa. Para o homem moderno que gosta de um perfume com presença forte.",
-      "foto": "img/arabe-09-armaf-club-de-nuit-urban-man-elixir.jpg"
-    },
+
     criarProdutoArabe(2, "AFNAN", "SUPREMACY COLLECTORS AFNAN", "100 ml", 489),
     criarProdutoArabe(3, "AFNAN", "KIT 9PM REBEL 3PCS AFNAN", "", 450),
     criarProdutoArabe(4, "AFNAN", "NIGHT OUT 9PM AFNAN", "100 ml", 419),
@@ -1104,15 +1024,6 @@
    * As 402 chaves abaixo são os identificadores exatos enviados pelo carrinho.
    */
   const PRECOS_ARABES = Object.freeze({
-    "Lattafa|Fakhar Lattafa Black": 229,
-    "Lattafa|Asad (Tradicional)": 229,
-    "Afnan|9 PM": 229,
-    "Lattafa|Asad Elixir": 229,
-    "French Avenue|Vulcan Feu": 229,
-    "French Avenue|Liquid Brun": 229,
-    "Armaf|Club de Nuit Intense Man": 229,
-    "Armaf|Club de Nuit Iconic": 229,
-    "Armaf|Club de Nuit Urban Man Elixir": 229,
     "AFNAN|SUPREMACY COLLECTORS AFNAN — 100 ml": 489,
     "AFNAN|KIT 9PM REBEL 3PCS AFNAN": 450,
     "AFNAN|NIGHT OUT 9PM AFNAN — 100 ml": 419,

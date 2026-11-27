@@ -2355,69 +2355,7 @@ const CATALOGO = Object.freeze({
     marca: "YVES SAINT LAURENT",
     preco: 820
   }),
-  "Lattafa|Fakhar Lattafa Black": Object.freeze({
-    nome: "Fakhar Lattafa Black",
-    marca: "Lattafa",
-    preco: 229,
-    categoria: "Árabes",
-    origem: "catálogo anterior preservado"
-  }),
-  "Lattafa|Asad (Tradicional)": Object.freeze({
-    nome: "Asad (Tradicional)",
-    marca: "Lattafa",
-    preco: 229,
-    categoria: "Árabes",
-    origem: "catálogo anterior preservado"
-  }),
-  "Afnan|9 PM": Object.freeze({
-    nome: "9 PM",
-    marca: "Afnan",
-    preco: 229,
-    categoria: "Árabes",
-    origem: "catálogo anterior preservado"
-  }),
-  "Lattafa|Asad Elixir": Object.freeze({
-    nome: "Asad Elixir",
-    marca: "Lattafa",
-    preco: 229,
-    categoria: "Árabes",
-    origem: "catálogo anterior preservado"
-  }),
-  "French Avenue|Vulcan Feu": Object.freeze({
-    nome: "Vulcan Feu",
-    marca: "French Avenue",
-    preco: 229,
-    categoria: "Árabes",
-    origem: "catálogo anterior preservado"
-  }),
-  "French Avenue|Liquid Brun": Object.freeze({
-    nome: "Liquid Brun",
-    marca: "French Avenue",
-    preco: 229,
-    categoria: "Árabes",
-    origem: "catálogo anterior preservado"
-  }),
-  "Armaf|Club de Nuit Intense Man": Object.freeze({
-    nome: "Club de Nuit Intense Man",
-    marca: "Armaf",
-    preco: 229,
-    categoria: "Árabes",
-    origem: "catálogo anterior preservado"
-  }),
-  "Armaf|Club de Nuit Iconic": Object.freeze({
-    nome: "Club de Nuit Iconic",
-    marca: "Armaf",
-    preco: 229,
-    categoria: "Árabes",
-    origem: "catálogo anterior preservado"
-  }),
-  "Armaf|Club de Nuit Urban Man Elixir": Object.freeze({
-    nome: "Club de Nuit Urban Man Elixir",
-    marca: "Armaf",
-    preco: 229,
-    categoria: "Árabes",
-    origem: "catálogo anterior preservado"
-  }),
+  
   "AFNAN|SUPREMACY COLLECTORS AFNAN — 100 ml": Object.freeze({
     nome: "SUPREMACY COLLECTORS AFNAN — 100 ml",
     marca: "AFNAN",
