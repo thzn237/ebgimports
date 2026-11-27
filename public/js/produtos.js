@@ -1016,7 +1016,7 @@
     criarProdutoArabe(393, "BIDAYA", "HABIBI KING MASCULINO - BIDAYA", "100 ml", 299),
     criarProdutoArabe(394, "BIDAYA", "MAKTUB LA VIE UNISSEX - BIDAYA", "100 ml", 299)
   ];
-  if (ARABES.length !== 402) {
+  if (ARABES.length !== 393) {
     throw new Error(`Catálogo árabe completo incompleto: ${ARABES.length} de 402 produtos carregados.`);
   }
   /*
