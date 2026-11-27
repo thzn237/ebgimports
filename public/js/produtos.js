@@ -621,7 +621,6 @@
     };
   };
   const ARABES = [
-    criarProdutoArabe(2, "EBG TESTE", "PAGAMENTO TESTE", "1 ml", 1),
     criarProdutoArabe(2, "AFNAN", "SUPREMACY COLLECTORS AFNAN", "100 ml", 489),
     criarProdutoArabe(3, "AFNAN", "KIT 9PM REBEL 3PCS AFNAN", "", 450),
     criarProdutoArabe(4, "AFNAN", "NIGHT OUT 9PM AFNAN", "100 ml", 419),
@@ -1016,8 +1015,8 @@
     criarProdutoArabe(393, "BIDAYA", "HABIBI KING MASCULINO - BIDAYA", "100 ml", 299),
     criarProdutoArabe(394, "BIDAYA", "MAKTUB LA VIE UNISSEX - BIDAYA", "100 ml", 299)
   ];
-  if (ARABES.length !== 394) {
-    throw new Error(`Catálogo árabe completo incompleto: ${ARABES.length} de 394 produtos carregados.`);
+  if (ARABES.length !== 393) {
+    throw new Error(`Catálogo árabe completo incompleto: ${ARABES.length} de 393 produtos carregados.`);
   }
   /*
    * Estrutura efetivamente consumida pelo frontend para os preços árabes.
@@ -1419,8 +1418,8 @@
     "BIDAYA|HABIBI KING MASCULINO - BIDAYA — 100 ml": 299,
     "BIDAYA|MAKTUB LA VIE UNISSEX - BIDAYA — 100 ml": 299
   });
-  if (Object.keys(PRECOS_ARABES).length !== 394) {
-    throw new Error(`Mapa de preços árabes incompleto: ${Object.keys(PRECOS_ARABES).length} de 394 preços carregados.`);
+  if (Object.keys(PRECOS_ARABES).length !== 393) {
+    throw new Error(`Mapa de preços árabes incompleto: ${Object.keys(PRECOS_ARABES).length} de 393 preços carregados.`);
   }
   const PRECOS = Object.freeze({
     ...Object.fromEntries(
