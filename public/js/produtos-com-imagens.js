@@ -1,24 +1,30 @@
 /* EBG_IMAGE_MAP_BEGIN */
 const FOTOS_PRODUTOS = Object.freeze({
-  "afnan|9am dive afnan": "img/arabes/afnan-9am-dive-afnan.webp",
-  "afnan|9am dive afnan unissex": "img/arabes/afnan-9am-dive-afnan-unissex.webp",
-  "afnan|9am pour femme afnan": "img/arabes/afnan-9am-pour-femme-afnan.webp",
-  "afnan|9pm elixir masculino afnan": "img/arabes/afnan-9pm-elixir-masculino-afnan.webp",
-  "afnan|9pm pour femme afnan": "img/arabes/afnan-9pm-pour-femme-afnan.webp",
-  "afnan|night out 9pm afnan": "img/arabes/afnan-night-out-9pm-afnan.webp",
-  "afnan|rebel 9pm afnan": "img/arabes/afnan-rebel-9pm-afnan.webp",
-  "al wataniah|al daiem al wataniah": "img/arabes/al-wataniah-al-daiem-al-wataniah.webp",
-  "al wataniah|al wataniah body mist sabah al ward": "img/arabes/al-wataniah-al-wataniah-body-mist-sabah-al-ward.webp"
+  "al wataniah|sabah al ward valentine al wataniah": "img/arabes/al-wataniah-sabah-al-ward-valentine-al-wataniah.webp",
+  "al wataniah|sabah delilah al ward al wataniah": "img/arabes/al-wataniah-sabah-delilah-al-ward-al-wataniah.webp",
+  "al wataniah|shagaf al ward feminino al wataniah": "img/arabes/al-wataniah-shagaf-al-ward-feminino-al-wataniah.webp",
+  "al wataniah|tahaani al wataniah": "img/arabes/al-wataniah-tahaani-al-wataniah.webp",
+  "al wataniah|tester attar al wesal": "img/arabes/al-wataniah-tester-attar-al-wesal.webp",
+  "al wataniah|tester sabah al ward": "img/arabes/al-wataniah-tester-sabah-al-ward.webp",
+  "al wataniah|tester watani pink alwataniah": "img/arabes/al-wataniah-tester-watani-pink-alwataniah.webp",
+  "al wataniah|watani noir al wataniah": "img/arabes/al-wataniah-watani-noir-al-wataniah.webp",
+  "armaf|armaf club de nuit elite": "img/arabes/armaf-armaf-club-de-nuit-elite.webp",
+  "armaf|armaf club de nuit intenso fuego": "img/arabes/armaf-armaf-club-de-nuit-intenso-fuego.webp",
+  "armaf|armaf dunescape dubai": "img/arabes/armaf-armaf-dunescape-dubai.webp",
+  "armaf|armaf elixir odyssey mandarin sky": "img/arabes/armaf-armaf-elixir-odyssey-mandarin-sky.webp",
+  "armaf|armaf infinity silver": "img/arabes/armaf-armaf-infinity-silver.webp",
+  "armaf|armaf overdose club de nuit intense": "img/arabes/armaf-armaf-overdose-club-de-nuit-intense.webp",
+  "armaf|armaf splash eba": "img/arabes/armaf-armaf-splash-eba.webp",
+  "armaf|armaf splash enigma": "img/arabes/armaf-armaf-splash-enigma.webp",
+  "armaf|armaf splash kaya": "img/arabes/armaf-armaf-splash-kaya.webp",
+  "armaf|armaf splash legacy": "img/arabes/armaf-armaf-splash-legacy.webp",
+  "armaf|armaf splash lyna": "img/arabes/armaf-armaf-splash-lyna.webp",
+  "armaf|club de nuit iconic armaf masculino": "img/arabes/armaf-club-de-nuit-iconic-armaf-masculino.webp"
 });
 function obterFotoProduto(marca, nome) {
   const normalizarFoto = (valor) => String(valor ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
   return FOTOS_PRODUTOS[`${normalizarFoto(marca)}|${normalizarFoto(nome)}`] || null;
 }
-
-console.log(
-  "TESTE FOTO AUTOMATICA:",
-  obterFotoProduto("AFNAN", "9AM DIVE AFNAN")
-);
 /* EBG_IMAGE_MAP_END */
 
 
@@ -72,21 +78,9 @@ console.log(
     ["CAROLINA HERRERA", /^212 VIP ROSE EDP FEM(?:\s|$)/, "img/importado-12-carolina-herrera-212-vip-rose.jpg"]
   ];
   const resolverFotoImportado = (marca, nome) => {
-  const fotoAutomatica = obterFotoProduto(marca, nome);
-
-  if (fotoAutomatica) {
-    return fotoAutomatica;
-  }
-
-  const encontrado = FOTOS_IMPORTADOS.find(
-    ([marcaFoto, padrao]) =>
-      marcaFoto === marca && padrao.test(nome)
-  );
-
-  return encontrado
-    ? encontrado[2]
-    : criarPlaceholder(marca, nome);
- };
+    const encontrado = FOTOS_IMPORTADOS.find(([marcaFoto, padrao]) => marcaFoto === marca && padrao.test(nome));
+    return encontrado ? encontrado[2] : criarPlaceholder(marca, nome);
+  };
   const obterTipo = nome => {
     if (/\b(COFFRET|KIT)\b/.test(nome)) return "Kit";
     if (/EXTRAIT DE PARFUM/.test(nome)) return "Extrait de Parfum";
@@ -612,12 +606,10 @@ console.log(
     return "Perfume árabe";
   };
   const resolverFotoArabe = (marca, nome) => {
-      const fotoAutomatica = obterFotoProduto(marca, nome);
-
-      if (fotoAutomatica) {
-       return fotoAutomatica;
-      }
-    
+    /*
+     * Não depende de variável externa: evita ReferenceError durante o carregamento
+     * e mantém fotos específicas apenas quando o arquivo correspondente existe.
+     */
     switch (`${marca}|${nome}`) {
       case "LATTAFA|FAKHAR BLACK MAN LATTAFA MASCULINO":
         return "img/arabe-01-lattafa-fakhar-lattafa-black.jpg";
@@ -1052,13 +1044,6 @@ console.log(
     criarProdutoArabe(393, "BIDAYA", "HABIBI KING MASCULINO - BIDAYA", "100 ml", 299),
     criarProdutoArabe(394, "BIDAYA", "MAKTUB LA VIE UNISSEX - BIDAYA", "100 ml", 299)
   ];
-
-  console.log(
-  "TESTE PRODUTO CRIADO:",
-  ARABES.find(produto =>
-    produto.n.includes("9AM DIVE AFNAN")
-  )
- );
   if (ARABES.length !== 393) {
     throw new Error(`Catálogo árabe completo incompleto: ${ARABES.length} de 393 produtos carregados.`);
   }
