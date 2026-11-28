@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T16:05:48.088648+00:00",
+  "group_key": "arabes|french avenue|french avenue haydan",
+  "query": "\"FRENCH AVENUE FRENCH AVENUE HAYDAN\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://theperfumeqatar.com/cdn/shop/files/IMG-8372.jpg?v=1749814374",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.nyMNT7FtSbgiApChxh5rUQHaHa&pid=15.1",
+      "source_url": "https://theperfumeqatar.com/products/french-avenue-an-equestrian-series-haydan-edp-100ml",
+      "title": "Buy French Avenue An Equestrian Series Haydan Edp 100ML For Men",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 750,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=theperfumeqatar.com"
+    },
+    {
+      "image_url": "https://theperfumepalette.com/cdn/shop/files/13_1.jpg?v=1747695420",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.qNTDL0VjRSqI28iStTQYIQHaHa&pid=15.1",
+      "source_url": "https://theperfumepalette.com/products/french-avenue-haydan-edp-decants",
+      "title": "French Avenue Haydan EDP Decants – The Perfume Palette",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 2048,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=theperfumepalette.com"
+    },
+    {
+      "image_url": "https://media.parfumo.com/user_imagery/62/62_0e8f5ae9253f1ee816a2367ff072e6bc4a8eca08_1200.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.M07HSC2Vcev_4LE4iLAM4AHaJ4&pid=15.1",
+      "source_url": "https://www.parfumo.com/Perfumes/french-avenue/haydan",
+      "title": "Haydan by French Avenue » Reviews & Perfume Facts",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=parfumo.com"
+    },
+    {
+      "image_url": "https://jotasperfume.com/cdn/shop/files/4180cnyFMKL._SL1500.jpg?v=1760118958&width=1200",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.JCtlBirGkhHrsvzZdcaVCAHaLG&pid=15.1",
+      "source_url": "https://jotasperfume.com/products/an-equestrian-series-haydan-french-avenue",
+      "title": "An Equestrian Series Haydan French Avenue – Jota's Perfume",
+      "provider": "web-ddgs",
+      "width": 1001,
+      "height": 1500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=jotasperfume.com"
+    },
+    {
+      "image_url": "https://royalsperfume.com/cdn/shop/files/an-equestrian-series-haydan-by-french-avenue-edp.jpg?v=1751525631",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.iDfSJHPJqwrJD2ctEXXTnAHaJQ&pid=15.1",
+      "source_url": "https://www.royalsperfume.com/products/an-equestrian-series-haydan-by-fragrance-world-100ml",
+      "title": "An Equestrian Series Haydan by French Avenue 100ml | Royalsperfume.com",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1350,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=royalsperfume.com"
+    }
+  ]
+}

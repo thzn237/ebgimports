@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:41:19.772582+00:00",
+  "group_key": "importados|versace|versace versense edt fem",
+  "query": "\"VERSACE VERSACE VERSENSE EDT FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.vnda.com.br/dolcevitaperfumes/2023/04/28/10_4_6_683_8011003997022202.jpg?v=1682689846",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.h5CIdMZ17KiH26m7_sGI9QHaHa&pid=15.1",
+      "source_url": "https://www.dolcevitaperfumes.com.br/produto/versense-versace-perfume-feminino-eau-de-toilette-100ml-10005",
+      "title": "Versense Versace Perfume Feminino Eau de Toilette 100ml - DOLCE VITA",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=dolcevitaperfumes.com.br"
+    },
+    {
+      "image_url": "https://cdn.vnda.com.br/1200x/dolcevitaperfumes/2023/04/28/10_4_6_681_8011003997022203.jpg?v=1682689846",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.3Jn2Y9mc0mK3c_lqvKN-PgHaHa&pid=15.1",
+      "source_url": "https://www.dolcevitaperfumes.com.br/produto/versense-versace-perfume-feminino-eau-de-toilette-100ml-10005",
+      "title": "Versense Versace Perfume Feminino Eau de Toilette 100ml - DOLCE VITA",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=dolcevitaperfumes.com.br"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/I/511QgyQufvL._AC_SL1024_.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.ssnorNntq6iyjBVwhEqoDgHaEG&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Perfume-Versense-Feminino-Toilette-100ml/dp/B002XQ1YOU",
+      "title": "Versace Versense Feminino Eau de Toilette - 100 ml : Amazon.com.br: Beleza",
+      "provider": "web-ddgs",
+      "width": 938,
+      "height": 519,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://fraguru.com/photogram/p1200/hv/bg/a1q4YbEAOlCtxpk2.jpg",
+      "thumbnail_url": "https://ts4.explicit.bing.net/th?id=OIP.SqXtCYd-Shdj4oOliUteAQHaJk&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Versace/Versense-5752.html",
+      "title": "Versense Versace perfume - a fragrância Feminino 2009",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1551,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragrantica.com.br"
+    }
+  ]
+}

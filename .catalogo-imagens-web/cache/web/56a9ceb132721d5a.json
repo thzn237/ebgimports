@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:20:03.115126+00:00",
+  "group_key": "arabes|lattafa|pisa masculino lattafa",
+  "query": "\"LATTAFA PISA MASCULINO LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/695e9e9a46caf/15404416383-perfume-arabe-pisa-lattafa-masculino-edp-100ml-2-695e9eaee418f.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.kfmsmaU84C_vMSXDpwQTMAHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-pisa-lattafa-masculino-edp-100ml/",
+      "title": "Comprar Perfume Arabe Pisa Lattafa Masculino EDP 100ml - a partir de R ...",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=brandcollectionatacado.com.br"
+    },
+    {
+      "image_url": "https://lattafaperfumes.cl/wp-content/uploads/2024/11/01LATPPISAEPUUN100.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.dj7zgaOIdGo360MiSKugLAHaHa&pid=15.1",
+      "source_url": "https://lattafaperfumes.cl/producto/lattafa-pride-pisa-edp-100-ml/",
+      "title": "Lattafa Pride Pisa EDP 100 ML - Envío a Todo Chile",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=lattafaperfumes.cl"
+    },
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/695e9e9a46caf/15404416390-perfume-arabe-pisa-lattafa-masculino-edp-100ml-3-695e9eb5275a8.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.RaCRRvYSHMxBjsuAaRBGlwHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-pisa-lattafa-masculino-edp-100ml/",
+      "title": "Comprar Perfume Arabe Pisa Lattafa Masculino EDP 100ml - a partir de R ...",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=brandcollectionatacado.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_938020-MLA95951987668_102025-E.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.QP7jsgm-m4lSx1L0HutkFwHaHa&pid=15.1",
+      "source_url": "https://lista.mercadolivre.com.br/perfume-pisa-lattafa",
+      "title": "Perfume Pisa Lattafa | Mercado Livre",
+      "provider": "web-ddgs",
+      "width": 560,
+      "height": 560,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=lista.mercadolivre.com.br"
+    }
+  ]
+}

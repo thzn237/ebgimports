@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:22:01.688152+00:00",
+  "group_key": "arabes|maison al hambra|jorge di profumo masculino maison",
+  "query": "\"MAISON AL HAMBRA JORGE DI PROFUMO MASCULINO MAISON\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/maison-alhambra-jorge-di-profumo-edp-30-ml-Silk-Perfumes-1.png?v=1773254247&width=1214",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.BG0mj7t3itBVsnAiqSE5sQHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/maison-alhambra-jorge-di-profumo-edp-30-ml",
+      "title": "Maison Alhambra Jorge Di Profumo Edp 30 ml – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=silkperfumes.cl"
+    },
+    {
+      "image_url": "https://www.perfumepur.com/cdn/shop/files/maison-alhambra-jorge-di-profumo-by-maison-alhambra-for-men-eau-de-parfum-spray-34-oz-perfumepur-com.webp?v=1764433058",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.kk0p2_yBlHCSnzRi9FrL2QHaHa&pid=15.1",
+      "source_url": "https://www.perfumepur.com/products/maison-alhambra-jorge-di-profumo-by-maison-alhambra-for-men",
+      "title": "Maison Alhambra Jorge Di Profumo by Maison Alhambra for Men ...",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 750,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=perfumepur.com"
+    },
+    {
+      "image_url": "https://perfumesarabes.pe/wp-content/uploads/2024/05/Maison-Alhambra-Jorge-Di-Profumo-Perfumes-Arabes.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.wXLvE2P7z5xDZ9QO4SwdiAHaJQ&pid=15.1",
+      "source_url": "https://perfumesarabes.pe/by-maison-alhambra/jorge-di-profumo-aqua-maison-alhambra/",
+      "title": "Jorge Di Profumo Aqua | Maison Alhambra | Disponible en Perfumes Arabes ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=perfumesarabes.pe"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1144493/perfume_jorge_di_profumo_eau_de_parfum_maison_alhambra_100ml_masculino_6305_2_58cbe52b5b4a379254f459b74e95e055.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.WMvlK1tKN5JU9Fm3TpXgVQHaHa&pid=15.1",
+      "source_url": "https://www.lamsperfumes.com.br/perfumes/perfume-jorge-di-profumo-eau-de-parfum-maison-alhambra-100ml-masculino",
+      "title": "Perfume Jorge Di Profumo Eau de Parfum Maison Alhambra Masculino 100ml ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=lamsperfumes.com.br"
+    }
+  ]
+}

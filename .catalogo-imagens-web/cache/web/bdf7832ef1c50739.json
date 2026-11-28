@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:06:25.302240+00:00",
+  "group_key": "arabes|french avenue|french avenue veneno scarlet",
+  "query": "\"FRENCH AVENUE FRENCH AVENUE VENENO SCARLET\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22FRENCH+AVENUE+FRENCH+AVENUE+VENENO+SCARLET%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

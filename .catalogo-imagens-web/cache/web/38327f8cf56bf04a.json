@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:20:11.883107+00:00",
+  "group_key": "arabes|lattafa|raneen lattafa",
+  "query": "\"LATTAFA RANEEN LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_602983-MLA110951374275_042026-E-perfume-arabe-lattafa-raneen.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.yWfoxVq7GCTgc84TH5s1KwHaHa&pid=15.1",
+      "source_url": "https://lista.mercadolivre.com.br/perfume-lattafa-asdaaf-raneen-para-mulheres-80-ml",
+      "title": "Perfume Lattafa Asdaaf Raneen Para Mulheres 80 Ml | Mercado Livre",
+      "provider": "web-ddgs",
+      "width": 560,
+      "height": 560,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=lista.mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/27f04d36-fa92-4c35-881e-738b57aaaeaf.__CR0,0,970,600_PT0_SX970_V1___.png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.yMfkizvJFNo2wwsyvXrwrgHaEl&pid=15.1",
+      "source_url": "https://www.amazon.com/Lattafa-Asdaaf-Raneen-Women-Parfum/dp/B0DYWSBHM6",
+      "title": "Amazon.com : Lattafa Asdaaf Raneen for Women Eau de Parfum Spray, 2.7 ...",
+      "provider": "web-ddgs",
+      "width": 970,
+      "height": 600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=amazon.com"
+    },
+    {
+      "image_url": "https://www.dubaiperfumeparadise.co.za/wp-content/uploads/2025/06/066f0c238d2c472f969a017881e526ce.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.ahSRnZkozHdf4C_w1gBtOgHaJ4&pid=15.1",
+      "source_url": "https://www.dubaiperfumeparadise.co.za/product/raneen-by-asdaaf/",
+      "title": "Raneen by Asdaaf sister co of Lattafa – Dubai Perfume Paradise",
+      "provider": "web-ddgs",
+      "width": 960,
+      "height": 1280,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=dubaiperfumeparadise.co.za"
+    },
+    {
+      "image_url": "https://dubaiperfumesa.co.za/cdn/shop/files/RANEEN-LATTAFA-80ML-EDP-south-africa-2_540x@2x.png?v=1776610753",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.JeZo26gfGvK8EQk50Q63sAHaHa&pid=15.1",
+      "source_url": "https://dubaiperfumesa.co.za/products/raneen-asdaaf-edp",
+      "title": "Raneen Eau De Parfum 80ml - Lattafa – Dubai perfumes SA",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=dubaiperfumesa.co.za"
+    }
+  ]
+}

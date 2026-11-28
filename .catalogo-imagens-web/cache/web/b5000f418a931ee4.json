@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:39:39.499070+00:00",
+  "group_key": "importados|rabanne|phantom in red parfum elixir masc",
+  "query": "\"RABANNE PHANTOM IN RED PARFUM ELIXIR MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.dooca.store/171193/products/img-0747-jddya.jpeg?v=1775975329&webp=0",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.HUvEwY-ZS0M6NxhnzxqCdAHaHa&pid=15.1",
+      "source_url": "https://www.biabeeperfumaria.com.br/phantom-in-red-elixir-rabanne-parfum-refilavel-perfume-masculino",
+      "title": "Rabanne Phantom in Red Elixir Parfum - Perfume Masculino - Flaconete ...",
+      "provider": "web-ddgs",
+      "width": 1002,
+      "height": 1002,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=biabeeperfumaria.com.br"
+    },
+    {
+      "image_url": "https://www.perfumedirect.com/cdn/shop/files/paco-rabanne-men-s-aftershave-paco-rabanne-phantom-in-red-elixir-parfum-men-s-aftershave-spray-100ml-1227525121.png?v=1773765850",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.-TGAgwbBtxK957VbkpmXrAHaHa&pid=15.1",
+      "source_url": "https://www.perfumedirect.com/products/paco-rabanne-phantom-in-red-elixir-parfum-mens-aftershave-spray-100ml",
+      "title": "Paco Rabanne Phantom In Red Elixir Parfum 50ml 100ml | Pe...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 94,
+      "token_coverage": 0.8,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/5; domínio=perfumedirect.com"
+    },
+    {
+      "image_url": "https://i1.perfumesclub.com/grande/214296-2.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.wGeufDmHcVaOsYAEwSfg_wHaHa&pid=15.1",
+      "source_url": "https://www.perfumesclub.nl/nl/paco-rabanne/phantom-in-red-parfum-elixir-eau-de-parfum-recarga/p_741970/",
+      "title": "PHANTOM IN RED PARFUM ELIXIR parfum Type Parfum - Perfumes Club",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 94,
+      "token_coverage": 0.8,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/5; domínio=perfumesclub.nl"
+    },
+    {
+      "image_url": "https://media.theperfumeshop.com/medias/sys_master/root/hb4/h94/10369830715422/tile4/tile4.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.wTCi3a8WkmdDrttUdwpjUwHaHa&pid=15.1",
+      "source_url": "https://www.theperfumeshop.com/rabanne/phantom-in-red-elixir/parfum-spray/p/68170PRFJU?varSel=1326178",
+      "title": "Rabanne Phantom In Red Elixir Parfum Spray 50ML | The Perfume Shop",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 94,
+      "token_coverage": 0.8,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/5; domínio=theperfumeshop.com"
+    }
+  ]
+}

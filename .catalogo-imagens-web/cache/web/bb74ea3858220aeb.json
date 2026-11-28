@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:22:59.013147+00:00",
+  "group_key": "arabes|maison asrar|aura vanilla asrar",
+  "query": "\"MAISON ASRAR AURA VANILLA ASRAR\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://media.parfumo.com/user_imagery/89/89_e34cafbe91e3cbfd8bfc99f69844795371145d62_1200.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP._0oAjC-tMPjLYLiuSwk86AHaJ4&pid=15.1",
+      "source_url": "https://www.parfumo.com/Perfumes/maison-asrar/vanilla-aura",
+      "title": "Vanilla Aura by Maison Asrar » Reviews & Perfume Facts",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=parfumo.com"
+    },
+    {
+      "image_url": "https://perfumebytay.co.za/cdn/shop/files/ChatGPT_Image_Feb_16_2026_at_11_09_04_AM.png?v=1771232970&width=1445",
+      "thumbnail_url": "https://ts2.explicit.bing.net/th?id=OIP._gcG7e5WVxCgsKlNOQREsQHaLH&pid=15.1",
+      "source_url": "https://perfumebytay.co.za/products/vanilla-aura-by-maison-asrar-100ml",
+      "title": "Vanilla Aura by Maison Asrar 100ml – Perfume By Tay",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1536,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumebytay.co.za"
+    },
+    {
+      "image_url": "https://perfumepalace.in/cdn/shop/files/maison-asrar-unisex-vanilla-aura-edp-spray-34-oz-fragrances-6290362164944_4.jpg?v=1769755218&width=1080",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.g8yeTp4yHvxEJcRlrmVq8wHaHa&pid=15.1",
+      "source_url": "https://perfumepalace.in/products/maison-asrar-vanilla-aura-eau-de-parfum-100ml-for-woman",
+      "title": "Maison Asrar Vanilla Aura Eau De Parfum 100ml For Woman | Maison Asrar",
+      "provider": "web-ddgs",
+      "width": 900,
+      "height": 900,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumepalace.in"
+    },
+    {
+      "image_url": "https://nrperfumesarabes.com/cdn/shop/files/IMG-0614.png?v=1765224202&width=990",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.NErq5hkI1FezEexiV31ZYwHaHa&pid=15.1",
+      "source_url": "https://nrperfumesarabes.com/products/vanilla-aura-maison-asrar",
+      "title": "Vanilla Aura Maison Asrar – Perfume Árabe Mujer | NR Perfumes – NR ...",
+      "provider": "web-ddgs",
+      "width": 990,
+      "height": 990,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=nrperfumesarabes.com"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:50:21.276743+00:00",
+  "group_key": "arabes|aurora scents|gemini and gemini bloom aurora",
+  "query": "\"AURORA SCENTS GEMINI & GEMINI BLOOM AURORA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://productosdelujo.cl/cdn/shop/files/GeminiBloomAuroraScentsEdp50MlMujer.jpg?v=1723650243&width=1700",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.vDIj5gZOV0cJfR2pWSZOgAHaHa&pid=15.1",
+      "source_url": "https://productosdelujo.cl/products/gemini-bloom-aurora-scents-edp-50ml-mujer",
+      "title": "Gemini Bloom Aurora Scents Edp 50Ml Mujer",
+      "provider": "web-ddgs",
+      "width": 1700,
+      "height": 1700,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=productosdelujo.cl"
+    },
+    {
+      "image_url": "https://productosdelujo.cl/cdn/shop/files/GeminiBloomAuroraScentsEdp50MlMujer_1_2048x.jpg?v=1723650243",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.jyLIylq5ry4De5Wqd6uZigHaHa&pid=15.1",
+      "source_url": "https://productosdelujo.cl/products/gemini-bloom-aurora-scents-edp-50ml-mujer",
+      "title": "Gemini Bloom Aurora Scents Edp 50Ml Mujer - Productos de Lujo",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=productosdelujo.cl"
+    },
+    {
+      "image_url": "https://www.worldshop.com.py/img/51736/produtos/960/a6ad614e735befdee775fecadb7017d8.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.R30CJHG9oF9VZatDV8NPNwHaHa&pid=15.1",
+      "source_url": "https://www.worldshop.com.py/produto/aurora-scents-perfume-femenino--gemini-bloom-edp--2x50ml-51736.html",
+      "title": "AURORA SCENTS PERFUME FEMENINO GEMINI BLOOM EDP 2X50ML | World Shop",
+      "provider": "web-ddgs",
+      "width": 960,
+      "height": 960,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=worldshop.com.py"
+    },
+    {
+      "image_url": "https://dcdn-us.mitiendanube.com/stores/004/812/632/products/imagem-do-whatsapp-de-2025-05-26-as-11-08-06_cddd916b-1bea275ae3192fbaff17482690618602-480-0.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.cVIOYeSTJwvaKcDcmL0HhQHaJ4&pid=15.1",
+      "source_url": "https://www.laneparfum.com.br/produtos/aurora-scents-gemini-gemini-bloom-eau-de-parfum-for-50ml-x-50ml-100ml/",
+      "title": "AURORA SCENTS Gemini & Gemini Bloom Eau de Parfum for 50ml x 50ml (100ml)",
+      "provider": "web-ddgs",
+      "width": 480,
+      "height": 640,
+      "score": 85,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=laneparfum.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/secundar/o.117897.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.eijxHviLyUM-YPGdVadT6AHaHa&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Aurora-Scents/Gemini-Noir-94044.html",
+      "title": "Gemini Noir Aurora Scents Colônia - a fragrância Masculino 2024",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=fragrantica.com.br"
+    }
+  ]
+}

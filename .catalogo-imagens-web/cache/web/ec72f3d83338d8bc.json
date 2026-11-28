@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:31:02.049086+00:00",
+  "group_key": "importados|carolina herrera|good girl bowtastic edp fem laco no sapato",
+  "query": "\"CAROLINA HERRERA GOOD GIRL BOWTASTIC EDP FEM (LAÇO NO SAPATO)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1255763/carolina_herrera_good_girl_bowtastic_feminino_eau_de_parfum_80ml_10445_3_6c0109947079aa0d3f5257662829697f.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.bAEJlHB5qg0_UldmKClpfwHaHa&pid=15.1",
+      "source_url": "https://www.aumaperfumaria.com.br/perfumes/perfumes-femininos/carolina-herrera-good-girl-bowtastic-feminino-eau-de-parfum-80ml",
+      "title": "Carolina Herrera - Good Girl Bowtastic Perfume Feminino Marcante",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 82,
+      "token_coverage": 0.714,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/7; domínio=aumaperfumaria.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1255763/carolina_herrera_good_girl_blush_bowtastic_eau_de_parfum_80ml_10221_4_a24d94b032a72256bf2ac2bffd50414d.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.ok2UsDKnIla_KsK__VBBTQHaHa&pid=15.1",
+      "source_url": "https://www.aumaperfumaria.com.br/perfumes/perfumes-femininos/carolina-herrera-good-girl-blush-bowtastic-eau-de-parfum-80ml",
+      "title": "Carolina Herrera -Good Girl Blush Bowtastic Fragrância feminina ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 82,
+      "token_coverage": 0.714,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/7; domínio=aumaperfumaria.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/secundar/o.137379.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.BnNIz3bES47t9FHTAeTl8QHaHa&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Carolina-Herrera/Good-Girl-Bowtastic-Edition-111761.html",
+      "title": "Good Girl Bowtastic Edition Carolina Herrera perfume - a novo ...",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 83,
+      "token_coverage": 0.571,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=4/7; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://www.perfumenz.co.nz/cdn/shop/files/carolina-good-girl-bowtastic_1400x1400.png?v=1764824202",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.0WBYpkbkX6NDLTxTfnlRqQHaHa&pid=15.1",
+      "source_url": "https://www.perfumenz.co.nz/products/good-girl-bowtastic-by-carolina-herrera-80ml-edp",
+      "title": "Good Girl Bowtastic by Carolina Herrera 80ml EDP — Perfume NZ",
+      "provider": "web-ddgs",
+      "width": 1400,
+      "height": 1400,
+      "score": 77,
+      "token_coverage": 0.429,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=3/7; domínio=perfumenz.co.nz"
+    }
+  ]
+}

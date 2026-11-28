@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:40:48.641704+00:00",
+  "group_key": "importados|valentino|donna yellow edp fem validade ate 08 2027",
+  "query": "\"VALENTINO DONNA YELLOW EDP FEM (VALIDADE ATÉ 08/2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://invictosperfumeria.com/wp-content/uploads/2024/12/VALENTINO-DONNA-BORN-IN-ROMA-YELLOW-DREAM-2-scaled.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.7c3aHIDL2ipnWKZmQilaWQHaJ4&pid=15.1",
+      "source_url": "https://invictosperfumeria.com/product/valentino-donna-yellow-dream-100ml/",
+      "title": "VALENTINO DONNA YELLOW DREAM 100ml - Invictos Perfumeria",
+      "provider": "web-ddgs",
+      "width": 1920,
+      "height": 2560,
+      "score": 76,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=invictosperfumeria.com"
+    },
+    {
+      "image_url": "https://cdnx.jumpseller.com/luxury-red/image/55041449/resize/1200/1200?1728857067",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.1Xop76meYo9yAmYR9IYbmwHaHa&pid=15.1",
+      "source_url": "https://perfumesluxuryred.cl/valentino-donna-yellow-dream-edp-100ml-tester",
+      "title": "Valentino Donna Yellow Dream Edp 100ml Tester",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 76,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=perfumesluxuryred.cl"
+    },
+    {
+      "image_url": "https://invictosperfumeria.com/wp-content/uploads/2024/12/VALENTINO-DONNA-BORN-IN-ROMA-YELLOW-DREAM-3-scaled.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.GKtdoDkI8jCh2VJfaSSxQAHaJ4&pid=15.1",
+      "source_url": "https://invictosperfumeria.com/product/valentino-donna-yellow-dream-100ml/",
+      "title": "VALENTINO DONNA YELLOW DREAM 100ml - Invictos Perfumeria",
+      "provider": "web-ddgs",
+      "width": 1920,
+      "height": 2560,
+      "score": 76,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=invictosperfumeria.com"
+    },
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/vs/gr/9owb1xGMYJWvGvRl.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.HlTpCPLYo9y5D0uJvjfxSwHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Valentino/Valentino-Donna-Born-In-Roma-Yellow-Dream-64615.html",
+      "title": "Valentino Donna Born In Roma Yellow Dream Valentino perfume - a ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1600,
+      "score": 76,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=fragrantica.com.br"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:23:39.346103+00:00",
+  "group_key": "arabes|maison asrar|sunset in capri asrar",
+  "query": "\"MAISON ASRAR SUNSET IN CAPRI ASRAR\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.demeuresdoccitanie.fr/images/maison/modele-maison-charme-3d.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.MYTBtJFysJx8XD4ttiBNlgHaES&pid=15.1",
+      "source_url": "https://lab.cycleture.de/maison-dao-maison-immobilien-berlin/",
+      "title": "Maison Dao | Maison Immobilien Berlin – WMPVD",
+      "provider": "web-ddgs",
+      "width": 2560,
+      "height": 1484,
+      "score": -35,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/3; domínio=lab.cycleture.de"
+    },
+    {
+      "image_url": "https://maisons-moyse.fr/wp-content/uploads/2024/03/constructeur-maison-sur-mesure.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.LWUIvHQi2Oe-8O7rRcKWxAHaFj&pid=15.1",
+      "source_url": "https://maisons-moyse.fr/maison-126m2-4-pieces-orchamps-vennes/",
+      "title": "Votre terrain ou votre future maison - Maison à Orchamps Vennes ...",
+      "provider": "web-ddgs",
+      "width": 1900,
+      "height": 1425,
+      "score": -35,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/3; domínio=maisons-moyse.fr"
+    },
+    {
+      "image_url": "https://www.maisonsdulyonnais.fr/images/maison/09-melodia-modele-contemporain-maisons-bati-france.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.Nd6bTWSM36VoTlbY_lYyKgHaEc&pid=15.1",
+      "source_url": "https://www.maisonsdulyonnais.fr/modeles-maison/maison-individuelle.php?melodia-16",
+      "title": "Maison contemporaine plain-pied Melodia avec plans - Maisons du ...",
+      "provider": "web-ddgs",
+      "width": 2500,
+      "height": 1500,
+      "score": -35,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/3; domínio=maisonsdulyonnais.fr"
+    },
+    {
+      "image_url": "https://www.maisonsclairlogis.fr/wp-content/uploads/maison-individuelle-chartreuse_vue-avant.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP._c2all2j06gQ6pG8Oian6gHaEK&pid=15.1",
+      "source_url": "https://www.maisonsclairlogis.fr/plan-maison/nombre-de-chambres/3-chambres/",
+      "title": "Plan maison 3 chambres gratuit - Maisons Clair Logis",
+      "provider": "web-ddgs",
+      "width": 1920,
+      "height": 1080,
+      "score": -35,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/3; domínio=maisonsclairlogis.fr"
+    }
+  ]
+}

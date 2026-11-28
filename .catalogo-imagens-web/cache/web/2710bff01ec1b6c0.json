@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T16:05:50.770877+00:00",
+  "group_key": "arabes|french avenue|french avenue irida",
+  "query": "\"FRENCH AVENUE FRENCH AVENUE IRIDA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://lyko.com/globalassets/product-images/french-avenue-irida-extrait-de-parfum-w-100-ml-4122-126-0100_2.jpg?ref=603DD59ACD&w=960&h=960&mode=max&quality=75&format=jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.yTZyKoDyw2uNeqEsxl9ydwHaIH&pid=15.1",
+      "source_url": "https://lyko.com/en/french-avenue/french-avenue-irida-extrait-de-parfum-w-100-ml",
+      "title": "French Avenue Irida Extrait de Parfum 100 ml | lyko.com",
+      "provider": "web-ddgs",
+      "width": 876,
+      "height": 960,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=lyko.com"
+    },
+    {
+      "image_url": "https://tienperfume.vn/wp-content/uploads/2026/03/Review-nuoc-hoa-French-Avenue-Irida-Perfume-Extract-_-Tien-Perfume.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.FKGm_u6oHAV5cTkd06BRRgHaHa&pid=15.1",
+      "source_url": "https://tienperfume.vn/review-nuoc-hoa-french-avenue-irida-perfume-extract/",
+      "title": "Review nước hoa French Avenue Irida Perfume Extract - Tien Perfumes",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=tienperfume.vn"
+    },
+    {
+      "image_url": "https://orioudh.com/cdn/shop/files/irida-extrait-de-parfum-100ml-by-french-avenue-women-perfume-extrait-de-parfum-100ml-french-avenue-309937-1191457790.jpg?crop=center&height=2048&v=1757064936&width=2048",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.53qXC7ByMhCzkSCXSE9TbQHaHa&pid=15.1",
+      "source_url": "https://orioudh.com/products/irida-extrait-de-parfum-100ml-by-french-avenue-women-perfume-extrait-de-parfum-100ml",
+      "title": "Irida By French Avenue - Women Perfume - Extrait De Parfum 100 ml",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 2048,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=orioudh.com"
+    },
+    {
+      "image_url": "https://productosdelujo.cl/cdn/shop/files/FW93_2048x.png?v=1736177171",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.OU_6cHg8IlAFwUn_Z5hRmgHaHa&pid=15.1",
+      "source_url": "https://productosdelujo.cl/products/irida-extrait-french-avenue-edp-100ml-unisex",
+      "title": "Irida Extrait French Avenue Edp 100ML Unisex - Productos de Lujo",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=productosdelujo.cl"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-820lf-mnpwm7yz7f9d84",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.7OiOcrkuhYpmT0q1wc2GDQHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-French-Avenue-Irida-Extrait-Edp-Feminino-100ml-i.1791369879.58259960290",
+      "title": "Perfume French Avenue Irida Extrait Edp - Feminino 100ml | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=shopee.com.br"
+    }
+  ]
+}

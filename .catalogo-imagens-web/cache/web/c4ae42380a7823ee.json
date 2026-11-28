@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:36:18.851385+00:00",
+  "group_key": "importados|lancome|la vie est belle elixir edp fem validade ate 10 2027",
+  "query": "\"LANCÔME LA VIE EST BELLE ELIXIR EDP FEM (VALIDADE ATÉ 10/2027)\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22LANC%C3%94ME+LA+VIE+EST+BELLE+ELIXIR+EDP+FEM+%28VALIDADE+AT%C3%89+10%2F2027%29%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

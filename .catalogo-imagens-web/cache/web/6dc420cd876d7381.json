@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:29:16.224348+00:00",
+  "group_key": "importados|bvlgari|man in black edp masc",
+  "query": "\"BVLGARI MAN IN BLACK EDP MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://theeyeofjewelry.com/wp-content/uploads/2017/03/bvlgari-jewelry.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.oGRkDpQpNi-7XQKxtctAQAHaE8&pid=15.1",
+      "source_url": "https://theeyeofjewelry.com/bvlgari/bvlgari-news/how-did-bvlgari-manage-to-build-a-respectful-reputation-in-the-industry/",
+      "title": "How did Bvlgari manage to build a respectful reputation in the industry?",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 800,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=theeyeofjewelry.com"
+    },
+    {
+      "image_url": "https://media.bulgari.com/image/upload/f_auto,q_auto/v1733238038/homepage/xmas/24/JW-24_Xmas_BB_B01_Product01_1080x1080_nvtsjk.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.DOzWMzx3iHIueBfDpU0acQHaHa&pid=15.1",
+      "source_url": "https://www.bulgari.com/en-us/",
+      "title": "Fine Italian Jewelry, Watches and Luxury Goods | BVLGARI Official Store ...",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 61,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/4; domínio=bulgari.com"
+    },
+    {
+      "image_url": "https://media.bulgari.com/image/upload/f_auto,q_auto/cm/235632/data/0eaa6ebddcb3f2b2f2d705fe5ee30af0/landscape_ratio4x3/2000/lvcea-definitive.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.q3HfzzfFO7f7_lbp_FGgwAHaFj&pid=15.1",
+      "source_url": "https://www.bulgari.com/en-in/",
+      "title": "Fine Italian Jewellery, Watches and Luxury Goods | BVLGARI India",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 1500,
+      "score": 61,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/4; domínio=bulgari.com"
+    },
+    {
+      "image_url": "https://media.bulgari.com/image/upload/f_auto,q_auto/v1734606525/homepage/xmas/24/refresh-4/J-24_Xmas_Serpenti_Product02_1920x1080_sh7wjx.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.-379ax3-9ScInnZF6vXKeQHaEK&pid=15.1",
+      "source_url": "https://www.bulgari.com/en-ae/?dclid=CjgKEAiApOyqBhDis_bf95vQ_AISJACr4y-PyDK9k8E_Ci8ei1ikSm4agpoWofGm62Y8RjKcgjq1ZPD_BwE",
+      "title": "Fine Italian Jewellery, Watches and Luxury Goods | BVLGARI United Arab ...",
+      "provider": "web-ddgs",
+      "width": 1920,
+      "height": 1080,
+      "score": 61,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/4; domínio=bulgari.com"
+    }
+  ]
+}

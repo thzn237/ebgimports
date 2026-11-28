@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T02:12:20.820652+00:00",
+  "group_key": "arabes|al wataniah|watani noir al wataniah",
+  "query": "\"AL WATANIAH WATANI NOIR AL WATANIAH\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://arabmusk-eu.myshopify.com/cdn/shop/files/al-wataniah-watani-noir-eau-de-parfum-578.webp?v=1726605742&width=1946",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.lJBv8BAyPSDL6Rd3rrw9ggHaHa&pid=15.1",
+      "source_url": "https://arabmusk-eu.myshopify.com/en/products/al-wataniah-watani-noir-eau-de-parfum-perfume-unissex-100ml",
+      "title": "Al Wataniah Watani Noir - Al Wataniah - Eau de Parfum - Arabmusk ...",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=arabmusk-eu.myshopify.com"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88593.2x.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.FtZXpaQltr_t3l_gzidxYgHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.es/perfume/Al-Wataniah/Watani-Noir-88593.html",
+      "title": "Watani Noir Al Wataniah Colonia - una fragancia para Hombres 2021",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragrantica.es"
+    },
+    {
+      "image_url": "https://cdn.notinoimg.com/detail_main_hq/al_wataniah/5055810035280_02-o/watani-noir___250218.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.NkJMbYXLQ3hlRYRkivOxDgHaJG&pid=15.1",
+      "source_url": "https://www.notino.fr/al-wataniah/watani-noir-eau-de-parfum-pour-homme/",
+      "title": "Al Wataniah Watani Noir Eau de Parfum pour homme | notino.fr",
+      "provider": "web-ddgs",
+      "width": 814,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=notino.fr"
+    },
+    {
+      "image_url": "https://media.parfumo.com/perfume_imagery/0b/0b51db_watani-noir-al-wataniah_1200.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.kd8BA8i04BWvVj2RjzpR8QHaHn&pid=15.1",
+      "source_url": "https://www.parfumo.de/Parfums/Al_Wataniah/watani-noir",
+      "title": "Watani Noir von Al Wataniah » Meinungen & Duftbeschreibung",
+      "provider": "web-ddgs",
+      "width": 866,
+      "height": 890,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=parfumo.de"
+    },
+    {
+      "image_url": "https://cdn11.bigcommerce.com/s-nhruxm7d0j/images/stencil/710x910/products/613/1199/20230720_161729__95080.1689834295.jpg?c=1",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.1kKrq9Li0IOs0S9zqK4QTAHaJ4&pid=15.1",
+      "source_url": "https://perfumepalace.com.au/al-wataniah-watani-noir-for-men-edp-100ml/",
+      "title": "Al Wataniah Watani Noir for Men (EDP) - 100Ml",
+      "provider": "web-ddgs",
+      "width": 682,
+      "height": 910,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumepalace.com.au"
+    }
+  ]
+}

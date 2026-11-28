@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:30:05.020639+00:00",
+  "group_key": "importados|carolina herrera|212 nyc edt fem",
+  "query": "\"CAROLINA HERRERA 212 NYC EDT FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://media.istockphoto.com/id/2163807807/vector/the-carolinas-or-carolina-the-u-s-states-north-and-south-carolina-political-map.jpg?s=1024x1024&w=is&k=20&c=9wHU5BNXB1cd9Pc7duVcbLib9TkDh5jdxU3DW322hhI=",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.eVRESYeZ0AvC82CuvFCvpAHaFC&pid=15.1",
+      "source_url": "https://www.istockphoto.com/vector/the-carolinas-or-carolina-the-u-s-states-north-and-south-carolina-political-map-gm2163807807-584132867",
+      "title": "The Carolinas Or Carolina The Us States North And South Carolina ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 697,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=istockphoto.com"
+    },
+    {
+      "image_url": "https://c8.alamy.com/comp/2XMC5GD/the-carolinas-or-simply-carolina-us-states-north-and-south-carolina-gray-political-map-with-borders-and-capitals-raleigh-and-columbia-2XMC5GD.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.7Y8rPgofim5LDlN5QS9CKwHaFj&pid=15.1",
+      "source_url": "https://www.alamy.com/the-carolinas-or-simply-carolina-us-states-north-and-south-carolina-gray-political-map-with-borders-and-capitals-raleigh-and-columbia-image614923805.html",
+      "title": "The Carolinas or simply Carolina, U.S. states North and South Carolina ...",
+      "provider": "web-ddgs",
+      "width": 1300,
+      "height": 975,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=alamy.com"
+    },
+    {
+      "image_url": "https://a.cdn-hotels.com/gdcs/production145/d549/35d260f0-cb9e-4f69-9298-69df699ed636.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.8xSml5psLHaDxyHayn0zYwHaE7&pid=15.1",
+      "source_url": "https://uk.hotels.com/go/usa/best-beaches-south-carolina",
+      "title": "10 Best Beaches in South Carolina - Head Out of Columbia on a Road Trip ...",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1066,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=uk.hotels.com"
+    },
+    {
+      "image_url": "https://a.cdn-hotels.com/gdcs/production172/d547/358b5807-5afe-4425-b54b-56e163588961.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.WHaC5aKZu1u64Ug--H0oZQHaE7&pid=15.1",
+      "source_url": "https://www.hotels.com/go/usa/best-beaches-north-carolina",
+      "title": "10 Best Beaches in North Carolina - Head Out of Charlotte on a Road ...",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1066,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=hotels.com"
+    }
+  ]
+}

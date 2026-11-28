@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:32:57.178429+00:00",
+  "group_key": "importados|giorgio armani|power of you edp fem",
+  "query": "\"GIORGIO ARMANI POWER OF YOU EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.sephora.com.br/on/demandware.static/-/Sites-masterCatalog_Sephora/pt_BR/dwef266c32/images/hi-res-BR/Frag/2026/Armani/POWER+OF+YOU/90ML-1.1.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.K1E1-_gA9lMy5Lnzzw27OgHaHa&pid=15.1",
+      "source_url": "https://www.sephora.com.br/perfume-giorgio-armani-power-of-you-feminino-eau-de-parfum-88995387-88995387.html",
+      "title": "PERFUME GIORGIO ARMANI POWER OF YOU FEMININO EAU DE PARFUM - SEPHORA",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=sephora.com.br"
+    },
+    {
+      "image_url": "https://amobeleza.vtexassets.com/arquivos/ids/329785-800-auto?v=639106443537300000&width=800&height=auto&aspect=true",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.2a6D7LeIL7CdEwHMCFR_IgHaHa&pid=15.1",
+      "source_url": "https://www.amobeleza.com.br/perfume-giorgio-armani-emporio-power-of-you-feminino-eau-de-parfum-30ml/p",
+      "title": "Armani Emporio Power Of You EDP 30ml | AMOBELEZA",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=amobeleza.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/s6/ip/QH1CbDcfULtZhTZe.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.-5rkQtHA08fHeL6o9DJW3AAAAA&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Giorgio-Armani/Power-Of-You-121870.html",
+      "title": "Power Of You Giorgio Armani perfume - a novo fragrância Feminino 2026",
+      "provider": "web-ddgs",
+      "width": 474,
+      "height": 663,
+      "score": 93,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://www.perfumesecompanhia.pt/dw/image/v2/BGXV_PRD/on/demandware.static/-/Sites-master-catalog-pc/default/dwfdac9b78/images/hi-res/P01/436638_363958.jpg?sw=1080&sh=1080&sm=fit",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.YG6VbgqvMQRjO9UiUhTdmgHaHa&pid=15.1",
+      "source_url": "https://www.perfumesecompanhia.pt/pt/giorgio-armani-power-of-you-eau-de-parfum/436638.html",
+      "title": "Power of You - Eau de Parfum - Giorgio Armani | Perfumes e Companhia",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 91,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=perfumesecompanhia.pt"
+    }
+  ]
+}

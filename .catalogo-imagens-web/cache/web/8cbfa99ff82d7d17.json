@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:18:11.858688+00:00",
+  "group_key": "arabes|lattafa|khamrah tradicional lattafa unissex",
+  "query": "\"LATTAFA KHAMRAH TRADICIONAL LATTAFA UNISSEX\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.perfumenetwork.in/cdn/shop/files/Lattafa_Khamrah_Eau_de_Parfum_1024x1024.png?v=1724091904",
+      "thumbnail_url": "https://ts1.explicit.bing.net/th?id=OIP.oBD0Solg-gWLwjAeu4AndwHaHa&pid=15.1",
+      "source_url": "https://www.perfumenetwork.in/products/lattafa-khamrah-qahwa-eau-de-parfum",
+      "title": "Lattafa Khamrah Qahwa Eau de Parfum – Perfume Network India",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=perfumenetwork.in"
+    },
+    {
+      "image_url": "https://emiratesoud.co.uk/cdn/shop/files/Khamrah-Perfume-100ml-EDP-Lattafa-153337882.jpg?v=1732556798",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP._GuWtLhuIx01uf5Ej29T7AHaHa&pid=15.1",
+      "source_url": "https://emiratesoud.co.uk/collections/lattafa",
+      "title": "Buy Lattafa Perfumes in UK | Khamrah, Asad, Yara & 190+ More",
+      "provider": "web-ddgs",
+      "width": 1956,
+      "height": 1956,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=emiratesoud.co.uk"
+    },
+    {
+      "image_url": "https://fragrancesfinder.com/wp-content/uploads/2025/03/LATTAFA-Khamrah-Dukhan-2048x2048.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.YfkvxUttXGS8Fmn0fkFFdQHaHa&pid=15.1",
+      "source_url": "https://fragrancesfinder.com/the-10-most-popular-lattafa-fragrances-affordable-luxury-at-its-best/",
+      "title": "The 10 Most Popular Lattafa Fragrances: Affordable Luxury at Its Best ...",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 2048,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=fragrancesfinder.com"
+    },
+    {
+      "image_url": "https://blog.vperfumes.com/wp-content/uploads/2025/04/best-lattafa-perfumes-1170x585.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.YqS_S6bWOczy1y1Mjm4rHQHaDt&pid=15.1",
+      "source_url": "https://blog.vperfumes.com/best-lattafa-perfumes/",
+      "title": "5+ Best Lattafa Perfumes We Can't Stop Wearing | V Perfumes Blog",
+      "provider": "web-ddgs",
+      "width": 1170,
+      "height": 585,
+      "score": 58,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=blog.vperfumes.com"
+    }
+  ]
+}

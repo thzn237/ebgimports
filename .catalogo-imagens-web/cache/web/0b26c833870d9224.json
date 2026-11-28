@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:51:29.063552+00:00",
+  "group_key": "arabes|french avenue|french avenue azzure aoud",
+  "query": "\"FRENCH AVENUE FRENCH AVENUE AZZURE AOUD\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0109/user/8107de219fea38342bc497fa7b87770421c2188ce31f888ee9163bd577364178/i-img1200x1200-17575631042202dcipel116690.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.wsgD4F48xGQpNPkkYgVZDgHaHa&pid=15.1",
+      "source_url": "https://auctions.yahoo.co.jp/jp/auction/n1199780203",
+      "title": "Yahoo!オークション - TOSHIBA DynaBook T554/76LG PT55476LBXG ノー...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=auctions.yahoo.co.jp"
+    },
+    {
+      "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0109/user/8107de219fea38342bc497fa7b87770421c2188ce31f888ee9163bd577364178/i-img1200x1200-17575631041289aovhnx374.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.V3_uboOc-OaS-TAbSfzpLAHaHa&pid=15.1",
+      "source_url": "https://auctions.yahoo.co.jp/jp/auction/n1199780203",
+      "title": "Yahoo!オークション - TOSHIBA DynaBook T554/76LG PT55476LBXG ノー...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=auctions.yahoo.co.jp"
+    },
+    {
+      "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0101/user/6b64dd62e17bceb3001c7b525b5b81d73e693e548649c12052b1d41232b717c5/i-img1200x1200-17362159588384ahgqal507279.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.RfOmxtDqxHki0BzFBB8-FwHaHa&pid=15.1",
+      "source_url": "https://auctions.yahoo.co.jp/jp/auction/h1168363758",
+      "title": "Yahoo!オークション - TOSHIBA 東芝 dynabook T554/76LG PT55476LBXG I...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=auctions.yahoo.co.jp"
+    },
+    {
+      "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0403/users/4d6544ccf1e4a50bedeb28cfb4f3126a95a0bcb4/i-img1200x900-1678615802kxfl6x63957.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.YVIxwbQ61gowQyD9gv3yAwHaFj&pid=15.1",
+      "source_url": "https://auctions.yahoo.co.jp/jp/auction/t1084715623",
+      "title": "Yahoo!オークション - 新品SSD500GB メモリ16GB Dynabook T554/76LG 第...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 900,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=auctions.yahoo.co.jp"
+    },
+    {
+      "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0204/user/311757470273d6be94725984b76fca487ac93665f78a3e21faeab364413d1383/i-img1200x900-17765748289927jrbjwd34.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.KcKy9WdAl2hS0etwF1kudQHaFj&pid=15.1",
+      "source_url": "https://auctions.yahoo.co.jp/jp/auction/u1227085753",
+      "title": "Yahoo!オークション - TOSHIBA dynabook T554/76LG Windows 11 i7 4700...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 900,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=auctions.yahoo.co.jp"
+    }
+  ]
+}

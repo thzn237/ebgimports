@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:27:59.095761+00:00",
+  "group_key": "importados|banderas|coffret icon splendida fem deo",
+  "query": "\"BANDERAS COFFRET ICON SPLENDIDA FEM + DEO\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://product-data.raiadrogasil.io/images/17920580.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.qyt_JQGOYd7lhztZZ62bugHaHa&pid=15.1",
+      "source_url": "https://www.drogasil.com.br/coffret-banderas-kit-perfume-feminino-the-icon-edp-deo-colonia-1422462.html",
+      "title": "Coffret Banderas Kit - Perfume Feminino The Icon Edp + Deo Colonia ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 86,
+      "token_coverage": 0.8,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/5; domínio=drogasil.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2621/2621551/produto/353076014/design-sem-nome--42--tka0ht2j9q.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.HBF09JJbMrBX8lAzTpf5iQHaHa&pid=15.1",
+      "source_url": "https://www.lsperfumaria.com.br/banderas-coffret-the-icon-splendid-edp-100ml-desodorante-150ml-feminino",
+      "title": "Banderas Coffret The Icon Splendid Edp 100ml + Deo Spray 150ml ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 86,
+      "token_coverage": 0.8,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/5; domínio=lsperfumaria.com.br"
+    },
+    {
+      "image_url": "https://product-data.raiadrogasil.io/images/19432111.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.pl8pGlhgKGGwJxyVoYOOUQHaHa&pid=15.1",
+      "source_url": "https://www.drogasil.com.br/kit-banderas-the-icon-splendid-feminino-edp-100ml-deo-150ml-1476303.html",
+      "title": "Kit Banderas The Icon Splendid Feminino - Edp 100Ml + Deo 150Ml 1476303 ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 77,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=drogasil.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1087072/kit_coffret_the_icon_for_women_banderas_feminino_eau_de_parfum_100ml_desodorante_spray_150ml_1187_1_9fc06cec0788f1a15076b186a13961bc.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.n8Bs7AeI8aFQdrGGoTlhvAHaHa&pid=15.1",
+      "source_url": "https://www.dlumian.com.br/perfumes/kit-coffret-the-icon-for-women-banderas-feminino-eau-de-parfum-100ml-desodorante-spray-150ml",
+      "title": "Kit Coffret The Icon for Women Banderas Feminino - Dlumian",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 77,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=dlumian.com.br"
+    }
+  ]
+}

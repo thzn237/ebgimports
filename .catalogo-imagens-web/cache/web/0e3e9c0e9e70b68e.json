@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:39:31.518014+00:00",
+  "group_key": "importados|rabanne|paco rabanne edt masc caixa verde",
+  "query": "\"RABANNE PACO RABANNE EDT MASC (CAIXA VERDE)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/1650/1650992/produto/231513431/122311-caixa-q12zfyapv3.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.dtQQb2K-wBGA1GFqq4mlvAHaHa&pid=15.1",
+      "source_url": "https://www.ajoia.com.br/kit-paco-rabanne-invictus-eau-de-toilette-100ml-mini-perfume-10ml",
+      "title": "KIT PERFUME PACO RABANNE INVICTUS EDT 100ML +SPRAY 10ML MASCULINO - A ...",
+      "provider": "web-ddgs",
+      "width": 539,
+      "height": 539,
+      "score": 83,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=ajoia.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_697718-MLC31211422378_062019-F.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP._iGNLfcxcnZ6STXJ9Eg3EwHaHd&pid=15.1",
+      "source_url": "https://articulo.mercadolibre.cl/MLC-447471558-paco-verde-de-paco-rabanne-100ml-100-original-_JM",
+      "title": "Paco Verde De Paco Rabanne 100ml -100% Original | Cuotas sin interés",
+      "provider": "web-ddgs",
+      "width": 904,
+      "height": 911,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=articulo.mercadolibre.cl"
+    },
+    {
+      "image_url": "https://product-data.raiadrogasil.io/images/13302704.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP._xq1Gps_t50o7dfr4gFxRgHaHa&pid=15.1",
+      "source_url": "https://www.drogaraia.com.br/perfume-masculino-paco-rabanne-200ml-1233584.html",
+      "title": "PERFUME MASCULINO PACO RABANNE 200ML 1233584 | Droga Raia",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=drogaraia.com.br"
+    },
+    {
+      "image_url": "https://monpetitparfum.com.br/wp-content/uploads/Paco-Rabanne-Invictus-Presente_cx1.jpeg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.YxcxvpXUbkT3GrdmMKVSkgHaJw&pid=15.1",
+      "source_url": "https://monpetitparfum.com.br/loja/para-ele/miniatura-paco-rabanne-invictus-edt-caixa-presente/",
+      "title": "Miniatura Perfume importado Paco Rabanne Invictus edt",
+      "provider": "web-ddgs",
+      "width": 1149,
+      "height": 1514,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=monpetitparfum.com.br"
+    }
+  ]
+}

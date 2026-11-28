@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:50:10.188438+00:00",
+  "group_key": "arabes|aurora scents|cherry in the woods aurora",
+  "query": "\"AURORA SCENTS CHERRY IN THE WOODS AURORA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://brandss.com.py/index/wp-content/uploads/2026/04/CHERRY.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.Trn6UyOxX3V0jHksSEr4owHaHa&pid=15.1",
+      "source_url": "https://brandss.com.py/index/producto/perfume-femenino-aurora-scents-cherry-in-the-woods-edp-100ml/",
+      "title": "PERFUME FEMENINO AURORA SCENTS CHERRY IN THE WOODS EDP 100ML – Brands",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=brandss.com.py"
+    },
+    {
+      "image_url": "https://beboldperfumes.com/cdn/shop/files/Aurora_Scents_Cherry_in_The_Woods_Eau_De_Parfum_Unisex_100ml-Box.webp?v=1740683670&width=1100",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.w6a5QALIByuI_sTzDVdFpAHaLH&pid=15.1",
+      "source_url": "https://beboldperfumes.com/collections/best-aurora-perfume",
+      "title": "Buy Aurora Perfume Online in the USA - BeBold Perfumes",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=beboldperfumes.com"
+    },
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/rg/ge/wtdhZiqaEJkWj6Ku.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.6uIgUrIFRrAY9hYYBh-JrAHaG6&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Aurora-Scents/Cherry-in-The-Woods-105690.html",
+      "title": "Cherry in The Woods Aurora Scents perfume - a novo fragrância ...",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1400,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/mh/of/LaxC6URa3hS9qdsr.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.uJkggueGbE0QuleddC8YDgHaHH&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Aurora-Scents/Cherry-in-The-Woods-105690.html",
+      "title": "Cherry in The Woods Aurora Scents perfume - a novo fragrância ...",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1440,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/e2/57/U6cW5mamHy4DNEoS.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.gPFShlQVQFkiy9jbZxjcywHaHB&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Aurora-Scents/Cherry-in-The-Woods-105690.html",
+      "title": "Cherry in The Woods Aurora Scents perfume - a novo fragrância ...",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1423,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=fragrantica.com.br"
+    }
+  ]
+}

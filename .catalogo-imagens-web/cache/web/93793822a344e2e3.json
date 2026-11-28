@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:19:24.423704+00:00",
+  "group_key": "arabes|lattafa|lattafa woman the kingdom",
+  "query": "\"LATTAFA LATTAFA WOMAN THE KINGDOM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/695bdfbdbb5de/15403837428-perfume-arabe-the-kingdom-lattafa-feminino-edp-100ml-5-695bdfcd802dd.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.GhsPK4vKme9qcHyqBEkFQgHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-the-kingdom-lattafa-feminino-edp-100ml/",
+      "title": "Comprar Perfume Arabe The Kingdom Lattafa Feminino EDP 100ml - a partir ...",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=brandcollectionatacado.com.br"
+    },
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/695bdfbdbb5de/15403837413-perfume-arabe-the-kingdom-lattafa-feminino-edp-100ml-695bdfce44820.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.IbmuQqHh0ivS7p7sIzMgawHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-the-kingdom-lattafa-feminino-edp-100ml/",
+      "title": "Comprar Perfume Arabe The Kingdom Lattafa Feminino EDP 100ml - a partir ...",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=brandcollectionatacado.com.br"
+    },
+    {
+      "image_url": "https://valenciaperfumes.com/cdn/shop/files/240B3ADD-297F-48A7-AABF-758CFE634306.png?v=1720898736",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.tGk_FQMsRFyblDx45gKM-QHaHa&pid=15.1",
+      "source_url": "https://valenciaperfumes.com/products/the-kingdom-for-women-by-lattafa-3-4oz",
+      "title": "The Kingdom For Women by Lattafa – Valencia",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1600,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=valenciaperfumes.com"
+    },
+    {
+      "image_url": "https://img.perfume.com/images/products/sku/large/latlm3.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.H4hwulusGLubMjkzG1aLcwHaHa&pid=15.1",
+      "source_url": "https://www.perfume.com/lattafa/lattafa-the-kingdom/women-perfume",
+      "title": "Lattafa The Kingdom Perfume for Women | Perfume.com",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 750,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=perfume.com"
+    }
+  ]
+}

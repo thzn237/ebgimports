@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:17:54.657492+00:00",
+  "group_key": "arabes|lattafa|habik masculino lattafa",
+  "query": "\"LATTAFA HABIK MASCULINO LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/lattafa-habik-men-edp-100ml-silk-perfumes-1.png?v=1773418524&width=1214",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.u-tzQxyFXEtuFEjUqEy0ygHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/lattafa-habik-men-edp-100-ml",
+      "title": "Lattafa Habik Men EDP 100 ml – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=silkperfumes.cl"
+    },
+    {
+      "image_url": "https://cazanovaonline.mx/cdn/shop/files/1_2dcd7dfd-3ff7-4835-ad49-62a0b792d4a8.webp?v=1759595329&width=2045",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.Ajjlwsw-ohAxBHYZ0yZr1AHaHa&pid=15.1",
+      "source_url": "https://cazanovaonline.mx/products/perfume-de-caballero-lattafa-habik-100ml-edp",
+      "title": "Perfume de Caballero Lattafa Habik 100ml EDP – Cazanovaonline",
+      "provider": "web-ddgs",
+      "width": 2045,
+      "height": 2045,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=cazanovaonline.mx"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-81ztc-mjysfmbwaubl4f",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.CUHa6CAhBA1bD12QADNdXQHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Árabe-De-Lattafa-Habik-For-Men-Eau-de-Parfum-–-Perfume-Masculino-100-ML-i.1340913541.58254100970",
+      "title": "Perfume Árabe De Lattafa Habik For Men Eau de Parfum – Perfume ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://luxosdoriente.pt/cdn/shop/files/rn-image_picker_lib_temp_5f087a31-64b9-479c-96cf-bf7c6e32e676.png?v=1769090552&width=3840",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.bZrkzuOLoKfE_i1dQU3m6wHaHa&pid=15.1",
+      "source_url": "https://luxosdoriente.pt/products/habik-eau-de-parfum-100ml-lattafa-homem",
+      "title": "Habik Lattafa Eau de Parfum 100ml | Perfume Masculino – Luxos do Oriente",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=luxosdoriente.pt"
+    }
+  ]
+}

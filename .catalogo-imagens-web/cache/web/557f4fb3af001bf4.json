@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:29:00.517646+00:00",
+  "group_key": "importados|benetton|sisterland blue neroli edt fem",
+  "query": "\"BENETTON SISTERLAND BLUE NEROLI EDT FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/593428-800-800/Benetton-Blue-Neroli-Sisterland-Kit---Perfume-Feminino-EDT---Body-Spray.jpg?v=638439726964670000",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.YTPnVhQBaHy2Bld704IUhAHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/benetton-blue-neroli-sisterland-kit-perfume-feminino-body-spray/p",
+      "title": "Coffret Sisterland Benetton Blue Neroli Kit - Perfume Feminino EDT ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=epocacosmeticos.com.br"
+    },
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/495392/sisterland-blue-neroli-benetton-perfume-feminino-eau-de-toilette--2-.jpg?v=637919415796000000",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.0IKUxK5z3k-ptKRG8aEyJAHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/sisterland-blue-neroli-benetton-perfume-feminino-eau-de-toilette/p",
+      "title": "Perfume Sisterland Blue Neroli Benetton Feminino – Eau de Toilette ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=epocacosmeticos.com.br"
+    },
+    {
+      "image_url": "https://static.riachuelo.com.br/RCHLO/14559323001/portrait/c4d5a6385ee9f10242e8d432929e6087eef6e3c0.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.mgZEiI-OX0EWFd72mn0l-QHaJP&pid=15.1",
+      "source_url": "https://www.riachuelo.com.br/perfume-sisterland-blue-neroli-benetton-feminino-eau-de-toilette-80ml-14559323001_sku",
+      "title": "Riachuelo | Perfume Sisterland Blue Neroli Benetton Feminino Eau de ...",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1996,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=riachuelo.com.br"
+    },
+    {
+      "image_url": "https://a-static.mlcdn.com.br/1366x720/kit-perfume-feminino-benetton-sisterland-blue-neroli-eau-de-toilette-80ml-com-body-lotion-75ml/magazineluiza/240125900/3446f5a2bc57cf554994b017a47c9289.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.9rbk3SMa1jEPLkq1VFeVAgHaFj&pid=15.1",
+      "source_url": "https://shopping.azulfidelidade.com.br/produto/30994/240125900/5520559/kit-perfume-feminino-benetton-sisterland-blue-neroli-eau-de-toilette-80ml-com-body-lotion-75ml",
+      "title": "Kit Perfume Feminino Benetton Sisterland Blue Neroli Eau de Toilette ...",
+      "provider": "web-ddgs",
+      "width": 960,
+      "height": 720,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=shopping.azulfidelidade.com.br"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:16:49.354800+00:00",
+  "group_key": "arabes|lattafa|body mist badee al oud blush lattafa",
+  "query": "\"LATTAFA BODY MIST BADEE AL OUD BLUSH LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://frencharabianperfume.com/wp-content/uploads/Badee-al-Oud-Noble-Blush-Lattafa-Fragrance-Giftset.png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.MTXF9hDBngeXWbEVrhMoIQHaHa&pid=15.1",
+      "source_url": "https://frencharabianperfume.com/shop/gift-sets-gifting/badee-al-oud-noble-blush-100ml-edp-12ml-travel-spray-50ml-hair-mist-lattafa-fragrance-giftset/",
+      "title": "Badee al Oud Noble Blush | 100ml EDP, 12ml Travel Spray & 50ml Hair ...",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 95,
+      "token_coverage": 0.833,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/6; domínio=frencharabianperfume.com"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1121875/lattafa_body_mist_badee_al_oud_noble_blush_250_ml_2_20260122141026_ba8a251bd05b.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.QmKg3OKB-RdNvTXJSpSNLwHaHa&pid=15.1",
+      "source_url": "https://www.alqbeauty.com.br/perfumes/lattafa-body-mist-badee-al-oud-noble-blush-250-ml",
+      "title": "Lattafa Body Mist Badee Al Oud Noble Blush 250ML - Perfume Floral e ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=6/6; domínio=alqbeauty.com.br"
+    },
+    {
+      "image_url": "https://www.perfumenz.co.nz/cdn/shop/files/lattafa-badee-al-oud-noble-blush-set-2pc---b_1715x1715.png?v=1774322745",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.nSuBbbomd4jQI8MqXeSiUQHaHa&pid=15.1",
+      "source_url": "https://www.perfumenz.co.nz/products/badee-al-oud-noble-blush-by-lattafa-100ml-edp-2pc-gift-set",
+      "title": "Badee Al Oud Noble Blush by Lattafa 100ml EDP 2pc Gift Set — Perfume NZ",
+      "provider": "web-ddgs",
+      "width": 1715,
+      "height": 1715,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/6; domínio=perfumenz.co.nz"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/I/71VYpcKI8XL._AC_SL1500_.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.PTWUBcUtPsHvGX3ddXwVWQHaMN&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Perfume-Lattafa-Badee-Noble-Parfum/dp/B0DL4GRQNQ",
+      "title": "Badee Al Oud Noble Blush Lattafa 100ml | Amazon.com.br",
+      "provider": "web-ddgs",
+      "width": 910,
+      "height": 1500,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/6; domínio=amazon.com.br"
+    }
+  ]
+}

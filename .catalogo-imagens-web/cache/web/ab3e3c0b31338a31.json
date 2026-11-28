@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:34:40.231940+00:00",
+  "group_key": "importados|issey miyake|l eau d issey edt masc",
+  "query": "\"ISSEY MIYAKE L'EAU D'ISSEY EDT MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://i.pinimg.com/originals/1b/e3/bd/1be3bdab0a5bb0959afb6a89947de11a.jpg",
+      "thumbnail_url": "https://ts4.explicit.bing.net/th?id=OIP.sS6b34nUnHzGNrqyGWoEfAHaLM&pid=15.1",
+      "source_url": "https://storage.googleapis.com/dcqaofmkpqaove/what-does-a-hairy-man-mean.html",
+      "title": "What Does A Hairy Man Mean at Zoe Shelley blog",
+      "provider": "web-ddgs",
+      "width": 590,
+      "height": 892,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=storage.googleapis.com"
+    },
+    {
+      "image_url": "https://i.pinimg.com/originals/d9/03/10/d9031098fb3b4e81bc80bd6a82429dbf.jpg",
+      "thumbnail_url": "https://ts3.explicit.bing.net/th?id=OIP.48QJfirPBfYZ1kR5ycZFQgHaJK&pid=15.1",
+      "source_url": "https://storage.googleapis.com/dfjjzuecfesgue/male-model-chest-hair.html",
+      "title": "Male Model Chest Hair at Hector Myers blog",
+      "provider": "web-ddgs",
+      "width": 1226,
+      "height": 1518,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=storage.googleapis.com"
+    },
+    {
+      "image_url": "https://i.pinimg.com/originals/40/ab/76/40ab76b32b54c59fbe10d132a4cbc779.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.awI_LhaZ9gBg83NGJ_JozwHaNK&pid=15.1",
+      "source_url": "https://storage.googleapis.com/dapnrgpkryvrde/why-are-hairy-chests-attractive.html",
+      "title": "Why Are Hairy Chests Attractive at Frank Hamlin blog",
+      "provider": "web-ddgs",
+      "width": 564,
+      "height": 1003,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=storage.googleapis.com"
+    },
+    {
+      "image_url": "https://thumbs.dreamstime.com/b/hairy-man-18126607.jpg?w=768",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.J_VvBVzh8pNxtSh_uJuqFAHaLJ&pid=15.1",
+      "source_url": "https://www.dreamstime.com/photos-images/hairy-man.html",
+      "title": "13,547 Hairy Man Stock Photos - Free & Royalty-Free Stock Photos from ...",
+      "provider": "web-ddgs",
+      "width": 768,
+      "height": 1156,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=dreamstime.com"
+    }
+  ]
+}

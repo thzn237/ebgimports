@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:49:21.849594+00:00",
+  "group_key": "arabes|armaf|club de nuit intense man edt armaf masculino",
+  "query": "\"ARMAF CLUB DE NUIT INTENSE MAN EDT ARMAF MASCULINO\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/armaf-club-de-nuit-intense-man-extrait-de-parfum-concentrated-70ml-silk-perfumes-1.png?v=1772718600&width=800",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.sB8ijRGiMA0FZbsDv9CDEQHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/armaf-club-de-nuit-intense-man-extrait-de-parfum-concentrated-70-ml",
+      "title": "Armaf Club de Nuit Intense Man Extrait de Parfum Concentrated 70 ml ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=silkperfumes.cl"
+    },
+    {
+      "image_url": "https://valenciaperfumes.com/cdn/shop/files/9D68E721-97EF-486A-82EB-D320B464D0CB.png?v=1741620590&width=1646",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.JiqNuBljs9Sxs_x7NVBcYQHaHa&pid=15.1",
+      "source_url": "https://valenciaperfumes.com/products/club-de-nuit-intense-man-extrait-de-parfum-by-armaf",
+      "title": "Club de Nuit Intense Man Extrait de Parfum by ARMAF – Valencia",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=valenciaperfumes.com"
+    },
+    {
+      "image_url": "https://perfumeshop.co.za/wp-content/uploads/2023/01/AC6294015131024-700x700.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.fN_njF9VaiGqy1l5v9FEzAHaHa&pid=15.1",
+      "source_url": "https://perfumeshop.co.za/product/armaf-club-de-nuit-intense-man-eau-de-toilette-105ml/",
+      "title": "Armaf Club De Nuit Intense Man EDT 105ml - Perfume Shop",
+      "provider": "web-ddgs",
+      "width": 700,
+      "height": 700,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=perfumeshop.co.za"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_843236-MLB85815284343_062025-O.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.g8_UIMk8AndBnZR_sw44XwHaHa&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-club-de-nuit-intense-man-armaf-edt-105ml-nota-fiscal-com-garantia/up/MLBU3229384232",
+      "title": "Perfume Club De Nuit Intense Man Armaf Edt 105ml Nota Fiscal Com ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/sg-11134201-822yp-mi9l3k509jpgc3",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.StsA0oCJwh1Zpa5sgHlaVQHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Armaf-Club-de-Nuit-Intense-Man-EDP-105-ml-Masculino-i.1351742939.22599243925",
+      "title": "Perfume Armaf Club de Nuit Intense Man EDP 105 ml Masculino | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=shopee.com.br"
+    }
+  ]
+}

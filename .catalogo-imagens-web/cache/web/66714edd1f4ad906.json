@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:50:42.670890+00:00",
+  "group_key": "arabes|aurora scents|pharaoh aurora",
+  "query": "\"AURORA SCENTS PHARAOH AURORA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://perfumebestbuy.ng/wp-content/uploads/2024/01/Pharaoh-2.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.spB9ISjHiwt4D50LEsNGeAHaHa&pid=15.1",
+      "source_url": "https://perfumebestbuy.ng/perfume/pharaoh-by-aurora-scents-men-edp-100ml/",
+      "title": "Pharaoh Aurora Scents Men EDP, 100ml - Order Online - Perfume Best Buy",
+      "provider": "web-ddgs",
+      "width": 850,
+      "height": 850,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfumebestbuy.ng"
+    },
+    {
+      "image_url": "https://shaikhperfumes.bg/wp-content/uploads/2025/11/pharaoh-aurora-bottle-arabski-parfyum-3-600x600.webp",
+      "thumbnail_url": "https://ts2.explicit.bing.net/th?id=OIP.jeSVfSsHXlx11ittWJ9jUAHaHa&pid=15.1",
+      "source_url": "https://shaikhperfumes.bg/product/pharaoh-aurora-scents-arabski-parfyum/",
+      "title": "Pharaoh парфюм – Мъжки арабски аромат Aurora Scents 100ml",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=shaikhperfumes.bg"
+    },
+    {
+      "image_url": "https://brandss.com.py/index/wp-content/uploads/2026/04/PHARAOH-3.png",
+      "thumbnail_url": "https://ts3.explicit.bing.net/th?id=OIP.HSGKmVKyUm41OTWv2tjDowHaHa&pid=15.1",
+      "source_url": "https://brandss.com.py/index/producto/perfume-masculino-aurora-scents-pharaoh-edp-100ml/",
+      "title": "PERFUME MASCULINO AURORA SCENTS PHARAOH EDP 100ML – Brands",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=brandss.com.py"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-81zuh-ml3gl8sxhnuo76",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.veosAlRACu-nQo53s7WMEwHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Aurora-Scents-Pharaoh-Eau-de-Parfum-Masculino-100ML-i.1340913541.58205717806",
+      "title": "Perfume Aurora Scents Pharaoh Eau de Parfum Masculino -100ML | Shopee ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://marabika.lt/12297-large_default/pharaoh-aurora-scents-100ml.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.A6jHr6cV7NRvzlbDORXs5QHaHa&pid=15.1",
+      "source_url": "https://marabika.lt/en/pharaoh-aurora-scents-100ml",
+      "title": "Pharaoh Aurora Scents perfume 100ml | Buy online",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=marabika.lt"
+    }
+  ]
+}

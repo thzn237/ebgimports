@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-11-28T16:26:53.371774+00:00",
+  "group_key": "importados|al haramain|azlan oud amber extrait de parfum",
+  "query": "\"AL HARAMAIN AZLAN OUD AMBER EXTRAIT DE PARFUM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://ultimatemotorcycling.com/wp-content/uploads/2026/11/2025-honda-crf250r-buyers-guide-2-1024x683.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIF.hZf/Kh0uJ9WEvbM6Lff2mQ&pid=15.1",
+      "source_url": "https://ultimatemotorcycling.com/2026/11/26/2025-honda-crf250r-buyers-guide/",
+      "title": "2025 Honda CRF250R Buyer’s Guide [Specs, Price]",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 683,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/4; domínio=ultimatemotorcycling.com"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:50:34.742482+00:00",
+  "group_key": "arabes|aurora scents|la bete du gevaudan aurora scents",
+  "query": "\"AURORA SCENTS LA BETE DU GEVAUDAN AURORA SCENTS\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88619.2x.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.MXulIvQF0I0hv-wJNhCrqgHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Aurora-Scents/La-Bete-du-Gevaudan-88619.html",
+      "title": "La Bete du Gevaudan Aurora Scents perfume - a fragrância Compartilhável ...",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://media.parfumo.com/user_imagery/86/86_911d2b28a24012c9c013180e4fb07329e2be696c_1200.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.ZEfNTLKLvRVjZHvWm_pKugHaNJ&pid=15.1",
+      "source_url": "https://www.parfumo.com/Perfumes/aurora-scents/la-bete-du-gevaudan",
+      "title": "La Bête du Gévaudan by Aurora Scents » Reviews & Perfume Facts",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 2131,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=parfumo.com"
+    },
+    {
+      "image_url": "https://media.parfumo.com/perfume_social/3b/3bd750-la-bete-du-gevaudan-aurora-scents_1200.jpg?format=jpg&quality=90",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.qQYtiLcGi2tmGWXZvquonwHaD4&pid=15.1",
+      "source_url": "https://www.parfumo.com/Perfumes/aurora-scents/la-bete-du-gevaudan",
+      "title": "La Bête du Gévaudan by Aurora Scents » Reviews & Perfume Facts",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 630,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=parfumo.com"
+    },
+    {
+      "image_url": "https://www.huniperfumes.com/cdn/shop/files/bete.jpg?v=1772799276&width=3840",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.D-1TvE0NDfP_EdAZoSyb_gHaLH&pid=15.1",
+      "source_url": "https://www.huniperfumes.com/products/aurora-scents-la-bete-du-gevaudan-parfum-sample-samples-travelsize",
+      "title": "Aurora Scents La Bête du Gévaudan parfum sample – Huni Perfumes",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1536,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=huniperfumes.com"
+    },
+    {
+      "image_url": "https://beijonapele.com.br/wp-content/uploads/2026/04/aurora-scents-la-bete-du-gevaudan-eau-de-parfum-perfume-unissex-6290360541273-bnp-05-800x800.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.1IpFrFE2WYIF2mrJI4xwxAHaHa&pid=15.1",
+      "source_url": "https://beijonapele.com.br/produto/aurora-scents-la-bete-du-gevaudan-eau-de-parfum-perfume-unissex/",
+      "title": "Aurora Scents La Bête du Gevaudan Eau de Parfum | Beijo na Pele",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=beijonapele.com.br"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:24:50.428501+00:00",
+  "group_key": "arabes|orientica|soleil orientica",
+  "query": "\"ORIENTICA SOLEIL ORIENTICA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://reseau.motoconcess.fr/nas/commun/annonces/d47ad89b4526b0b31b887c1f457e9971cdcbf398/photo-annonce-harley-davidson-touring-road-glide-1923_6afc5821baad3630918204-1135x850-b000000-m1.jpeg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIF.JN1KuoZnWxcEDz/5ZhcvZw&pid=15.1",
+      "source_url": "https://reseau.motoconcess.fr/h-d-le-mans/index/2410461-4-harley-davidson-touring-road-glide-1923",
+      "title": "Moto HARLEY-DAVIDSON TOURING ROAD GLIDE 1923 occasion",
+      "provider": "web-ddgs",
+      "width": 1135,
+      "height": 850,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/1; domínio=reseau.motoconcess.fr"
+    },
+    {
+      "image_url": "https://images5.1000ps.net/images_bikekat/2022/17-Harley_Davidson/11046-Touring_Road_Glide_ST/001-637952016321508063-harley-davidson-touring-road-glide-st.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIF.o8yE6Po+qsh4xcU8WCbvkw&pid=15.1",
+      "source_url": "https://www.1000ps.com/pt-br/modelo/11046/harley-davidson-road-glide-st/2022",
+      "title": "Harley-Davidson Road Glide ST 2022 - dados técnicos, preços, opiniões",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 1365,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/1; domínio=1000ps.com"
+    },
+    {
+      "image_url": "https://images5.1000ps.net/images_bikekat/2024/17-Harley_Davidson/11046-Touring_Road_Glide_ST/001-638418705377564871-harley-davidson-touring-road-glide-st.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIF.M52Y9PXuSXL3JfNmOFo+Zg&pid=15.1",
+      "source_url": "https://www.1000ps.com/es-es/modele/11046/harley-davidson-road-glide-st/2024",
+      "title": "Harley-Davidson Road Glide ST 2024 - datos técnicos, precios, opiniones",
+      "provider": "web-ddgs",
+      "width": 1884,
+      "height": 1046,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/1; domínio=1000ps.com"
+    },
+    {
+      "image_url": "https://images.ctfassets.net/5vy1mse9fkav/5J3isAGOIY4wwNpizLZhA3/0c717d403fdc5fc4dfb34694d055e51d/2025-sportster-s-gallery-1.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.mvgbQ29zV9oLbQxz-inKmAHaFS&pid=15.1",
+      "source_url": "https://esa.our-dogs.info/moto-harley-davidson-sportster",
+      "title": "Moto Harley Davidson Sportster",
+      "provider": "web-ddgs",
+      "width": 1987,
+      "height": 1417,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/1; domínio=esa.our-dogs.info"
+    }
+  ]
+}

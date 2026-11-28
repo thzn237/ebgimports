@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:38:21.328741+00:00",
+  "group_key": "importados|prada|paradoxe edp fem",
+  "query": "\"PRADA PARADOXE EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://dcdn-us.mitiendanube.com/stores/004/330/496/products/perfume-prada-paradoxe-edp-feminino-90ml-cbf133c837f2a417cc17325892232735-480-0.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.bznCu6pGOsCR0KSMmOrnIwAAAA&pid=15.1",
+      "source_url": "https://www.cheirofeminino.com.br/produtos/perfume-prada-paradoxe-edp-feminino-90ml/",
+      "title": "Perfume Prada Paradoxe EDP Feminino 90ml - Sofisticação",
+      "provider": "web-ddgs",
+      "width": 450,
+      "height": 450,
+      "score": 107,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=cheirofeminino.com.br"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/I/51pVHyLBPlL._AC_SL1500_.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.TpOludH95wXcjkZqDfYGhgHaDV&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Prada-Paradoxe-Perfume-Feminino-Parfum/dp/B0B3XXTP3L",
+      "title": "Prada Paradoxe - Perfume Feminino - Eau de Parfum 50ml | Amazon.com.br",
+      "provider": "web-ddgs",
+      "width": 1495,
+      "height": 674,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://cdn.dooca.store/3359/products/4urv01mo0cfes2zzzvyk99uaprqdehxaxjpd_640x640+fill_ffffff.png?v=1680577430&webp=0",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.S5yEbV6xkorAPmXTYnqtqAHaHa&pid=15.1",
+      "source_url": "https://www.lapartier.com.br/perfume-feminino-paradoxe-prada-edp-90-ml",
+      "title": "Perfume Feminino Paradoxe Prada Edp 90 Ml | La Partier",
+      "provider": "web-ddgs",
+      "width": 640,
+      "height": 640,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=lapartier.com.br"
+    },
+    {
+      "image_url": "https://cdn.dooca.store/3359/products/ejxkmguibxjlflt7jvr2i20twkjvfidh2fbm.png?v=1731537068&webp=0",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.EGOJXFKRjIE21BNXdpdcdAHaHa&pid=15.1",
+      "source_url": "https://www.lapartier.com.br/kit-perfume-feminino-paradoxe-edp-de-prada-50ml-travel-size-10ml",
+      "title": "Kit Perfume Feminino Paradoxe EDP de Prada 50ml + Travel Size 10ml | La ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=lapartier.com.br"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:35:28.325855+00:00",
+  "group_key": "importados|jean paul gaultier|scandal edt masc",
+  "query": "\"JEAN PAUL GAULTIER SCANDAL EDT MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://mpfperfumeserelogios.com.br/2088-large_default/jean-paul-gaultier-scandal-pour-homme-masculino-edt-100ml.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.YFRvtGeygJSme-MHcMnTwAHaHa&pid=15.1",
+      "source_url": "https://mpfperfumeserelogios.com.br/perfumes/1418-jean-paul-gaultier-scandal-pour-homme-masculino-edt-100ml.html",
+      "title": "JEAN PAUL GAULTIER SCANDAL POUR HOMME MASCULINO EDT 100ML",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mpfperfumeserelogios.com.br"
+    },
+    {
+      "image_url": "https://cdn.vnda.com.br/950x/delmondostore/2023/08/03/19_17_52_518_19_8_0_094_jeanpaulgaultier_kitscandalpour20homme_01.jpg?v=1691101077",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.ldkI_j4hLAp3DcNIIKBCAAHaHa&pid=15.1",
+      "source_url": "https://www.delmondostore.com.br/produto/kit-scandal-pour-homme-jean-paul-gaultier-perfume-mascilino-eau-de-toilette-100ml-shower-gel-75ml-fd23-13336",
+      "title": "Kit Scandal Pour Homme Jean Paul Gaultier Perfume Mascilino Eau de ...",
+      "provider": "web-ddgs",
+      "width": 950,
+      "height": 950,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=delmondostore.com.br"
+    },
+    {
+      "image_url": "https://resource.megaeletronicos.com/uploads/Product/new/1/4/4/2/4/3/144243/1732303416_1732303416.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.szTumgq4xNAGUp9F5wzknAHaHa&pid=15.1",
+      "source_url": "https://www.megaeletronicos.com/producto/1442434/perfume-masculino-jean-paul-gaultier-scandal-edt-100-ml",
+      "title": "Perfume Masculino Jean Paul Gaultier Scandal EDT - Mega...",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=megaeletronicos.com"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2429/2429224/produto/272436811/762833a2de2a6397e0950921e8a71c72-dewugarx56.jpeg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.OoFVhL2GHkx6b0wFkbqUCAHaK1&pid=15.1",
+      "source_url": "https://www.cosmeticosdaray.com.br/caixa-tester-scandal-le-parfum-pour-homme-jean-paul-gaultier---perfume-masculino-original-100ml",
+      "title": "Caixa Tester Scandal Le Parfum Pour Homme Jean Paul Gaultier - Perfume ...",
+      "provider": "web-ddgs",
+      "width": 1094,
+      "height": 1600,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=cosmeticosdaray.com.br"
+    }
+  ]
+}

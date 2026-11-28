@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:21:50.085911+00:00",
+  "group_key": "arabes|maison al hambra|it maison alhambra",
+  "query": "\"MAISON AL HAMBRA IT MAISON ALHAMBRA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://maisonalhambraperfume.com/wp-content/uploads/2025/01/Snapinst.app_472974397_625200713403393_4636518379613909977_n_1080.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.4xDozf-zDU26UVBeoFIkXQHaHa&pid=15.1",
+      "source_url": "https://maisonalhambraperfume.com/",
+      "title": "Maison Alhambra Website: Luxurious Perfumes for Every Occasion",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=maisonalhambraperfume.com"
+    },
+    {
+      "image_url": "https://cdn-shopkit.com/usercontent/expobeauty/media/images/cd4ae45-201938-2-jeanlowematieremaisonalhambrabottle-1080x1080.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.zUrkVaRklpuHXf8R2DmU8wHaHa&pid=15.1",
+      "source_url": "https://www.expobeauty.pt/product/perfume-jean-lowe-matiere-maison-alhambra-100ml",
+      "title": "PERFUME JEAN LOWE MATIERE - MAISON ALHAMBRA 100ML | expobeauty",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=expobeauty.pt"
+    },
+    {
+      "image_url": "https://alishaperfumes.cl/cdn/shop/files/p-6291108735992-1-7daa99a8-b063-4878-ac10-7f3756a5d80d.jpg?v=1776299631&width=1946",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.OGt98nEEE1rv5qrNN3RncwHaHa&pid=15.1",
+      "source_url": "https://alishaperfumes.cl/products/maison-alhambra-floral-profumo-edp-100ml",
+      "title": "MAISON ALHAMBRA FLORAL PROFUMO EDP 100ML – Alisha Perfumes",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=alishaperfumes.cl"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mf3bcti2ww06ef",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.2JHFjGGPe9hLwrP5i8IvCwHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-árabe-maison-alhambra-30ml-i.864891661.23698934705",
+      "title": "Perfume árabe maison alhambra 30ml | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=shopee.com.br"
+    }
+  ]
+}

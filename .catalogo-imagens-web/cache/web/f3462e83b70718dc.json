@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:50:51.180308+00:00",
+  "group_key": "arabes|aurora scents|saffron extrait aurora",
+  "query": "\"AURORA SCENTS SAFFRON EXTRAIT AURORA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://images.hdqwalls.com/wallpapers/aurora-borealis-northern-lights-4k-kr.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.Zyvhh1CbR8Q6m4eTSvyMGAHaEr&pid=15.1",
+      "source_url": "https://hdqwalls.com/aurora-borealis-northern-lights-4k-wallpaper",
+      "title": "Aurora Borealis Northern Lights 4k Wallpaper,HD Nature Wallpapers,4k ...",
+      "provider": "web-ddgs",
+      "width": 3840,
+      "height": 2430,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=hdqwalls.com"
+    },
+    {
+      "image_url": "https://static.vecteezy.com/system/resources/previews/069/891/380/large_2x/aurora-borealis-the-northern-lights-is-a-natural-phenomenon-that-occurs-when-the-earth-s-free-photo.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.ScetdFruGmtWL_LZCFMk3wHaEJ&pid=15.1",
+      "source_url": "https://www.vecteezy.com/photo/69891380-aurora-borealis-the-northern-lights-is-a-natural-phenomenon-that-occurs-when-the-earth-s",
+      "title": "Aurora borealis, the northern lights, is a natural phenomenon that ...",
+      "provider": "web-ddgs",
+      "width": 3497,
+      "height": 1960,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=vecteezy.com"
+    },
+    {
+      "image_url": "https://media.restless.co.uk/uploads/2024/03/chasing-the-northern-lights-10-best-places-to-witness-the-aurora-borealis.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.jhmU-GAwuHT6-pOmJ1dejQHaE8&pid=15.1",
+      "source_url": "https://restless.co.uk/travel/chasing-the-northern-lights-best-places-to-witness-the-aurora-borealis/",
+      "title": "Chasing the Northern Lights – 10 best places to witness the Aurora ...",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1000,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=restless.co.uk"
+    },
+    {
+      "image_url": "https://as2.ftcdn.net/v2/jpg/05/39/95/49/1000_F_539954938_CVb0S2AaTtK2ERmiznChbh9yS5Y0WP6q.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.12YIdR_N1H2Lw6dgB61CUAHaE8&pid=15.1",
+      "source_url": "https://stock.adobe.com/tw/images/aurora-borealis-on-the-norway-green-northern-lights-above-mountains-night-sky-with-polar-lights-night-winter-landscape-with-aurora-and-reflection-on-the-water-surface-natural-back/539954938",
+      "title": "Aurora borealis on the Norway. Green northern lights above mountains ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 667,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=stock.adobe.com"
+    },
+    {
+      "image_url": "https://images.hdqwalls.com/wallpapers/aurora-borealis-beautiful-4k-2c.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.puXsmw4xEvF0sDlIuIks8AHaE8&pid=15.1",
+      "source_url": "https://hdqwalls.com/aurora-borealis-beautiful-4k-wallpaper",
+      "title": "Aurora Borealis Beautiful 4k Wallpaper,HD Nature Wallpapers,4k ...",
+      "provider": "web-ddgs",
+      "width": 4000,
+      "height": 2667,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=hdqwalls.com"
+    }
+  ]
+}

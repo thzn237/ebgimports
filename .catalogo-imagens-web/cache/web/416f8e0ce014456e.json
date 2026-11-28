@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:27:20.549972+00:00",
+  "group_key": "importados|al haramain|natural amber extrait de parfum",
+  "query": "\"AL HARAMAIN NATURAL AMBER EXTRAIT DE PARFUM\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22AL+HARAMAIN+NATURAL+AMBER+EXTRAIT+DE+PARFUM%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

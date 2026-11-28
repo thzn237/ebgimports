@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:38:13.203644+00:00",
+  "group_key": "importados|prada|luna rossa edt masc validade ate 06 2027",
+  "query": "\"PRADA LUNA ROSSA EDT MASC (VALIDADE ATÉ 06/2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://m.media-amazon.com/images/I/517lRDGCDNL.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.OQ-FVh7bF3K7vVaICf_TywHaHa&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Luna-Rossa-Prada-Masculino-Toilette/dp/B00BAATL9U",
+      "title": "Luna Rossa Prada - Perfume Masculino - Eau de Toilette 150ml : Amazon ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 85,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://privalia.vtexassets.com/arquivos/ids/71775522/17128926881386.jpg?v=638487896077870000",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.xaocdQo7Qhm_Z6R2m_4qPgHaHa&pid=15.1",
+      "source_url": "https://brandsplace.privalia.com/prada-luna-rossa-ocean-edp-perfume-masculino-100ml-123042/p",
+      "title": "Prada Luna Rossa Ocean Eau de Parfum Masculino Azul 100ml - Privalia",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 85,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=brandsplace.privalia.com"
+    },
+    {
+      "image_url": "https://cdn.vnda.com.br/dolcevitaperfumes/2023/09/27/17_46_32_790_17_9_2_293_3614273950190.jpg?v=1695847592",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.sblKQEU6_beddhHFTgNzHQHaHa&pid=15.1",
+      "source_url": "https://www.dolcevitaperfumes.com.br/produto/kit-prada-luna-rossa-carbon-perfume-masculino-eau-de-toilette-100ml-2-miniatura-10ml-10764",
+      "title": "Kit Prada Luna Rossa Carbon Perfume Masculino Eau de Toilette 100ml + 2 ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 85,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=dolcevitaperfumes.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1144493/luna_rossa_eau_de_toilette_prada_50ml_perfume_masculino_3915_1_54b832bcb9f5ca7b479c8608de662797.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.VLgyvLn1yntHnIYI3mYnlwHaF3&pid=15.1",
+      "source_url": "https://www.lamsperfumes.com.br/perfumes/luna-rossa-eau-de-toilette-prada-50ml-perfume-masculino",
+      "title": "Perfume Luna Rossa Eau de Toilette Prada Masculino - Fragrância Fresca ...",
+      "provider": "web-ddgs",
+      "width": 888,
+      "height": 704,
+      "score": 85,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=lamsperfumes.com.br"
+    }
+  ]
+}

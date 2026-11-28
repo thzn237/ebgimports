@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:26:21.838927+00:00",
+  "group_key": "arabes|rayhaan|rayhaan tonquin giza",
+  "query": "\"RAYHAAN RAYHAAN TONQUIN GIZA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.eliteperfumes.cl/cdn/shop/files/rayhaan-1240880386.png?v=1780079170&width=1214",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.mqXvEsoe-R1znk60P4fBJQHaHa&pid=15.1",
+      "source_url": "https://www.eliteperfumes.cl/products/rayhaan-rayhaan-tonquin-giza-edp-100-ml-u",
+      "title": "Rayhaan Tonquin Giza EDP 100 ml (U) – Elite Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 125,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=eliteperfumes.cl"
+    },
+    {
+      "image_url": "https://down-my.img.susercontent.com/file/my-11134207-820l6-mnacyejr22gzf7",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.O0C_ULvL1DTLnobRykdHjQHaHa&pid=15.1",
+      "source_url": "https://shopee.com.my/Rayhaan-Rayhaan-Tonquin-Giza-Perfume-100ml-EDP-by-Rayhaan-i.499611883.48459215066",
+      "title": "Rayhaan Rayhaan Tonquin Giza Perfume 100ml EDP by Rayhaan | Shopee Malaysia",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=shopee.com.my"
+    },
+    {
+      "image_url": "https://www.duneperfumes.com.au/cdn/shop/files/383_7e9ee31f-589e-4c5c-9abf-fe101dfe27a4.png?v=1781272510&width=1946",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.zBK9U2leY73XZHE-WPHkigHaHa&pid=15.1",
+      "source_url": "https://www.duneperfumes.com.au/products/tonquin-giza-100ml-edp-rayhaan",
+      "title": "Tonquin Giza 100ml EDP - Rayhaan – Dune Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=duneperfumes.com.au"
+    },
+    {
+      "image_url": "https://perfumeoriental.com/cdn/shop/files/tonquin-giza-edp-100ml-unisex-rayhaan-perfume-oriental.webp?v=1777223161&width=1946",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.AUm94a0jDifOIFpqdmFOVQHaHa&pid=15.1",
+      "source_url": "https://perfumeoriental.com/products/tonquin-giza-rayhaan-perfumes-100ml",
+      "title": "TONQUIN GIZA de RAYHAAN PERFUMES-100ml Unisex | Perfume Oriental",
+      "provider": "web-ddgs",
+      "width": 700,
+      "height": 700,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumeoriental.com"
+    }
+  ]
+}

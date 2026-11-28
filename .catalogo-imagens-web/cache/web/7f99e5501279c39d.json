@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:35:51.660703+00:00",
+  "group_key": "importados|kenzo|kenzo jungle edp fem",
+  "query": "\"KENZO KENZO JUNGLE EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://product-data.raiadrogasil.io/images/4567346.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.IhY2MNCPjeSa_Z8y8x06kgHaGK&pid=15.1",
+      "source_url": "https://www.drogasil.com.br/kenzo-jungle-eau-de-parfum-30ml-perfume-feminino-868393.html",
+      "title": "KENZO JUNGLE EAU DE PARFUM 30ML PERFUME FEMININO | Drogasil",
+      "provider": "web-ddgs",
+      "width": 962,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=drogasil.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2639/2639447/produto/260983922/sem-t-tulo-25-as19optai3.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.6IsG_Beqf340j2xlI5AncAHaHa&pid=15.1",
+      "source_url": "https://www.legendparfum.com.br/perfume-kenzo-jungle-pour-femme-eau-de-parfum",
+      "title": "Perfume Kenzo Jungle Pour femme Eau de parfum Original - Legend Parfum ...",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=legendparfum.com.br"
+    },
+    {
+      "image_url": "https://amobeleza.vtexassets.com/arquivos/ids/349894/perfume-kenzo-jungle-elephant-feminino-eau-de-parfum-30-ml-foto-dois.jpg?v=639166382125570000",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.PHkOXe-_gM7ZoJ4DzghdOAHaHa&pid=15.1",
+      "source_url": "https://www.amobeleza.com.br/perfume-kenzo-jungle-elephant-feminino-eau-de-parfum-30ml/p",
+      "title": "Perfume Kenzo Jungle Elephant Feminino 30ml | Amobeleza",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=amobeleza.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/25/25674/produto/37567357/b27f5ae9fc.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.egi1HPwqgm70kWrjD97KNwHaHa&pid=15.1",
+      "source_url": "https://www.faneshop.com.br/kenzo-jungle-kenzo-eau-de-parfum-perfume-feminino",
+      "title": "Kenzo Jungle Kenzo Eau de Parfum - Perfume Feminino - Perfume Importado ...",
+      "provider": "web-ddgs",
+      "width": 837,
+      "height": 837,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=faneshop.com.br"
+    }
+  ]
+}

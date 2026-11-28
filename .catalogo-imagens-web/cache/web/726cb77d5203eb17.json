@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T01:15:29.279781+00:00",
+  "group_key": "arabes|afnan|night out 9pm afnan",
+  "query": "\"AFNAN NIGHT OUT 9PM AFNAN\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.hstatic.net/products/200000649197/khung_web_-_2026-04-19t141237.199_67e3646d9f6443eca8466507dd0bb80e.png",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.VxEEejmiqPCNGzvHa6UOXwHaHa&pid=15.1",
+      "source_url": "https://www.wearperfume.vn/products/afnan-9pm-night-out",
+      "title": "Afnan 9PM Night Out – wearperfume",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 2048,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=wearperfume.vn"
+    },
+    {
+      "image_url": "https://perfumeworld.com.bd/images/thumbs/0001827_afnan-9pm-night-out.jpeg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.B8mHhH7sSLlW20HYSbX_dQHaId&pid=15.1",
+      "source_url": "https://perfumeworld.com.bd/afnan-9pm-night-out",
+      "title": "Perfume World - Afnan 9pm Night Out",
+      "provider": "web-ddgs",
+      "width": 700,
+      "height": 800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=perfumeworld.com.bd"
+    },
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/69cc236c55656/15512670875-perfume-arabe-9pm-night-out-da-afnan-masculino-edp-100ml-69cc23a81775b.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.iu23Az0OHNji_DJ17g1rOwHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-9pm-night-out-da-afnan-masculino-edp-100ml/",
+      "title": "Perfume Arabe 9PM Night Out da Afnan - Masculino EDP 100ml - a partir ...",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=brandcollectionatacado.com.br"
+    },
+    {
+      "image_url": "https://perfumeoriental.com/cdn/shop/files/open-box-9PM-Night-Out-Extrait-PArfum-100ml-perfume-oriental.webp?v=1769512267&width=1946",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.uaV7lL28DFHOK-tNyIF8NQHaHa&pid=15.1",
+      "source_url": "https://perfumeoriental.com/products/9-pm-night-out-afnan-extrait-de-parfum-100-ml",
+      "title": "9 PM Night Out Afnan Extrait de Parfum 100 ml | Perfume Oriental",
+      "provider": "web-ddgs",
+      "width": 700,
+      "height": 700,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=perfumeoriental.com"
+    },
+    {
+      "image_url": "https://hiddensamples.com/cdn/shop/files/afnan-9pm-night-out-perfume.jpg?v=1777373035&width=1445",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.zhO_KncbCAPH2gEcntdrhgHaHa&pid=15.1",
+      "source_url": "https://hiddensamples.com/products/afnan-9pm-night-out",
+      "title": "Afnan 9PM Night Out 2ml Perfume Sample – Hidden Samples",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=hiddensamples.com"
+    }
+  ]
+}

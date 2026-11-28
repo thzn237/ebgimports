@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:21:58.898748+00:00",
+  "group_key": "arabes|maison al hambra|jorge deep blue di profumo alhambra",
+  "query": "\"MAISON AL HAMBRA JORGE DEEP BLUE DI PROFUMO ALHAMBRA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://perfumepalace.in/cdn/shop/files/T4uifny3ue81Huob04eQpZ6YUBsYFch9PvHrFp8c.jpg?v=1722490202&width=1080",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.sxyTxvHWFqLnbOaXOnoTcgHaHa&pid=15.1",
+      "source_url": "https://perfumepalace.in/products/maison-alhambra-jorge-di-profumo-deep-blue-eau-de-parfum-100ml-for-men",
+      "title": "Maison Alhambra Jorge Di Profumo Deep Blue (Jorge Di Profondo) Eau De ...",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=6/6; domínio=perfumepalace.in"
+    },
+    {
+      "image_url": "https://img.perfume.com/images/products/sku/large/maimvj.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.pjQfwht-DnVNZq7nJF1AzQHaHa&pid=15.1",
+      "source_url": "https://www.perfume.com/maison-alhambra/maison-alhambra-jorge-di-profumo-deep-blue/men-cologne",
+      "title": "Maison Alhambra Jorge Di Profumo Deep Blue | Perfume.com",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 750,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=6/6; domínio=perfume.com"
+    },
+    {
+      "image_url": "https://multimarcasperfumes.cl/cdn/shop/files/Sintitulo_2e8f8888-a8e0-434c-8808-dda0b57098a0_1200x.jpg?v=1713902269",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.Rl0bkQQvMxiIvarCBtn5uAHaHa&pid=15.1",
+      "source_url": "https://multimarcasperfumes.cl/products/jorge-di-profumo-deep-blue-for-men-100ml-maison-alhambra",
+      "title": "Jorge Di Profumo Deep Blue 100 ML for Men - Maison Alhambra (Inspirado ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=6/6; domínio=multimarcasperfumes.cl"
+    },
+    {
+      "image_url": "https://www.myperfumeshop.com/cdn/shop/files/jorgediprofumo4.jpg?v=1755598211&width=1118",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.ieBFqo1jfH3X6Jr2VET_SAHaHa&pid=15.1",
+      "source_url": "https://www.myperfumeshop.com/products/maison-alhambra-jorge-di-profumo-deep-blue-edp-for-men",
+      "title": "Shop Maison Alhambra Jorge Di Profumo Deep Blue EDP For Men | My ...",
+      "provider": "web-ddgs",
+      "width": 1118,
+      "height": 1118,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=6/6; domínio=myperfumeshop.com"
+    }
+  ]
+}

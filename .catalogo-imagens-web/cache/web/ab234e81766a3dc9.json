@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:34:53.895993+00:00",
+  "group_key": "importados|jean paul gaultier|jean paul edt fem tradicional",
+  "query": "\"JEAN PAUL GAULTIER JEAN PAUL EDT FEM (TRADICIONAL)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/47e157905db900217bddfe90bd3afa22",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.R-FXkF25ACF73f6QvTr6IgHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Jean-Paul-Gaultier-Classique-EDT-Feminino-100ml-(-TESTER-)-i.300378998.6687879256",
+      "title": "Perfume Jean Paul Gaultier Classique EDT Feminino 100ml ( TESTER ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/600x700/2643/2643166/produto/237337167/classique-jean-paul-gaultier-eau-de-toilette---perfume-feminino-b-9t68p4ojla.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.sejTHR07t_MVad4Xj7vI3QHaHa&pid=15.1",
+      "source_url": "https://www.naudiaperfumaria.com.br/produto/classique-jean-paul-gaultier-eau-de-toilette-perfume-feminino",
+      "title": "Classique Jean Paul Gaultier Eau de Toilette - Perfume Feminino ...",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=naudiaperfumaria.com.br"
+    },
+    {
+      "image_url": "https://puntotienda.com.py/wp-content/uploads/2024/05/2930.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.s2wfGEm9eGOvJnf_eNz3nAHaHa&pid=15.1",
+      "source_url": "https://puntotienda.com.py/comprar/kit-jean-paul-gaultier-classique-fem-edt-100ml-2pzas/",
+      "title": "KIT JEAN PAUL GAULTIER CLASSIQUE FEM EDT 100ML 2PZAS - Punto Tienda",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=puntotienda.com.py"
+    },
+    {
+      "image_url": "https://i.zst.com.br/thumbs/12/1a/f/1951450707.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.e4IK983fLPTsLAlPezHSIQHaFZ&pid=15.1",
+      "source_url": "https://www.zoom.com.br/perfume/perfume-feminino-jean-paul-gaultier-100-ml-eau-de-toilette",
+      "title": "Perfume Feminino Jean Paul Gaultier 100 ML Eau De Toilette com o Melhor ...",
+      "provider": "web-ddgs",
+      "width": 810,
+      "height": 590,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=zoom.com.br"
+    }
+  ]
+}

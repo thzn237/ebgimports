@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:24:15.322586+00:00",
+  "group_key": "arabes|orientica|giftset bag amber rouge atomizer",
+  "query": "\"ORIENTICA GIFTSET BAG AMBER ROUGE + +ATOMIZER\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cierraperfumes.com/cdn/shop/files/ORIENTICA_AMBERROUGEEDP100MLUGIFTSET.webp?v=1760365986&width=1200",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.j3MKsHeTV82_Qq_c53t_hwHaHa&pid=15.1",
+      "source_url": "https://cierraperfumes.com/products/orientica-amber-rouge-edp-100ml-u-gift-set",
+      "title": "ORIENTICA, AMBER ROUGE EDP 100ML U GIFT SET – Cierra Perfumes - Home of ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 85,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=cierraperfumes.com"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lzfcxvirk4ld3d",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.RXH695oYlSCYlegEF8M_4QHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Orientica-Amber-Rouge-Gift-Set-80ml-7.5ml-Atomizador-Gift-Bag-i.1339237997.20597787175",
+      "title": "Perfume Orientica Amber Rouge Gift Set 80ml + 7.5ml + Atomizador + Gift ...",
+      "provider": "web-ddgs",
+      "width": 1015,
+      "height": 1015,
+      "score": 77,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/625449/6297001158395---GIFT-SET-AMBER-ROUGE---PERFUME--30ML---MINI-75ML----EMBALAGEM-2.jpg?v=638602972562500000",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP._r2LB8H8drnuwl6K1dLFCQHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/orientica-giftset-amber-rouge-kit-unissex-edp-travel-size/p",
+      "title": "Coffret Orientica Giftset Amber Rouge Kit Perfume Árabe Unissex EDP ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1001,
+      "score": 77,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=epocacosmeticos.com.br"
+    },
+    {
+      "image_url": "https://cdn.notinoimg.com/social/orientica/6297001158067_01-o/orientica-amber-rouge-gift-set-unisex___241025.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.UTXUDNYUYqEnIJ2_DJpi5wHaD4&pid=15.1",
+      "source_url": "https://www.notino.co.uk/orientica/amber-rouge-gift-set-unisex-6999535/",
+      "title": "Orientica Amber Rouge gift set unisex | notino.co.uk",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 630,
+      "score": 76,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=notino.co.uk"
+    }
+  ]
+}

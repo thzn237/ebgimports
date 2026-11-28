@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:26:19.194981+00:00",
+  "group_key": "arabes|rayhaan|rayhaan tiger",
+  "query": "\"RAYHAAN RAYHAAN TIGER\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://drjaes50e662j.cloudfront.net/uploads/products/JAN2025/1736244544-products.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.wQA8LkAxtwX075et_GWTtwHaHa&pid=15.1",
+      "source_url": "https://www.theperfumesmell.com/product-detail/rayhaan-tiger",
+      "title": "RAYHAAN - Rayhaan Tiger 100ML - Fierce and Bold Fragrance",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 125,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=theperfumesmell.com"
+    },
+    {
+      "image_url": "https://www.aromaperfume.lk/cdn/shop/files/RayhaanTigerEauDeParfum-100Ml.png?v=1780909713&width=1000",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.MlVfhCZ68eNiNQfojyvZMQHaHa&pid=15.1",
+      "source_url": "https://www.aromaperfume.lk/products/rayhaan-tiger-eau-de-parfum-100-ml",
+      "title": "Rayhaan Tiger Eau De Parfum - 100 Ml – Aroma Perfume",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=aromaperfume.lk"
+    },
+    {
+      "image_url": "https://perfumescardales.com.ar/wp-content/uploads/2026/01/Perfumes-Decants-8.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.DMx7G-_braq3qcKeDGHxCgHaHa&pid=15.1",
+      "source_url": "https://perfumescardales.com.ar/tienda/perfumes/fragancias-arabes/rayhaan-tiger-cal-cologne-edp-100-ml-rayhaan/",
+      "title": "Rayhaan Tiger Cal Cologne | EDP | 100 ml – Perfumes Cardales",
+      "provider": "web-ddgs",
+      "width": 1654,
+      "height": 1654,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfumescardales.com.ar"
+    },
+    {
+      "image_url": "https://perfumerackph.com/cdn/shop/files/Rayhaan_Tiger_EDP_100ml.png?v=1770100130&width=1946",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.224x2C5W97LvVJgx3EEQxAHaHa&pid=15.1",
+      "source_url": "https://perfumerackph.com/products/rayhaan-tiger-edp-100ml",
+      "title": "Rayhaan Tiger EDP 100ml",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfumerackph.com"
+    }
+  ]
+}

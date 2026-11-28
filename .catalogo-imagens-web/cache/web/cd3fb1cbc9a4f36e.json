@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-11-28T16:39:26.242528+00:00",
+  "group_key": "importados|rabanne|olympea flora edp fem",
+  "query": "\"RABANNE OLYMPEA FLORA EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://i.pinimg.com/736x/97/ef/b8/97efb88d9f1083521aebc5b12b8b5900.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.rrRH-_ziwfBYXHNUzMmYKwEsCn&pid=15.1",
+      "source_url": "https://id.pinterest.com/pin/e22-shino-asks-takatoshi-if-he-is-in-relationship-with-someone--25895766593493899/",
+      "title": "E22: Shino asks Takatoshi if he is in relationship with someone ...",
+      "provider": "web-ddgs",
+      "width": 736,
+      "height": 411,
+      "score": -95,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=id.pinterest.com"
+    }
+  ]
+}

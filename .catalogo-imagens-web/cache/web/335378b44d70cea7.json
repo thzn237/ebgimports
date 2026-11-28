@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:26:13.446850+00:00",
+  "group_key": "arabes|rayhaan|rayhaan pharaoh",
+  "query": "\"RAYHAAN RAYHAAN PHARAOH\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.eliteperfumes.cl/cdn/shop/files/rayhaan-1240880388.png?v=1780079411&width=1214",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.p1tPditdxfxJoRzFw4GNmQHaHa&pid=15.1",
+      "source_url": "https://www.eliteperfumes.cl/products/rayhaan-rayhaan-pharaoh-edp-100-ml-u",
+      "title": "Rayhaan Pharaoh EDP 100 ml (U) – Elite Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 125,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=eliteperfumes.cl"
+    },
+    {
+      "image_url": "https://media.parfumo.com/user_imagery/de/de_adcaa8a2e8b78f33fadac043f836896ad4f27473_1200.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.UNPK5Xi4QJY0CxTfhBM1MAHaNK&pid=15.1",
+      "source_url": "https://www.parfumo.com/Perfumes/rayhaan/pharaoh",
+      "title": "Pharaoh by Rayhaan » Reviews & Perfume Facts",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 2133,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=parfumo.com"
+    },
+    {
+      "image_url": "https://www.perfumeology.in/cdn/shop/files/FullSizeRender_47691ee7-1c8e-4c77-b054-26eb97e5de01.jpg?v=1779551825",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.CkJteVnw2x5VMOM1GJibQAHaJg&pid=15.1",
+      "source_url": "https://www.perfumeology.in/products/rayhaan-pharaoh-edp-100-ml",
+      "title": "RAYHAAN PHARAOH EDP 100 ML – Perfumeology",
+      "provider": "web-ddgs",
+      "width": 1170,
+      "height": 1503,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfumeology.in"
+    },
+    {
+      "image_url": "https://perfumeoriental.com/cdn/shop/files/rayhaan-pharaoh-edp-100ml-perfume-oriental-noteswebp.webp?v=1777223159&width=1946",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.SyHMVEaahBQ2-6-ceT1cJAHaHa&pid=15.1",
+      "source_url": "https://perfumeoriental.com/products/rayhaan-pharaoh-rayhaan-perfumes-100ml",
+      "title": "RAYHAAN PHARAOH de RAYHAAN para Hombre | Perfume Oriental",
+      "provider": "web-ddgs",
+      "width": 700,
+      "height": 700,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfumeoriental.com"
+    }
+  ]
+}

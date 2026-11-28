@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T16:07:04.408461+00:00",
+  "group_key": "arabes|lattafa|ameer al arab imperium asdaaf masculino",
+  "query": "\"LATTAFA AMEER AL ARAB IMPERIUM ASDAAF MASCULINO\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://fragarabic.com/cdn/shop/files/Mayar_Lattafa_Eau_de_Parfum_Para_Mujer_con_su_caja_d5bc1f98-15d7-4474-9899-f6eb5975ecef.webp?v=1766167189&width=2048",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.1XO5l5rBpqVwNrkzd40aJwHaHa&pid=15.1",
+      "source_url": "https://fragarabic.com/collections/lattafa",
+      "title": "Lattafa | Perfumes Árabes Originales | Comprar Online",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 2048,
+      "score": 68,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=fragarabic.com"
+    },
+    {
+      "image_url": "http://allarabic.in/cdn/shop/articles/allarabic-perfumes-6571ad3b4f053.webp?v=1716542129",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.1Du1zeXmbiWTHSTHwE4ARQHaFa&pid=15.1",
+      "source_url": "https://allarabic.in/blogs/news/top-10-lattafa-fragrances-crafted-for-her",
+      "title": "Top 10 Lattafa Fragrances Crafted For Her | All Arabic",
+      "provider": "web-ddgs",
+      "width": 1920,
+      "height": 1403,
+      "score": 68,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=allarabic.in"
+    },
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/677d3ea429b52/15317985142-perfume-arabe-feminino-lattafa-fakhar-rose-edp-100ml-1-677d3eac1b691.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.6iSbr5CZTGp0G728CrUvaAHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-feminino-lattafa-fakhar-rose-edp-100ml/",
+      "title": "Perfume Arabe Feminino Lattafa Fakhar Rose EDP 100ml - a partir de R$237,40",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 67,
+      "token_coverage": 0.2,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/5; domínio=brandcollectionatacado.com.br"
+    },
+    {
+      "image_url": "https://www.lattafa-usa.com/cdn/shop/files/LattafaEclaireBanoffiBottle.png?v=1755279168&width=1070",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.LHrwLjqOEw0C07FCnfthuwHaHa&pid=15.1",
+      "source_url": "https://www.lattafa-usa.com/",
+      "title": "Experience the Essence of Lattafa Perfumes – A Touch of Arabian Luxury",
+      "provider": "web-ddgs",
+      "width": 1070,
+      "height": 1070,
+      "score": 59,
+      "token_coverage": 0.2,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/5; domínio=lattafa-usa.com"
+    },
+    {
+      "image_url": "https://www.intenseoud.com/cdn/shop/files/Untitleddesign-2024-04-25T113227.436.png?v=1714062829",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.D4Mt2PzN42T7bw7KRLYSRwHaHa&pid=15.1",
+      "source_url": "https://www.intenseoud.com/blogs/news/lattafa-perfumes-scented-dreams-real-luxury",
+      "title": "Lattafa Perfumes : Scented Dreams, Real Luxury | Intense Oud",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 59,
+      "token_coverage": 0.2,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/5; domínio=intenseoud.com"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:30:46.077017+00:00",
+  "group_key": "importados|carolina herrera|ch edt masc",
+  "query": "\"CAROLINA HERRERA CH EDT MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://thumbs.dreamstime.com/b/comprehensive-panoramic-view-north-south-carolina-exploring-states-rich-geography-borders-breathtaking-map-373430026.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.Fy0sUfWaA1xKvdtaQmjTPgHaE7&pid=15.1",
+      "source_url": "https://www.dreamstime.com/comprehensive-panoramic-view-north-south-carolina-exploring-states-rich-geography-borders-breathtaking-map-image373430026",
+      "title": "A Comprehensive Panoramic View of North and South Carolina Exploring ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 533,
+      "score": -28,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/2; domínio=dreamstime.com"
+    },
+    {
+      "image_url": "https://www.travelandleisure.com/thmb/-y7nRGfgq7N7b_Ke2gbDEa4DySY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/TAL-chimney-rock-PLACESNC0823-a8eb26b946d545529ed8b445056c2c2b.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.ZKefAnX079U0290zNP23ngHaE8&pid=15.1",
+      "source_url": "https://www.travelandleisure.com/best-places-to-visit-in-north-carolina-7724639",
+      "title": "25 Best Places to Visit in North Carolina",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1000,
+      "score": -28,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/2; domínio=travelandleisure.com"
+    },
+    {
+      "image_url": "https://a.cdn-hotels.com/gdcs/production145/d549/35d260f0-cb9e-4f69-9298-69df699ed636.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.8xSml5psLHaDxyHayn0zYwHaE7&pid=15.1",
+      "source_url": "https://uk.hotels.com/go/usa/best-beaches-south-carolina",
+      "title": "10 Best Beaches in South Carolina - Head Out of Columbia on a Road Trip ...",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1066,
+      "score": -28,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/2; domínio=uk.hotels.com"
+    },
+    {
+      "image_url": "https://travel2next.com/wp-content/uploads/myrtle-beach-south-carolina.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.bFkcfN0NlJI54CoGivW6IwHaEx&pid=15.1",
+      "source_url": "https://travel2next.com/south-carolina-beaches/",
+      "title": "20 South Carolina Beaches To Visit In 2024",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 774,
+      "score": -28,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/2; domínio=travel2next.com"
+    }
+  ]
+}

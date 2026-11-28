@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:37:52.210948+00:00",
+  "group_key": "importados|nina ricci|nina fleur edt fem",
+  "query": "\"NINA RICCI NINA FLEUR EDT FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://images.genius.com/ed6fd3007765d82bf7b314ee0988b1f1.1000x1000x1.jpg",
+      "thumbnail_url": "https://ts4.explicit.bing.net/th?id=OIP.VBScY35lu3m6Bzjxjfjn-gHaHa&pid=15.1",
+      "source_url": "https://genius.com/Nina-what-if-lyrics",
+      "title": "Nina – What If Lyrics | Genius Lyrics",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=genius.com"
+    },
+    {
+      "image_url": "https://media.news.de/images/857820309/images/80/22/aead387d69a5b612d7060cb5dda1/nopic/no_pic/1200/675/1/1/-/-/1024/576/-/-/nina-chuba-performt-auf-der-buehne_857820309_1200x675_78f66869c150963dae5441f874c11b2b.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.SLGZBEUoe8APG8_CGGBO3QEsCo&pid=15.1",
+      "source_url": "https://www.news.de/promis/856854411/nina-chuba-tour-2025-2026-konzert-termine-und-tickets-fuer-tournee-und-auftritte-in-berlin-graz-erfurt-und-co-stand-12-07-2025/1/",
+      "title": "Nina Chuba auf Tour 2025/2026: Hier können Sie sie live erleben | news.de",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 675,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=news.de"
+    },
+    {
+      "image_url": "https://i.ds.at/9k78ZQ/rs:fill:1200:600/plain/2023/03/16/A2533B84-E25E-42B6-AF79-5D29313EC1CC.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.pKNImkuo6htsZHSJhtTXFwHaEc&pid=15.1",
+      "source_url": "https://www.derstandard.de/story/2000144578411/big-im-kinderzimmer-der-teenie-star-nina-chuba-im-portraet",
+      "title": "Big im Kinderzimmer: Der Teenie-Star Nina Chuba - Musik - derStandard ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 600,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=derstandard.de"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/M/MV5BN2ZiNmMyMjgtMzljYS00YThjLWI4MzAtOWFhYzU4ZTI5MTUyXkEyXkFqcGdeQXVyMzE2ODIxNA@@._V1_FMjpg_UX1000_.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.vUKp9cBbv-KLSMwjInu2bQHaJX&pid=15.1",
+      "source_url": "https://www.imdb.com/title/tt4324330/",
+      "title": "Nina (TV Series 2015– ) - IMDb",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1265,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=imdb.com"
+    }
+  ]
+}

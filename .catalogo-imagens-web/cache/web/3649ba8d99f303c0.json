@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:24:23.710998+00:00",
+  "group_key": "arabes|orientica|orientica azure fantasy unissex",
+  "query": "\"ORIENTICA ORIENTICA AZURE FANTASY - UNISSEX\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22ORIENTICA+ORIENTICA+AZURE+FANTASY+-+UNISSEX%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

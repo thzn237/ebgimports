@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:39:36.532249+00:00",
+  "group_key": "importados|rabanne|phantom elixir edp masc",
+  "query": "\"RABANNE PHANTOM ELIXIR EDP MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2068/2068705/produto/377110822/51-rffgujeh86.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.ZUGj1Ub_4lP8I-Y9ERKPTQHaHa&pid=15.1",
+      "source_url": "https://www.anmyperfumes.com.br/phantom-elixir-parfum-intense-masculino-paco-rabanne",
+      "title": "Phantom Elixir Parfum Intense Masculino - Paco Rabanne - AnMY Perfumes ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=anmyperfumes.com.br"
+    },
+    {
+      "image_url": "https://anbeauty.vtexassets.com/arquivos/ids/178807-800-800?width=800&height=800&aspect=true",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.BPHSzo9G_hLO0jNh97ZzOwHaHa&pid=15.1",
+      "source_url": "https://www.anbeauty.com.br/phantom-elixir-eau-de-parfum/p",
+      "title": "Perfume Phantom Elixir Paco Rabanne EDP – Masculino",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=anbeauty.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_702935-MLB88716201048_072025-O.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.4v__R6eoKvl0oaOhrNVILQHaFo&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-importado-masculino-phantom-elixir-edp-150ml--paco-rabanne--100-original-lacrado-com-selo-adipec-e-nota-fiscal-pronta-entrega/up/MLBU3122491444",
+      "title": "Perfume Importado Masculino Phantom Elixir Edp 150ml - Paco Rabanne ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 380,
+      "score": 93,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://cdn.notinoimg.com/detail_main_hq/paco-rabanne/3349668644049_02-o/phantom-elixir___241212.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.rZazZW80r06CTsZvKAVYZAHaHO&pid=15.1",
+      "source_url": "https://www.notino.co.uk/rabanne/phantom-elixir-perfume-for-men-7052631/",
+      "title": "Rabanne Phantom Elixir perfume for men | notino.co.uk",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 975,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=notino.co.uk"
+    }
+  ]
+}

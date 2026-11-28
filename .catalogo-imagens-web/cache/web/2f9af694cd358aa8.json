@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:30:32.172370+00:00",
+  "group_key": "importados|carolina herrera|212 vip rose edp fem",
+  "query": "\"CAROLINA HERRERA 212 VIP ROSE EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://m.media-amazon.com/images/I/512CqQtXEmL.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.4xbs2fvuiBc5pTvjQqsUKQHaHa&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Perfume-Rose-Feminino-Carolina-Herrera/dp/B00J6U78PK",
+      "title": "212 VIP Rosé Carolina Herrera - Perfume Feminino - Eau de Parfum - 80ml ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2429/2429224/produto/26190517334522997c9.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.78Xt0i5Bp7aC7CbJG-h0NAHaIb&pid=15.1",
+      "source_url": "https://www.cosmeticosdaray.com.br/212-vip-rose-elixir-carolina-herrera-eau-de-parfum-perfume-feminino-80ml",
+      "title": "212 VIP Rosé Elixir Carolina Herrera Eau de Parfum - Perfume Feminino ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1139,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=cosmeticosdaray.com.br"
+    },
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/435548-800-800/212-vip-rose-carolina-herrera-perfume-feminino-edp-hidratante-corporal.jpg?v=637588619372870000",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.2uxq4ytVPd70oKASg3m_owHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/212-vip-rose-carolina-herrera-perfume-feminino-edp-hidratante-corporal/p",
+      "title": "Kit 212 Vip Rosé Carolina Herrera Perfume Feminino EDP + Hidratante ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=epocacosmeticos.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/754/754482/produto/62472509/9d4c283445.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.sAo7PtRNdLvD9c-5lmZHWAHaHa&pid=15.1",
+      "source_url": "https://www.superfumaria.com.br/carolina-herrera-212-vip-rose-femme-edp-80ml",
+      "title": "Carolina Herrera 212 Vip Rose Perfume Feminino Eau de Parfum 80ml ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=superfumaria.com.br"
+    }
+  ]
+}

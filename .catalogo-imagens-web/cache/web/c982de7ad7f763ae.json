@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:41:07.370100+00:00",
+  "group_key": "importados|versace|versace dylan purple edp fem",
+  "query": "\"VERSACE VERSACE DYLAN PURPLE EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.versace.com/dw/image/v2/BGWN_PRD/on/demandware.static/-/Library-Sites-ver-library/default/dwa3694660/images/world-of-versace/fashionshow-fw23-front-look02.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.lwlrV9lNBeyDR5dI3uy05AHaLH&pid=15.1",
+      "source_url": "https://www.versace.com/row/en/stories/fashion-shows/fw-2023-fashion-show.html",
+      "title": "VERSACE",
+      "provider": "web-ddgs",
+      "width": 1020,
+      "height": 1530,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=versace.com"
+    },
+    {
+      "image_url": "https://vmagazine.com/wp-content/uploads/2023/03/Versace_show_fw23_front_73-scaled.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.fOsxNHVuUtKReI0O3s_jzgHaLG&pid=15.1",
+      "source_url": "https://vmagazine.com/article/in-los-angeles-versace-showcases-their-sparkling-star-power/",
+      "title": "In Los Angeles, Versace Showcases Their Sparkling Star Power - V Magazine",
+      "provider": "web-ddgs",
+      "width": 1708,
+      "height": 2560,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=vmagazine.com"
+    },
+    {
+      "image_url": "https://www.versace.com/dw/image/v2/BGWN_PRD/on/demandware.static/-/Library-Sites-ver-library/default/dw52ee612a/images/world-of-versace/versace-atelier-ss23-280223-look02.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.Q6al8JmtbkkYkigtYG-4jQHaLH&pid=15.1",
+      "source_url": "https://www.versace.com/us/en/stories/atelier-versace/atelier-versace-ss-2023.html",
+      "title": "ATELIER VERSACE SPRING-SUMMER 2023 | Versace US",
+      "provider": "web-ddgs",
+      "width": 1020,
+      "height": 1530,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=versace.com"
+    },
+    {
+      "image_url": "https://www.versace.com/dw/image/v2/BGWN_PRD/on/demandware.static/-/Library-Sites-ver-library/default/dw62e7ef50/images/world-of-versace/fashionshow-fw23-front-look08.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.EogEvwM6G0ThiIam2iW8vAHaLH&pid=15.1",
+      "source_url": "https://www.versace.com/pr/es/stories/desfiles/fw-2023-fashion-show.html",
+      "title": "OTOÑO-INVIERNO 2023 | VERSACE PR",
+      "provider": "web-ddgs",
+      "width": 1020,
+      "height": 1530,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=versace.com"
+    }
+  ]
+}

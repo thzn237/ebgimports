@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:51:23.524105+00:00",
+  "group_key": "arabes|bidaya|s x on the rocks bidaya",
+  "query": "\"BIDAYA S*X ON THE ROCKS BIDAYA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://acdn-us.mitiendanube.com/stores/001/167/965/products/photoroom_20260817_141244-dd12f7cf1ca1cf7d4917869867756891-640-0.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.uSd7S-6fkb-Nr3dAjJ5-8wHaHa&pid=15.1",
+      "source_url": "https://www.pequiperfumes.com.br/produtos/pre-venda-perfume-bidaya-sex-on-the-rocks-edp-100ml-11qcg/",
+      "title": "Perfume Bidaya Sex on the Rocks EDP 100ml",
+      "provider": "web-ddgs",
+      "width": 640,
+      "height": 640,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=pequiperfumes.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume-thumbs/375x500.140284.2x.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.qU0D1S9Xh3rqzL64oX9gkQHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Bidaya-Parfums/Sex-on-the-Rocks-140284.html",
+      "title": "Sex on the Rocks Bidaya Parfums perfume - a novo fragrância ...",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2844/2844598/produto/403218082/b07b03ccac464d919a6c027dccbabede-tzj0maqx4e.jpeg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.F8H9cv_OX9aDJB1yCRpISwHaHa&pid=15.1",
+      "source_url": "https://www.clubedaessencia.com.br/perfume-bidaya-parfums-sex-on-the-rocks-eau-de-parfum-unissex-100ml",
+      "title": "Perfume Bidaya Parfums Sex on the Rocks Eau de Parfum Unissex 100ml ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=clubedaessencia.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_766642-MLB116456564185_082026-O-perfume-aabe-bidaya-sex-on-the-rocks-100ml-edp-unissex.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.3slcxQuYXm-oZqqSbWPuzwAAAA&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-aabe-bidaya-sex-on-the-rocks-100ml-edp-unissex/up/MLBU4815649118",
+      "title": "Perfume Aabe Bidaya Sex On The Rocks 100ml Edp Unissex | MercadoLivre",
+      "provider": "web-ddgs",
+      "width": 466,
+      "height": 500,
+      "score": 93,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume-thumbs/s.98689.2x.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.sjC7oFnF29xty3OajjhjlQAAAA&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Bidaya-Parfums/Sex-on-the-Rocks-140284.html",
+      "title": "Sex on the Rocks Bidaya Parfums perfume - a novo fragrância ...",
+      "provider": "web-ddgs",
+      "width": 250,
+      "height": 280,
+      "score": 93,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragrantica.com.br"
+    }
+  ]
+}

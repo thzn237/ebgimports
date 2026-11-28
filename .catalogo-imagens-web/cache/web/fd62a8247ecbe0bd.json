@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:22:06.841404+00:00",
+  "group_key": "arabes|maison al hambra|last night in miami alhambra",
+  "query": "\"MAISON AL HAMBRA LAST NIGHT IN MIAMI ALHAMBRA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.dubaiperfumesusa.com/wp-content/uploads/2026/01/no2signatures2.png",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.6dYXrg39uq7IqDWQjgZlAQHaHa&pid=15.1",
+      "source_url": "https://www.dubaiperfumesusa.com/marca/maison-alhambra-perfumes-mayor-miami/page/6/",
+      "title": "Maison Alhambra Perfumes Mayor Miami",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 76,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=dubaiperfumesusa.com"
+    },
+    {
+      "image_url": "https://perfumepalace.in/cdn/shop/files/Maison-Alhambra-La-Vivacite_bf6bcec1-261b-4692-9cd6-88e5d157f31a.png?v=1731330525&width=900",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.QgIQ95Bwptp2rVTPg3Dv4wHaHa&pid=15.1",
+      "source_url": "https://perfumepalace.in/collections/maison-alhambra",
+      "title": "Maison Alhambra Perfumes Niche Scents at | Perfume Palace",
+      "provider": "web-ddgs",
+      "width": 900,
+      "height": 900,
+      "score": 76,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=perfumepalace.in"
+    },
+    {
+      "image_url": "https://www.dubaiperfumesusa.com/wp-content/uploads/2026/01/the-myth-1.png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.o6sAlIgVflZRVjgSSYvhKQHaHa&pid=15.1",
+      "source_url": "https://www.dubaiperfumesusa.com/marca/maison-alhambra-perfumes-mayor-miami/page/7/",
+      "title": "Maison Alhambra Perfumes Mayor Miami",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 76,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=dubaiperfumesusa.com"
+    },
+    {
+      "image_url": "https://www.dubaiperfumesusa.com/wp-content/uploads/2026/01/floralprofumo_5d59c2af-4fa2-46e1-8e53-5248f9106cf1.png",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.KOzcYm1bgDX5s4H9ZIkQcwHaHa&pid=15.1",
+      "source_url": "https://www.dubaiperfumesusa.com/marca/maison-alhambra-perfumes-mayor-miami/page/4/",
+      "title": "Maison Alhambra Perfumes Mayor Miami",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 76,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=dubaiperfumesusa.com"
+    }
+  ]
+}

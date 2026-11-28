@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:22:42.587021+00:00",
+  "group_key": "arabes|maison al hambra|tradicional la vivacite maison",
+  "query": "\"MAISON AL HAMBRA TRADICIONAL LA VIVACITE MAISON\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.myperfumeshop.com/cdn/shop/files/MAISON-ALHAMBRA-LA-VIVACITE-EDP-a.webp?v=1755667527&width=1200",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.-uNCI40WJxdq8rrioUlB6AHaHa&pid=15.1",
+      "source_url": "https://www.myperfumeshop.com/products/maison-alhambra-la-vivacite-edp-for-women",
+      "title": "Shop Maison Alhambra La Vivacite EDP For Women | My Perfume Shop",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=myperfumeshop.com"
+    },
+    {
+      "image_url": "https://www.maliperfume.com.br/cdn/shop/files/IMG-6433.webp?v=1744291681&width=1946",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.9jb0zL-Ep2VJBnZ_wBifNQHaHa&pid=15.1",
+      "source_url": "https://www.maliperfume.com.br/products/la-vivacite-maison-alhambra-edp-100ml",
+      "title": "La Vivacite Maison Alhambra EDP 100ml – Mali Perfumes",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=maliperfume.com.br"
+    },
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/Maison-Alhambra-La-Vivacite-EDP-100ml-Silk-Perfumes.png?crop=center&height=1000&v=1747426457&width=1000",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.wx3vUJiXDwBUNkMXiq-z0gHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/maison-alhambra-la-vivacite-edp-100-ml",
+      "title": "Maison Alhambra La Vivacité EDP 100 ml – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=silkperfumes.cl"
+    },
+    {
+      "image_url": "https://cdnx.jumpseller.com/nym-perfumeria/image/71102779/resize/1200/1200?1766851742",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.i4IsQ0o0lOmBAtfKruppXgHaHa&pid=15.1",
+      "source_url": "https://perfumeriasnm.cl/la-vivacite-maison-alhambra-100ml-mujer-edp",
+      "title": "La Vivacite Maison Alhambra 100Ml Mujer Edp",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=perfumeriasnm.cl"
+    }
+  ]
+}

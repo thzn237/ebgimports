@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:49:51.274798+00:00",
+  "group_key": "arabes|armaf|odyssey go mango armaf",
+  "query": "\"ARMAF ODYSSEY GO MANGO ARMAF\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://imgcdn.stablediffusionweb.com/2024/9/9/6405255f-5f86-44ed-a803-139ab9914d16.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.6iu_NECpuCHJnhaTjDiqJwHaHa&pid=15.1",
+      "source_url": "https://stablediffusionweb.com/image/16311696-walter-white-working-in-lab-at-night",
+      "title": "Walter White Working in Lab at Night | Stable Diffusion Online",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=stablediffusionweb.com"
+    },
+    {
+      "image_url": "https://media.philstar.com/photos/2019/11/19/breaking-bad_2019-11-19_10-34-12.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.YwR3RknZi89xXj3K5H3EYgHaE7&pid=15.1",
+      "source_url": "https://www.philstar.com/world/2019/11/19/1970055/chemistry-professors-busted-cooking-meth-breaking-bad-style",
+      "title": "Chemistry professors busted for cooking meth, 'Breaking Bad' style ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 533,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=philstar.com"
+    },
+    {
+      "image_url": "https://imgcdn.stablediffusionweb.com/2024/9/9/29f01e2a-59bc-4b46-95e9-d24eed85e001.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.svQ_SosC7EefTkMffiKqPQHaHa&pid=15.1",
+      "source_url": "https://stablediffusionweb.com/image/16311859-walter-white-in-night-lab-setting",
+      "title": "Walter White in Night Lab Setting | Stable Diffusion Online",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=stablediffusionweb.com"
+    },
+    {
+      "image_url": "https://i.kym-cdn.com/entries/icons/facebook/000/038/707/meme9.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP._1ocLbhh9_tM0ieDcqySUgHaEK&pid=15.1",
+      "source_url": "https://old.sermitsiaq.ag/en/walter-white-cooking-meme-template.html",
+      "title": "Walter White Cooking Meme Template",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 900,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=old.sermitsiaq.ag"
+    },
+    {
+      "image_url": "https://static.wixstatic.com/media/a2f7cb_cc9d02dd538e4cf0b90087dbaac8bdb5~mv2.png/v1/fill/w_978,h_664,al_c,q_90,enc_avif,quality_auto/a2f7cb_cc9d02dd538e4cf0b90087dbaac8bdb5~mv2.png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.OaFG7G-fa-3ECNYJ5rfG7wHaFB&pid=15.1",
+      "source_url": "https://www.thatlovepodcast.com/post/a-retrospective-on-amc-s-breaking-bad-what-worked-and-what-didn-t-across-all-seasons",
+      "title": "A Retrospective on AMC's Breaking Bad: What Worked and What Didn't ...",
+      "provider": "web-ddgs",
+      "width": 978,
+      "height": 664,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=thatlovepodcast.com"
+    }
+  ]
+}

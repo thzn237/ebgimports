@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:27:56.423326+00:00",
+  "group_key": "importados|banderas|blue seduction edt masc",
+  "query": "\"BANDERAS BLUE SEDUCTION EDT MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cellshop.com/media/catalog/product/4/1/419796_1_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.zYdtm5O2bafDPj0TXVZ3iAHaGU&pid=15.1",
+      "source_url": "https://cellshop.com/419796-perfume-antonio-banderas-blue-seduction-edt-200ml-masculino",
+      "title": "Perfume Antonio Banderas Blue Seduction EDT 200mL - Masculino",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 682,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=cellshop.com"
+    },
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/467336-800-800/blue-seduction-for-men-eau-de-toilette-50ml-antonio-banderas-perfume-masculino1--7-.jpg?v=637739018759270000",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.lJnj7BYxry78FfRiHEJRcgHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/blue-seduction-for-men-eau-de-toilette-antonio-banderas-perfume-masculino/p",
+      "title": "Perfume Blue Seduction For Men Banderas EDT - Época Cosméticos | Época ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=epocacosmeticos.com.br"
+    },
+    {
+      "image_url": "https://www.blessimport.com.py/image/cache/catalog/perfumeecosmeticos/perfumes/antoniobandeiras/mas/bluesedcution200mlmasc-2048x2048.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.oVMFP2wSE1sgLDTCGSGSlQHaHa&pid=15.1",
+      "source_url": "https://www.blessimport.com.py/perfume-antonio-banderas-blue-seduction-edt-200ml-masculino",
+      "title": "PERFUME ANTONIO BANDERAS BLUE SEDUCTION EDT - 200ML - MASCULINO",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 2048,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=blessimport.com.py"
+    },
+    {
+      "image_url": "https://a-static.mlcdn.com.br/1366x720/kit-perfume-masculino-banderas-blue-seduction-1-eau-de-toilette-de-100ml-1-desodorante-spray-de-150ml/magazineluiza/240379100/eb8b5014594b1d1c818a47fcbadfb672.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.OLzNQvyH1FIKxOijUmPzTgHaFk&pid=15.1",
+      "source_url": "https://shopping.azulfidelidade.com.br/produto/30994/240379100/5628263/kit-perfume-masculino-banderas-blue-seduction-1-eau-de-toilette-de-100ml-1-desodorante-spray-de-150ml",
+      "title": "Kit Perfume Masculino Banderas Blue Seduction 1 Eau de Toilette de ...",
+      "provider": "web-ddgs",
+      "width": 956,
+      "height": 720,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=shopping.azulfidelidade.com.br"
+    }
+  ]
+}

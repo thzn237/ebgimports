@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:20:42.253924+00:00",
+  "group_key": "arabes|lattafa|tradicional ana abiyedh lattafa",
+  "query": "\"LATTAFA TRADICIONAL ANA ABIYEDH LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://momperfume.in/cdn/shop/files/anaabhiyedrouge.jpg?v=1694778503",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.JXPD6SfcAlsY2os1TjvQhwHaHM&pid=15.1",
+      "source_url": "https://momperfume.in/products/lattafa-ana-abiyedh-rouge-for-men-and-women-edp-60ml",
+      "title": "Lattafa Ana Abiyedh Rouge For Men and Women EDP 60ml – MOM PERFUMES",
+      "provider": "web-ddgs",
+      "width": 1079,
+      "height": 1048,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=momperfume.in"
+    },
+    {
+      "image_url": "https://cdn.notinoimg.com/detail_main_hq/lattafa/6291106066890_02-o/lattafa-ana-abiyedh-eau-de-parfum-unisex___230616.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.xGSlV5N--WQRPJ9UrOrAaQHaJM&pid=15.1",
+      "source_url": "https://www.notino.es/lattafa/ana-abiyedh-eau-de-parfum-unisex/",
+      "title": "Lattafa Ana Abiyedh Eau de Parfum unisex | notino.es",
+      "provider": "web-ddgs",
+      "width": 805,
+      "height": 1000,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=notino.es"
+    },
+    {
+      "image_url": "https://perfumesarabesmexico.mx/wp-content/uploads/2025/11/perfume_arabia_757.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.brGpoEiDb50S1BrPIn_CCwHaML&pid=15.1",
+      "source_url": "https://perfumesarabesmexico.mx/producto/ana-abiyedh-by-lattafa/",
+      "title": "Ana Abiyedh by Lattafa - Perfumes Árabes en México",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1776,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=perfumesarabesmexico.mx"
+    },
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/dc/vs/BrPqFRhLeH2cS006.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.zkKE4hd6m_923cueqsnXTQHaJr&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Lattafa-Perfumes/Ana-Abiyedh-59149.html",
+      "title": "Ana Abiyedh Lattafa Perfumes perfume - a fragrância Compartilhável",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1568,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=fragrantica.com.br"
+    }
+  ]
+}

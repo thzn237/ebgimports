@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T02:12:28.522248+00:00",
+  "group_key": "arabes|armaf|armaf club de nuit intenso fuego",
+  "query": "\"ARMAF ARMAF CLUB DE NUIT INTENSO FUEGO\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.prideperfumes.lk/cdn/shop/files/799202547_2877183599322751_1929335500468885698_n.jpg?v=1789284287&width=2000",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIF.7gAuGf+5PekDzPO58I3zrQ&pid=15.1",
+      "source_url": "https://www.prideperfumes.lk/products/armafclub-de-nuit-intenso-fuego-edp-perfume-decants-online-sri-lanka-pride-perfumes",
+      "title": "Armaf Club De Nuit Intenso Fuego EDP 100ml Price in Sri Lanka – Pride ...",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=prideperfumes.lk"
+    },
+    {
+      "image_url": "https://www.prideperfumes.lk/cdn/shop/files/Club-de-Nuit-Intenso-Fuego-by-Armaf.webp?v=1789284305&width=600",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIF.ndW6+vacEO/a0Z2PTtgs0w&pid=15.1",
+      "source_url": "https://www.prideperfumes.lk/products/armafclub-de-nuit-intenso-fuego-edp-perfume-decants-online-sri-lanka-pride-perfumes",
+      "title": "Armaf Club De Nuit Intenso Fuego EDP 100ml Price in Sri Lanka – Pride ...",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=prideperfumes.lk"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2844/2844598/produto/403740490/161e8881c92341a185427737bcdfe2c1-qmvwritgeq.jpeg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.CZj07gEb0fqxhmT-V6QbRwHaJ4&pid=15.1",
+      "source_url": "https://www.clubedaessencia.com.br/perfume-armaf-club-de-nuit-intenso-fuego-eau-de-parfum-masculino-105ml",
+      "title": "Perfume Armaf Club de Nuit Intenso Fuego Eau de Parfum Masculino 105ml ...",
+      "provider": "web-ddgs",
+      "width": 1086,
+      "height": 1448,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=clubedaessencia.com.br"
+    },
+    {
+      "image_url": "https://luca.qa/cdn/shop/files/Armaf_Club_De_Nuit_Intense_Fuego_EDP_105ML..png?v=1789379652",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.QaTko4T3J4Znj3NejFnf0gHaHa&pid=15.1",
+      "source_url": "https://luca.qa/products/armaf-club-de-nuit-intense-fuego-edp-105ml",
+      "title": "Armaf Club De Nuit Intense Fuego EDP 105ML | Buy Perfume in Doha Qatar ...",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 750,
+      "score": 83,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=luca.qa"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-820lh-mop0pobinqiu6e",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.Em9dlGExd_QG-aiqAXpmKgHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Armaf-Club-De-Nuit-Intense-105ml-EDT-–-Masculino-Intenso-Luxo-Longa-Duração-i.1579211942.58260852538",
+      "title": "Armaf Club De Nuit Intense 105ml EDT – Masculino Intenso, Luxo & Longa ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 83,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=shopee.com.br"
+    }
+  ]
+}

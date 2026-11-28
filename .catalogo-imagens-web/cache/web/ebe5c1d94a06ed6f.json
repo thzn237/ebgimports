@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:37:27.529658+00:00",
+  "group_key": "importados|moschino|toy 2 edp fem",
+  "query": "\"MOSCHINO TOY 2 EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://img.lojasrenner.com.br/item/549640179/original/2.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.1-_rnwjnZbeemV5zQFtCmAHaIl&pid=15.1",
+      "source_url": "https://www.lojasrenner.com.br/p/perfume-moschino-toy-2-feminino-eau-de-parfum/-/A-549640161-br.lr",
+      "title": "Perfume Moschino Toy 2 Feminino Eau de Parfum 30ml",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1855,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=lojasrenner.com.br"
+    },
+    {
+      "image_url": "https://product-data.raiadrogasil.io/images/17432571.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.ooseBpspZqN9AYc0HZ2epAHaHa&pid=15.1",
+      "source_url": "https://www.drogasil.com.br/perfume-feminino-moschino-toy-2-30-ml-eau-de-parfum-1408746.html",
+      "title": "Perfume Feminino Moschino Toy 2 30 Ml Eau de Parfum 1408746 | Drogasil",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=drogasil.com.br"
+    },
+    {
+      "image_url": "https://panvelprd.vteximg.com.br/arquivos/ids/414599?ims=424x",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.G3zxnYLCHQBRkHbDh25kMwHaHa&pid=15.1",
+      "source_url": "https://www.panvel.com/panvel/perfume-feminino-toy-2-moschino-eau-de-parfum-100ml/p-10010435",
+      "title": "Perfume Feminino Toy 2 Moschino Eau De Parfum 100ml - Panvel Farmácias",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=panvel.com"
+    },
+    {
+      "image_url": "https://img.lpqvcdn.com/Ng0Hb4xOkHXEzw4wGfWvWAGsEOs=/fit-in/1200x0/filters:upscale()/https://app.lpqv.com.br/uploads/cm-outlet/products/344/images/a9400d0bbf4dc838ff44f48cf575ada2.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.10JLOVcFJR7h822qAlnerwHaHa&pid=15.1",
+      "source_url": "https://www.cmoutlet.com.br/miniatura-moschino-toy-2-eau-de-parfum-5-ml",
+      "title": "Miniatura Moschino Toy 2 EDP – 5ml, Feminino e Encantador - Perfumes ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=cmoutlet.com.br"
+    }
+  ]
+}

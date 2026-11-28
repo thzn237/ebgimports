@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:33:14.197162+00:00",
+  "group_key": "importados|giorgio armani|si intense edp fem validade ate 11 2027",
+  "query": "\"GIORGIO ARMANI SI INTENSE EDP FEM (VALIDADE ATÉ 11/2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.vnda.com.br/dolcevitaperfumes/2024/08/21/17_10_57_836_17_8_4_496_02.jpg?v=1724271070",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.sHHmApL4XIlyxPl6LbnL3AHaHa&pid=15.1",
+      "source_url": "https://www.dolcevitaperfumes.com.br/produto/si-intense-giorgio-armani-eau-de-parfum-perfume-feminino-50ml-11854",
+      "title": "Sì Intense Giorgio Armani Eau De Parfum Perfume Feminino 50ml - DOLCE VITA",
+      "provider": "web-ddgs",
+      "width": 900,
+      "height": 900,
+      "score": 85,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=dolcevitaperfumes.com.br"
+    },
+    {
+      "image_url": "https://universodoperfume.com.br/cdn/shop/files/si-eau-de-parfum-intense-feminino-giorgio-armani-lifestyle-universo-do-perfume-921fbe07c8.webp?v=1775918284&width=1946",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.aCcZjCpAB0gZOoT0syTeMQHaHa&pid=15.1",
+      "source_url": "https://universodoperfume.com.br/products/si-eau-de-parfum-intense-feminino-giorgio-armani",
+      "title": "Si Eau de Parfum Intense Feminino - Giorgio Armani – Universo do Perfume",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 85,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=universodoperfume.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1087072/si_intense_giorgio_armani_perfume_feminino_edp_30ml_785_2_f11fe3580e020f68bf4d582602166629.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.8R_jWA4CD2i_TVgmAhZmKQHaHa&pid=15.1",
+      "source_url": "https://www.dlumian.com.br/perfumes/si-intense-giorgio-armani-perfume-feminino-edp-30ml",
+      "title": "Sì Intense Giorgio Armani - Perfume Feminino - EDP - 30ml - D´lumian",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 77,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=dlumian.com.br"
+    },
+    {
+      "image_url": "https://product-data.raiadrogasil.io/images/11386432.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.5YKxU7ZBSr5i_9IMHASJ-gHaHa&pid=15.1",
+      "source_url": "https://www.drogasil.com.br/perfume-giorgio-armani-si-intense-eau-de-parfum-feminino-100ml-1114481.html",
+      "title": "PERFUME GIORGIO ARMANI Si INTENSE - EAU DE PARFUM - FEMININO 100ML ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 77,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=drogasil.com.br"
+    }
+  ]
+}

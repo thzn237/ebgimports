@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:29:08.691726+00:00",
+  "group_key": "importados|burberry|my burberry edp fem",
+  "query": "\"BURBERRY MY BURBERRY EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://worldfree.vtexassets.com/arquivos/ids/155783/5045419039673_my_burberry_eau_de_parfum_900ml_collectors_edition_flacon_carton_2000px.jpg?v=636667390715700000",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.1accP7p_M1Je5FE8NEJXsQHaHa&pid=15.1",
+      "source_url": "https://www.worldfree.com.br/my-burberry-feminino-edp/p",
+      "title": "My Burberry Feminino EDP",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=worldfree.com.br"
+    },
+    {
+      "image_url": "https://uploads.consultaremedios.com.br/product_variation_images/full/8a017e1c47839e53b2be3a7956ed9b5d4aba43b5.jpg?1540930278",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.99CIqPYkV7b5jWjeTgOHNwHaHa&pid=15.1",
+      "source_url": "https://consultaremedios.com.br/perfume-feminino-burberry-my-burberry/eau-de-parfum-30ml/p",
+      "title": "Ofertas de Perfume Feminino Burberry My Burberry Eau de Parfum, 30mL | CR",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=consultaremedios.com.br"
+    },
+    {
+      "image_url": "https://uploads.consultaremedios.com.br/product_variation_images/full/7efbd5bbe867f7e9942521a2c40ffd62e8a9b13c.jpg?1542627163",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.pwzMsLiPwQ418uHUzfjK1AHaHa&pid=15.1",
+      "source_url": "https://consultaremedios.com.br/perfume-feminino-burberry-my-burberry/eau-de-toilette-90ml/p",
+      "title": "Ofertas de Perfume Feminino Burberry My Burberry Eau de Toilette, 90mL | CR",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=consultaremedios.com.br"
+    },
+    {
+      "image_url": "https://dmvfarma.vtexassets.com/arquivos/ids/311424/Burberry-My-Burberry-Eau-de-Parfum---Perfume-Feminino-90ml.jpg?v=638980487179370000",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.JYYbZPyVeN42KUG01NeosAHaJ3&pid=15.1",
+      "source_url": "https://www.drogasmil.com.br/burberry-my-burberry-eau-de-parfum-perfume-feminino-90ml-174w5970w5929c03/p",
+      "title": "Burberry My Burberry Eau de Parfum - Perfume Feminino 90ml - Drogasmil",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1333,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=drogasmil.com.br"
+    }
+  ]
+}

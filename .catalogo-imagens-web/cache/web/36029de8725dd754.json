@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:49:46.527384+00:00",
+  "group_key": "arabes|armaf|odyssey candee feminino armaf",
+  "query": "\"ARMAF ODYSSEY CANDEE FEMININO ARMAF\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://i.etsystatic.com/27818566/c/2400/2400/300/0/il/efa2c5/4430143452/il_600x600.4430143452_ntkj.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.NFbMSAmEfw2L9yOGReSOTwHaHa&pid=15.1",
+      "source_url": "https://www.etsy.com/market/hair_pieces",
+      "title": "Hair Pieces - Etsy",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=etsy.com"
+    },
+    {
+      "image_url": "https://brushwarriors.com/wp-content/uploads/2022/02/photolegend.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.ejhrImParT3Ansk0P_AKTAHaGy&pid=15.1",
+      "source_url": "https://brushwarriors.com/curly-hair-brushes-photoshop/",
+      "title": "CURLY Hair brushes for Photoshop [Free and Premium] – BrushWarriors",
+      "provider": "web-ddgs",
+      "width": 794,
+      "height": 728,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=brushwarriors.com"
+    },
+    {
+      "image_url": "https://i.etsystatic.com/24194827/r/il/ee5ab4/2458009546/il_fullxfull.2458009546_aw27.jpg",
+      "thumbnail_url": "https://ts2.explicit.bing.net/th?id=OIP.dPN5zzpb6ZGQim9flzjlIwHaFj&pid=15.1",
+      "source_url": "https://www.etsy.com/listing/851957759/hair-wig-png-overlays-realistic-curls",
+      "title": "Hair & Wig PNG Overlays – Realistic Curls, Painted Hair and Digital ...",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 1500,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=etsy.com"
+    },
+    {
+      "image_url": "https://i.etsystatic.com/19342058/r/il/37062d/3770241537/il_794xN.3770241537_man7.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.wm-Q1cSkU2h5wgnc_oXzNgHaF7&pid=15.1",
+      "source_url": "https://www.etsy.com/listing/1178981936/hair-clipart-hair-overlays-curly-hair",
+      "title": "Hair Clipart, Hair Overlays, Curly Hair Png, Real Hair Overlays ...",
+      "provider": "web-ddgs",
+      "width": 794,
+      "height": 635,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=etsy.com"
+    },
+    {
+      "image_url": "https://i.etsystatic.com/17346491/r/il/43f73a/4762044996/il_794xN.4762044996_c0c6.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.raGSIp_p92c3GZ1lhJYHAAHaF7&pid=15.1",
+      "source_url": "https://www.etsy.com/listing/1448388141/real-hair-overlays-vol-2",
+      "title": "REAL HAIR OVERLAYS Vol. 2 - Etsy",
+      "provider": "web-ddgs",
+      "width": 794,
+      "height": 635,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=etsy.com"
+    }
+  ]
+}

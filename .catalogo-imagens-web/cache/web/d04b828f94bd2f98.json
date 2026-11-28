@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:18:56.990465+00:00",
+  "group_key": "arabes|lattafa|lattafa fahad",
+  "query": "\"LATTAFA LATTAFA FAHAD\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://perfumeshop.co.za/wp-content/uploads/2026/09/Fahad-Eau-De-Parfum-100ml-Lattafa-south-africa-01-700x700.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.XZzJc9B1hM656_ERdOPavwHaHa&pid=15.1",
+      "source_url": "https://perfumeshop.co.za/product/fahad-by-lattafa-sample-tester-decant/",
+      "title": "Fahad By Lattafa Sample/Tester Decant - Perfume Shop",
+      "provider": "web-ddgs",
+      "width": 700,
+      "height": 700,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfumeshop.co.za"
+    },
+    {
+      "image_url": "https://media.parfumo.com/perfume_social/2d/2d562c_fahad-lattafa_1200.jpg?format=jpg&quality=90",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.RauXmG0YQF_4brxZDMXZBQHaD4&pid=15.1",
+      "source_url": "https://www.parfumo.de/Parfums/Lattafa/fahad",
+      "title": "Fahad / فهد von Lattafa » Meinungen & Duftbeschreibung",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 630,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=parfumo.de"
+    },
+    {
+      "image_url": "https://perfumeoriental.com/cdn/shop/files/Fahad-Lattafa-EDP-80ml-Perfume-Oriental.webp?v=1784139016&width=533",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.rkRDPTvb1NlFGfai_EhFVgHaHa&pid=15.1",
+      "source_url": "https://perfumeoriental.com/en",
+      "title": "Original Arabic Perfumes Online | Perfume Oriental",
+      "provider": "web-ddgs",
+      "width": 533,
+      "height": 533,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfumeoriental.com"
+    },
+    {
+      "image_url": "https://emiratesoud.co.uk/cdn/shop/files/Fahad-Perfume-100ml-EDP-Lattafa-194404358.png?v=1783520845",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.dfmtKNMapjO8SegWi7ihHQHaHa&pid=15.1",
+      "source_url": "https://emiratesoud.co.uk/products/fahad-perfume-lattafa",
+      "title": "Buy Fahad Perfume by Lattafa 100ml: Men's EDP",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 2048,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=emiratesoud.co.uk"
+    }
+  ]
+}

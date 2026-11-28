@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:28:46.144174+00:00",
+  "group_key": "importados|banderas|the icon splendid edp fem",
+  "query": "\"BANDERAS THE ICON SPLENDID EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://png.pngtree.com/png-clipart/20250104/original/pngtree-positive-emoji-thumbs-up-png-image_18956100.png",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.wLB8SIikopBIdLVrx5d-QAHaHa&pid=15.1",
+      "source_url": "https://storage.googleapis.com/jjfwshdddnjiblog/thumbs-up-emoticon.html",
+      "title": "Thumbs Up Emoticon: The Universal Sign of Approval",
+      "provider": "web-ddgs",
+      "width": 2500,
+      "height": 2500,
+      "score": -35,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/3; domínio=storage.googleapis.com"
+    },
+    {
+      "image_url": "https://c8.alamy.com/comp/2BWXA9N/emoticon-showing-thumb-up-2BWXA9N.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.wij4Ovl1zBvSqwT-U6ABYwHaHm&pid=15.1",
+      "source_url": "https://www.alamy.com/stock-photo/thumb-up-emoji.html",
+      "title": "Thumb up emoji High Resolution Stock Photography and Images - Alamy",
+      "provider": "web-ddgs",
+      "width": 1300,
+      "height": 1333,
+      "score": -35,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/3; domínio=alamy.com"
+    },
+    {
+      "image_url": "https://3dporndude.com/static/images/emoticons/modern/thumbs-up.png",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIF.79ZA5KR5rNAbrBCSIEr8ew&pid=15.1",
+      "source_url": "https://3dporndude.com/ko/playlists/6914/daylight/",
+      "title": "Daylight",
+      "provider": "web-ddgs",
+      "width": 160,
+      "height": 160,
+      "score": -45,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/3; domínio=3dporndude.com"
+    },
+    {
+      "image_url": "https://png.pngtree.com/png-clipart/20250808/original/pngtree-winking-thumbs-up-emoji-with-big-smile-png-image_21654224.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.ZW_2L3lWZFlkbOjx-ZEz4QHaHa&pid=15.1",
+      "source_url": "https://storage.googleapis.com/uzgbvcmxvrxyaieiimccblog/wink-thumbs-up.html",
+      "title": "The Power of Wink Thumbs Up: Boosting Engagement and Connection",
+      "provider": "web-ddgs",
+      "width": 2500,
+      "height": 2500,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=storage.googleapis.com"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:36:30.532674+00:00",
+  "group_key": "importados|lancome|la vie est belle verry cherry edp fem",
+  "query": "\"LANCÔME LA VIE EST BELLE VERRY CHERRY EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_1254,h_1254/https://www.perfumestars.com/wp-content/uploads/2026/05/Lancome-La-Vie-Est-Belle-LElixir-Very-Cherry-Floral-Fruity-Gourmand-Fra.jpeg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.LlOnzBJUaaBR3IFCbM1nMwHaHa&pid=15.1",
+      "source_url": "https://www.perfumestars.com/lancome-la-vie-est-belle-lelixir-very-cherry-eau-de-parfum-2026/",
+      "title": "Lancôme La Vie Est Belle L’Elixir Very Cherry Eau de Parfum 2026 ...",
+      "provider": "web-ddgs",
+      "width": 1254,
+      "height": 1254,
+      "score": 90,
+      "token_coverage": 0.714,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/7; domínio=perfumestars.com"
+    },
+    {
+      "image_url": "https://theperfumeplus.com/cdn/shop/files/lancomecherry.png?v=1780765644",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.VAvZhy06RG-LHWlTkPkZ7gHaHa&pid=15.1",
+      "source_url": "https://theperfumeplus.com/products/la-vie-est-belle-lelixir-very-cherry-lancome-for-women-edp-100ml",
+      "title": "La Vie est Belle L'Elixir Very Cherry Lancôme for women edp 100ml — The ...",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 2048,
+      "score": 90,
+      "token_coverage": 0.714,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/7; domínio=theperfumeplus.com"
+    },
+    {
+      "image_url": "https://nuochoamc.com/upload/images/san-pham/3698/lancome-la-vie-est-belle-l-elixir-very-cherry-2026-edp3.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.suUdHHIHJ5oXdWf84W5Y5AHaJ4&pid=15.1",
+      "source_url": "https://nuochoamc.com/san-pham/lancome-la-vie-est-belle-l-elixir-very-cherry-2026-edp-3236.html",
+      "title": "Lancome La Vie Est Belle L’Elixir Very Cherry (2026) EDP - MC Perfume ...",
+      "provider": "web-ddgs",
+      "width": 2400,
+      "height": 3200,
+      "score": 82,
+      "token_coverage": 0.714,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/7; domínio=nuochoamc.com"
+    },
+    {
+      "image_url": "https://www.lancome-usa.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-lancome-us-master-catalog/default/dw11ef8648/pdp/01332-LAC/e7c95fcf390fec50b7a8daa74c063d6156e95f0c.jpg?sw=1356&sh=1356&sm=cut&sfrm=jpg&q=70",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.5gtjQ8Preq2h6TA02mcwHwHaHa&pid=15.1",
+      "source_url": "https://www.lancome-usa.com/fragrance/fragrance-by-collection/la-vie-est-belle/la-vie-est-belle-very-cherry-eau-de-parfum/01332-LAC.html",
+      "title": "La vie est belle Very Cherry Eau de Parfum - Lancôme",
+      "provider": "web-ddgs",
+      "width": 1356,
+      "height": 1356,
+      "score": 82,
+      "token_coverage": 0.714,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/7; domínio=lancome-usa.com"
+    }
+  ]
+}

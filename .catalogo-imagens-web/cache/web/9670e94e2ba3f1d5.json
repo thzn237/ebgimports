@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T02:13:05.536385+00:00",
+  "group_key": "arabes|armaf|club de nuit iconic armaf masculino",
+  "query": "\"ARMAF CLUB DE NUIT ICONIC ARMAF MASCULINO\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://img.perfume.com/images/products/sku/large/clua0q.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.jLMG7vIRx44NuL5jFDAOrwHaHa&pid=15.1",
+      "source_url": "https://www.perfume.com/armaf/club-de-nuit-iconic/men-cologne",
+      "title": "Armaf Club De Nuit Iconic Cologne for Men | Perfume.com",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 750,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=perfume.com"
+    },
+    {
+      "image_url": "https://www.perfumes.com.ph/cdn/shop/files/armaf-club-de-nuit-iconic-edp-for-men-105ml-perfume-philippines-best-price.webp?v=1725632295&width=2048",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.Sp4FRkClA0d1h961RQcfdgHaHk&pid=15.1",
+      "source_url": "https://www.perfumes.com.ph/products/armaf-club-de-nuit-iconic-edp-for-men-105ml",
+      "title": "Armaf Club De Nuit Iconic EDP 105ml | Perfume Philippines",
+      "provider": "web-ddgs",
+      "width": 902,
+      "height": 922,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=perfumes.com.ph"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/sg-11134201-7rd4r-lx2vjgujqtoqe1",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP._PBPUzXYH1-hGXcLGaw5hQHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/ARMAF-CLUB-DE-NUIT-ICONIC-BLUE-EDP-105ML-i.1224321979.22393118020",
+      "title": "ARMAF CLUB DE NUIT ICONIC BLUE EDP 105ML | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://media.naheed.pk/catalog/product/cache/ff36c7bc52e2e5dbc63cd67fba513679/1/2/1257696-1.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.cTrsZcuo6XVOzF3PFYCf5gHaHa&pid=15.1",
+      "source_url": "https://www.naheed.pk/armaf-club-de-nuit-iconic-eau-de-parfum-for-men-105ml",
+      "title": "Order Armaf Club De Nuit Iconic Eau De Parfum, For Men, 105ml Online at ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=naheed.pk"
+    },
+    {
+      "image_url": "https://cl-cenco-pim-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/3840x0/filters:quality(75)/prd-cl/product-medias/9d225862-994b-482a-94c4-dfe4f0e3efed/MKJ9SZBOIP/MKJ9SZBOIP-1/1767900503880-MKJ9SZBOIP-1-2.png",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.gbSGER3SiLV-fFbF4wbPdwHaHa&pid=15.1",
+      "source_url": "https://www.paris.cl/perfume-club-de-nuit-iconic-armaf-edp-200ml-hombre-MKJ9SZBOIP.html",
+      "title": "Perfume Club De Nuit Iconic Armaf Edp 200Ml Hombre Armaf | Paris.cl",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 2048,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=paris.cl"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T16:07:26.402143+00:00",
+  "group_key": "arabes|lattafa|asad elixir lattafa",
+  "query": "\"LATTAFA ASAD ELIXIR LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://perfumepalace.pk/wp-content/uploads/1000375394-scaled.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.2paT6lbjwb34hWGd1VY4jQHaJ4&pid=15.1",
+      "source_url": "https://perfumepalace.pk/product/lattafa-asad-elixir-100ml-edp/",
+      "title": "Lattafa Asad Elixir 100ML EDP - Lattafa - Perfume Palace",
+      "provider": "web-ddgs",
+      "width": 1920,
+      "height": 2560,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumepalace.pk"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_994413-MLA110605985489_042026-O.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.jYf6WOoOgUbyeOaciWmY4gHaHa&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/asad-elixir-lattafa-perfume-arabe-100ml-original-com-nf/up/MLBU3916937839",
+      "title": "Asad Elixir Lattafa Perfume Árabe 100ml Original Com Nf | Parcelamento ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1144493/perfume_asad_elixir_lattafa_eau_de_parfum_100ml_2_20251209104220_d3062cb4856e.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.7b1wnh25qkmg2NaktMnEEwHaHa&pid=15.1",
+      "source_url": "https://www.lamsperfumes.com.br/perfumes/perfume-asad-elixir-lattafa-eau-de-parfum-100ml-masculino",
+      "title": "Perfume Asad Elixir Lattafa Masculino 100ml - Fragrância Intensa e ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=lamsperfumes.com.br"
+    },
+    {
+      "image_url": "https://www.perfumenz.co.nz/cdn/shop/files/lattafa-asad-elixir_1932x1932.png?v=1770958603",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.cwgtvbSvXp0Ktuh-c1F5vgHaHa&pid=15.1",
+      "source_url": "https://www.perfumenz.co.nz/products/asad-elixir-by-lattafa-100ml-edp",
+      "title": "Asad Elixir by Lattafa 100ml EDP — Perfume NZ",
+      "provider": "web-ddgs",
+      "width": 1932,
+      "height": 1932,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumenz.co.nz"
+    },
+    {
+      "image_url": "https://mojezapachy.pl/47536-large_default/lattafa-asad-elixir-woda-perfumowana-100ml.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.scEBF8BETm5aoM13vqn8TAHaHa&pid=15.1",
+      "source_url": "https://mojezapachy.pl/strona-glowna/lattafa-asad-elixir-woda-perfumowana-100ml",
+      "title": "Lattafa Asad Elixir woda perfumowana - 100ml",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mojezapachy.pl"
+    }
+  ]
+}

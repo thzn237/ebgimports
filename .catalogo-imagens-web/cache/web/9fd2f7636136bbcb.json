@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:33:36.701024+00:00",
+  "group_key": "importados|givenchy|gentleman boisse edp masc",
+  "query": "\"GIVENCHY GENTLEMAN BOISSE EDP MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.vnda.com.br/dolcevitaperfumes/2021/11/23/14_11_8_806_32748724352161.jpg?v=1637689862",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.ogrxCCuQNwuXxlMdZP4NegHaHa&pid=15.1",
+      "source_url": "https://www.dolcevitaperfumes.com.br/produto/kit-givenchy-gentleman-boisee-perfume-masculino-eau-de-parfum-100ml-travel-spray-12-5ml-6266",
+      "title": "KIT GIVENCHY GENTLEMAN BOISEÉ PERFUME MASCULINO EAU DE PARFUM 100ML ...",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=dolcevitaperfumes.com.br"
+    },
+    {
+      "image_url": "https://perfumescardales.com.ar/wp-content/uploads/2020/01/gentleman-new-boisee-edp-2.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.40MU7F3-TvK2di1u99RPNwHaHV&pid=15.1",
+      "source_url": "https://perfumescardales.com.ar/tienda/testers/gentleman-new-boisse-edp-100-ml-givenchy/",
+      "title": "Gentleman New Boisse | EDP | 100 ml | Tester – Perfumes Cardales",
+      "provider": "web-ddgs",
+      "width": 1034,
+      "height": 1025,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=perfumescardales.com.ar"
+    },
+    {
+      "image_url": "https://anbeauty.vtexassets.com/arquivos/ids/171552/3274872449381--2-.png?v=638064536241900000",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.0Egpub7OLQ-SPpcfySWH-gHaHa&pid=15.1",
+      "source_url": "https://www.anbeauty.com.br/kit-coffret-gentleman-boisee-givenchy-masculino-eau-de-parfum-100ml-spray-travel-size-12-5ml/p",
+      "title": "Kit Coffret Gentleman Boisée Givenchy Masculino",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=anbeauty.com.br"
+    },
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/622946/nonoyes.jpg?v=638654658436730000",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.MkXl1jUwD2gc8TSaNjCTXgHaJ1&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/gentleman-boisee-givenchy-perfume-masculino-edp/p",
+      "title": "Perfume Gentleman Boisée Givenchy – Masculino EDP - Época Cosméticos ...",
+      "provider": "web-ddgs",
+      "width": 1018,
+      "height": 1353,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=epocacosmeticos.com.br"
+    }
+  ]
+}

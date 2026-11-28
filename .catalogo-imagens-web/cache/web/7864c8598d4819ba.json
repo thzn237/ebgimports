@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:32:51.794085+00:00",
+  "group_key": "importados|giorgio armani|my way edp fem validade ate 07 2027",
+  "query": "\"GIORGIO ARMANI MY WAY EDP FEM (VALIDADE ATÉ 07/2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.vnda.com.br/dolcevitaperfumes/2021/11/18/9_11_5_503_MyWayGiorgioArmaniEaudeParfumPerfumeFeminino90mlCAIXA.jpg?v=1637238815",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.x3pUTxqzSJZyfiz397SY1gHaHa&pid=15.1",
+      "source_url": "https://www.dolcevitaperfumes.com.br/produto/my-way-giorgio-armani-perfume-feminino-eau-de-parfum-90ml-4310",
+      "title": "My Way Giorgio Armani Perfume Feminino Eau de Parfum 90ml - DOLCE VITA",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 85,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=dolcevitaperfumes.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1337522/perfume_feminino_giorgio_armani_my_way_edp_1517_1_4ec6383fdcd9f0a2244eae85e498cc46.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.TsY4P9zZ8KIkTq6F5JjMRgHaHa&pid=15.1",
+      "source_url": "https://www.shopgenio.com.br/perfumes-e-perfumaria/perfume-feminino/perfume-feminino-giorgio-armani-my-way-edp",
+      "title": "Perfume Feminino Giorgio Armani My Way EDP 30ml - Fragrância Floral e ...",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 77,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=shopgenio.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/sg-11134201-7rbll-lleigp17k8e9e0",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.ZvFHGMxN5SEMQA5arUeZ2gHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-My-Way-Giorgio-Armani-EDP-Feminino-90-ml-ORIGINAL-i.240194929.19597368411",
+      "title": "Perfume My Way Giorgio Armani EDP Feminino 90 ml | ORIGINAL | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 77,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://panvelprd.vteximg.com.br/arquivos/ids/356202?ims=424x",
+      "thumbnail_url": "https://ts1.explicit.bing.net/th?id=OIP.DxXxvSRb_Mi-FyhwMxf-HgHaHa&pid=15.1",
+      "source_url": "https://www.panvel.com/panvel/kit-giorgio-armani-my-way-edp-feminino-90ml-sg-50ml/p-10069259",
+      "title": "Kit Giorgio Armani My Way Edp Feminino 90ml + Sg 50ml - Panvel Farmácias",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 77,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=panvel.com"
+    }
+  ]
+}

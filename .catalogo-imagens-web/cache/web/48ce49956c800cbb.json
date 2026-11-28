@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:36:41.892906+00:00",
+  "group_key": "importados|lancome|tresor la nuit edp fem validade ate 09 2027",
+  "query": "\"LANCÔME TRESOR LA NUIT EDP FEM (VALIDADE ATÉ 09/2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1123629/perfume_feminino_lancome_la_nuit_tresor_edp_535_1_97fecff75a132bfeedef6500f1a99608.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.l_7P91oTK_7t72UA8amWCAHaHa&pid=15.1",
+      "source_url": "https://www.aylaperfumes.com.br/perfumes/perfume-feminino-lancome-la-nuit-tresor-edp",
+      "title": "Perfumes",
+      "provider": "web-ddgs",
+      "width": 885,
+      "height": 885,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/6; domínio=aylaperfumes.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1144493/perfume_la_nuit_tresor_l_eau_de_parfum_lancome_feminino_3605_1_0aff750b5f9e15d1f350a2ff2eb7aa0d.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.Cv91C1-eFdHzUKL_LreqDQHaHa&pid=15.1",
+      "source_url": "https://www.lamsperfumes.com.br/perfumes/la-nuit-tresor-leau-de-parfum-lancome-30ml-perfume-feminino",
+      "title": "Perfume La Nuit Trésor L'eau de Parfum Lancôme Feminino - Fragrância ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/6; domínio=lamsperfumes.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/x4/q0/ITIrWXrxGlyQpepS.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.SYdv5P-NBpmpQhQRT1NWRAHaHQ&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Lancome/La-Nuit-Tresor-Le-Parfum-89120.html",
+      "title": "La Nuit Trésor Le Parfum Lancôme perfume - a fragrância Feminino 2024",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1175,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/6; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://res.cloudinary.com/beleza-na-web/image/upload/w_1500,f_auto,fl_progressive,q_auto:eco,w_1800,c_limit/e_trim/v1/imagens/product/28542/afed7617-91f5-4ed2-9426-24c4284eefdf-lancome-perfume-feminino-la-nuit-tresor-eau-de-parfum.png",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.hz_L91mMavG_umUCMl5DRAHaHE&pid=15.1",
+      "source_url": "https://www.belezanaweb.com.br/lancome-perfume-feminino-la-nuit-tresor-eau-de-parfum/",
+      "title": "Perfume La Nuit Trésor Lancôme EDP 50ml | Beleza na Web",
+      "provider": "web-ddgs",
+      "width": 1306,
+      "height": 1246,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/6; domínio=belezanaweb.com.br"
+    }
+  ]
+}

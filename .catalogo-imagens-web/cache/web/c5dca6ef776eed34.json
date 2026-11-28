@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:36:52.887420+00:00",
+  "group_key": "importados|michael kors|coffret mk pour homme edt masc after shave shower gel",
+  "query": "\"MICHAEL KORS COFFRET MK POUR HOMME EDT MASC + AFTER SHAVE + SHOWER GEL\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.perfumepoint.com.tr/michael-kors-pour-homme-edp-100-ml-shower-gel-100-ml-after-shave-balm-100-ml-edp-10-ml-setler-michael-kors-16792-21-B.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.nRweRKjSVNP1HpRmyTk0sgHaFO&pid=15.1",
+      "source_url": "https://www.perfumepoint.com.tr/michael-kors-pour-homme-edp-100-ml-shower-gel-100-ml-after-shave-balm-100-ml-edp-10-ml",
+      "title": "Michael Kors Pour Homme Edp 100 Ml + Shower Gel 100 Ml + After Shave ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 565,
+      "score": 86,
+      "token_coverage": 0.625,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/8; domínio=perfumepoint.com.tr"
+    },
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/1996032/kit-coffret-pour-homme-michael-kors-perfume-eau-de-parfum--shower-gel--after-shave-balm+-2-.jpg?v=639135875279430000",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.SqxpITfydloy5PBvWiW5lQHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/kit-coffret-pour-homme-michael-kors-perfume-eau-de-parfum--shower-gel--after-shave-balm/p",
+      "title": "Kit Coffret Pour Homme Michael Kors - Perfume Eau de Parfum + Shower ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 83,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=6/8; domínio=epocacosmeticos.com.br"
+    },
+    {
+      "image_url": "https://media.naheed.pk/catalog/product/cache/2f2d0cb0c5f92580479e8350be94f387/1/2/1297458-1.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.QgGLjhLuMNpajaOxAS5XEQHaHa&pid=15.1",
+      "source_url": "https://www.naheed.pk/michael-kors-pour-homme-set-edp-100ml-edp10ml-after-shave-balm-shower-gel",
+      "title": "Michael Kors Pour Homme Gift Set: Eau de Parfum 100ml & 10ml+After ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 78,
+      "token_coverage": 0.625,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/8; domínio=naheed.pk"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1121875/michael_kors_pour_homme_edp_100ml_shower_gel_shave_balm_travel_10ml_2334_1_cd07bd7bb241c0b2300862da640533e2.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.zQe9e7JBwLIwCGLaZAUz4gHaHa&pid=15.1",
+      "source_url": "https://www.alqbeauty.com.br/perfumes/kits/michael-kors-pour-homme-edp-100ml-shower-gel-shave-balm-travel-10ml",
+      "title": "Michael Kors Pour Homme Kit Masculino EDP 100ml + Shower Gel + Balm Pós ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 78,
+      "token_coverage": 0.625,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/8; domínio=alqbeauty.com.br"
+    }
+  ]
+}

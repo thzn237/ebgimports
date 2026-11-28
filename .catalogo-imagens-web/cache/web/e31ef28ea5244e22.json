@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:27:26.307363+00:00",
+  "group_key": "importados|al haramain|palm dubai extrait de parfum",
+  "query": "\"AL HARAMAIN PALM DUBAI EXTRAIT DE PARFUM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-81zub-mkl59xsmrzsw00",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.5aEZGb_03sLOq0gbWOuqYwHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Arabe-Al-Haramain-Palm-Dubai-Extrait-de-Parfum-Unissex-100ml-100-ORIGINAL-i.363725183.58254881205",
+      "title": "Perfume Arabe Al Haramain Palm Dubai Extrait de Parfum Unissex 100ml ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://www.starcompany-py.com/1225-large_default/al-haramain-palm-dubai-extrait-de-parfum-100ml.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.ExdFNOIckuY0fIsszBj5dgHaHa&pid=15.1",
+      "source_url": "https://www.starcompany-py.com/perfumes/9009-al-haramain-palm-dubai-extrait-de-parfum-100ml.html",
+      "title": "AL HARAMAIN PALM DUBAI EXTRAIT DE PARFUM 100ML",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=starcompany-py.com"
+    },
+    {
+      "image_url": "https://vince.ro/wp-content/uploads/2025/10/o.106701.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.wTUoZtlL4pRQWyEFcKov6gHaHa&pid=15.1",
+      "source_url": "https://vince.ro/shop/al-haramain-palm-dubai-extrait-de-parfum-100-ml-unisex/",
+      "title": "Al Haramain Palm Dubai Extrait de parfum 100 ml (unisex) - Vince.ro ...",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=vince.ro"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-meudzm3zi77kb8",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.7-IXgicH10Q3sZ4smNwD8QHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Al-Haramain-Palm-Dubai-Extrait-de-Parfum-i.367887418.21398314597",
+      "title": "Al Haramain Palm Dubai Extrait de Parfum | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=shopee.com.br"
+    }
+  ]
+}

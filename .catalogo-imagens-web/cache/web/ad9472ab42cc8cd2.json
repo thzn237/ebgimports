@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:36:44.484921+00:00",
+  "group_key": "importados|marina de bourbon|coffret marina de bourbon edp fem locao necessaire",
+  "query": "\"MARINA DE BOURBON COFFRET MARINA DE BOURBON EDP FEM + LOÇÃO + NECESSAIRE\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22MARINA+DE+BOURBON+COFFRET+MARINA+DE+BOURBON+EDP+FEM+%2B+LO%C3%87%C3%83O+%2B+NECESSAIRE%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

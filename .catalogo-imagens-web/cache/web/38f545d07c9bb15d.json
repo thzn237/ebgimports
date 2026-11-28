@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:40:13.634587+00:00",
+  "group_key": "importados|revlon|kit uniq all in one hair",
+  "query": "\"REVLON KIT UNIQ ALL IN ONE HAIR\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://precisetilestone.com/wp-content/uploads/2024/09/how-to-replace-bathroom-tiles.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.aKU3WAhIKTRHSCk1gX43agHaE8&pid=15.1",
+      "source_url": "https://wildthingtiles.com/",
+      "title": "Tile Installation & Repair Services- Wildthingtiles.com",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 800,
+      "score": -28,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=3/6; domínio=wildthingtiles.com"
+    },
+    {
+      "image_url": "https://marshalltown.com/ecommerceImages/flooring+and+tiling/tiling/08_Setting-Tile.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.CbVr_kN3lDRmntB4XkzD5gHaEK&pid=15.1",
+      "source_url": "https://marshalltown.com/blog/how-to-replace-a-broken-floor-tile-in-6-steps",
+      "title": "Six Simple Steps for Replacing Tile - MARSHALLTOWN®",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 562,
+      "score": -35,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=2/6; domínio=marshalltown.com"
+    },
+    {
+      "image_url": "https://api.photon.aremedia.net.au/wp-content/uploads/sites/12/media/6438/tiles0.jpg?resize=1024,1024",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.8inIwW3aWDJgApIHtKlUlQHaHa&pid=15.1",
+      "source_url": "https://www.bhg.com.au/homes/diy/how-to-repair-a-tile/",
+      "title": "How to repair broken tiles in the kitchen, laundry or bathroom | Better ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": -35,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=2/6; domínio=bhg.com.au"
+    },
+    {
+      "image_url": "https://www.pppl.gov/sites/g/files/toruqf286/files/styles/freeform_750w/public/2025-03/Lower+Tile+Metrology.jpg?h=6bbdb36e&itok=U6GBoDAG",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.YUdUO2erANfBUhn9GfLBwwHaJ1&pid=15.1",
+      "source_url": "https://www.pppl.gov/news/2025/intricate-jigsaw-puzzle-pre‑fitting-components-national-spherical-torus-experiment",
+      "title": "An intricate jigsaw puzzle: Pre‑fitting components of the National ...",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 996,
+      "score": -35,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=2/6; domínio=pppl.gov"
+    }
+  ]
+}

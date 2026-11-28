@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:35:04.562834+00:00",
+  "group_key": "importados|jean paul gaultier|le beau narcisse edp masc",
+  "query": "\"JEAN PAUL GAULTIER LE BEAU NARCISSE EDP MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://i.dailymail.co.uk/1s/2023/05/05/14/69642661-12050991-The_beautiful_carriage_built_in_1762_is_made_of_wood_with_a_laye-a-57_1683294642853.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.w7R6f7j1LfVsKM02WE7J5QHaFA&pid=15.1",
+      "source_url": "https://www.dailymail.com/news/article-12050991/Gold-State-Coach-vs-Diamond-Jubilee-State-Coach-Inside-King-Charles-coronation-carriages.html",
+      "title": "Gold State Coach vs Diamond Jubilee State Coach: Inside King Charles ...",
+      "provider": "web-ddgs",
+      "width": 962,
+      "height": 651,
+      "score": -28,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=2/4; domínio=dailymail.com"
+    },
+    {
+      "image_url": "https://static.independent.co.uk/2023/04/09/15/SEI151375430.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.o02_9_8hEssPK7xoZo1gTQHaE8&pid=15.1",
+      "source_url": "https://www.inkl.com/news/what-is-king-charles-iii-s-coronation-procession-route",
+      "title": "Buckingham Palace reveals map of Charles and Camilla’s…",
+      "provider": "web-ddgs",
+      "width": 3500,
+      "height": 2334,
+      "score": -39,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/4; domínio=inkl.com"
+    },
+    {
+      "image_url": "https://royalcentral.co.uk/wp-content/uploads/2022/10/Le_Royal_Mews_de_Londres-007-1140x694.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.Ql6UHpMbja-c9v-6HfezogHaEg&pid=15.1",
+      "source_url": "https://royalcentral.co.uk/interests/history/the-gold-state-coach-the-piece-of-history-to-star-in-charles-iiis-coronation-182566/",
+      "title": "The Gold State Coach, the piece of history to star in Charles III's ...",
+      "provider": "web-ddgs",
+      "width": 1140,
+      "height": 694,
+      "score": -39,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/4; domínio=royalcentral.co.uk"
+    },
+    {
+      "image_url": "https://edition.cnn.com/interactive/2023/05/style/king-charles-coronation-guide-intl-cmd-gbr/media/gold-state-coach-1762.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.E9jApOEFE5FykUZRFcel8QHaE7&pid=15.1",
+      "source_url": "https://edition.cnn.com/interactive/2023/05/style/king-charles-coronation-guide-intl-cmd-gbr/",
+      "title": "Guide to King Charles III’s coronation - CNN Style",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1066,
+      "score": -39,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/4; domínio=edition.cnn.com"
+    }
+  ]
+}

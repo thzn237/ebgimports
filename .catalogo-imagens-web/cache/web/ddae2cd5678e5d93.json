@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:28:57.626808+00:00",
+  "group_key": "importados|benetton|colors blue edt masc",
+  "query": "\"BENETTON COLORS BLUE EDT MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.vnda.com.br/dolcevitaperfumes/2021/12/08/10_12_0_013_KitColorsManBlueBenettonPerfumeMasculinoEaudeToilette100mlDesodoranteBenetton150ml.jpg?v=1638969869",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.j9Sr3Q-n4nHdSQ9Ix7UhcwHaHa&pid=15.1",
+      "source_url": "https://www.dolcevitaperfumes.com.br/produto/kit-colors-man-blue-benetton-perfume-masculino-eau-de-toilette-100ml-desodorante-benetton-150ml-6460",
+      "title": "Kit Colors Man Blue Benetton Perfume Masculino Eau de Toilette 100ml ...",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=dolcevitaperfumes.com.br"
+    },
+    {
+      "image_url": "https://cdn.vnda.com.br/dolcevitaperfumes/2021/10/29/16_10_8_822_KitBenettonColorsBlueMasculinoPerfumeEauDeToilette100mlDesodoranteSpray150ml2.jpg?v=1635536503",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.RpVvnDl86fd6EUZD6WB4tAHaHa&pid=15.1",
+      "source_url": "https://www.dolcevitaperfumes.com.br/produto/kit-benetton-colors-blue-masculino-perfume-eau-de-toilette-100ml-desodorante-spray-150ml-3325",
+      "title": "Kit Benetton Colors Blue Masculino Perfume Eau De Toilette 100ml ...",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=dolcevitaperfumes.com.br"
+    },
+    {
+      "image_url": "https://resource.megaeletronicos.com/uploads/Product/new/1/1/1/4/8/0/111480/68e7f3df59336.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.N_9a0L7yhUpduPKjPwbPfwHaHa&pid=15.1",
+      "source_url": "https://www.megaeletronicos.com/producto/1537741/perfume-masculino-benetton-colors-man-blue-edt-60-ml-regalo",
+      "title": "Perfume Masculino Benetton Colors Man Blue EDT - Mega...",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=megaeletronicos.com"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134201-22120-klebirbbyclvc1",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.M9lEw02Fw6wElHlLVbC-XQHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Masculino-Benetton-Colors-Blue-Edt-200ml-i.780549171.18369320855",
+      "title": "Perfume Masculino Benetton Colors Blue Edt 200ml | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=shopee.com.br"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:31:30.942769+00:00",
+  "group_key": "importados|coach|coach wild rose edp fem",
+  "query": "\"COACH COACH WILD ROSE EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.picclickimg.com/uMQAAeSwauVrCSqV/Groveling-Husky-Dog-Realistic-Animal-Toy-Home-Decorations.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIF.7Kxu6urY3XozqiEOnnrC+g&pid=15.1",
+      "source_url": "https://picclick.co.uk/Groveling-Husky-Dog-Realistic-Animal-Toy-Home-Decorations-147700267831.html",
+      "title": "GROVELING HUSKY DOG Realistic Animal Toy, Home Decorations Crafts, £32. ...",
+      "provider": "web-ddgs",
+      "width": 640,
+      "height": 640,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=picclick.co.uk"
+    },
+    {
+      "image_url": "https://i5.walmartimages.com/seo/Realistic-Husky-Plush-Stuffed-Pet-Dog-Simulation-Toy-To-Stuffed-Dog-2024-UKSELLE-T1J7_a3833910-e7be-4a2f-81ff-6146a555f4da.d731e3cd65347aaeae2b37456aedc799.jpeg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.6Un3bGbXk6qVSL5-VGBAlQHaHa&pid=15.1",
+      "source_url": "https://www.walmart.com/ip/Realistic-Husky-Plush-Stuffed-Pet-Dog-Simulation-Toy-To-Stuffed-Dog-2024-UKSELLE-T1J7/14821502937",
+      "title": "Realistic Husky Plush Stuffed Pet Dog Simulation Toy To Stuffed Dog ...",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1600,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=walmart.com"
+    },
+    {
+      "image_url": "https://www.picclickimg.com/vHMAAeSwf85rCSqV/Groveling-Husky-Dog-Realistic-Animal-Toy-Home-Decorations.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIF.6jOfH4rOUGASQ7JeckYqsQ&pid=15.1",
+      "source_url": "https://picclick.co.uk/Groveling-Husky-Dog-Realistic-Animal-Toy-Home-Decorations-147700267831.html",
+      "title": "GROVELING HUSKY DOG Realistic Animal Toy, Home Decorations Crafts, £32. ...",
+      "provider": "web-ddgs",
+      "width": 640,
+      "height": 640,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=picclick.co.uk"
+    },
+    {
+      "image_url": "https://warmlykin.com/cdn/shop/files/dfc8357d42ca24c60529bc1144caa03a.jpg?v=1793953160",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIF.b4JgQs4tbx3NtIYrB7j56g&pid=15.1",
+      "source_url": "https://warmlykin.com/products/interactive-boxing-husky-puppet-rjc",
+      "title": "Interactive Boxing Husky Puppet – Warmlykin",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=warmlykin.com"
+    }
+  ]
+}

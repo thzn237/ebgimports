@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:40:56.682373+00:00",
+  "group_key": "importados|valentino|uomo yellow edt masc",
+  "query": "\"VALENTINO UOMO YELLOW EDT MASC\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22VALENTINO+UOMO+YELLOW+EDT+MASC%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

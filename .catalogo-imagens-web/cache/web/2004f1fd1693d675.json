@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:51:31.548398+00:00",
+  "group_key": "arabes|french avenue|french avenue chaos",
+  "query": "\"FRENCH AVENUE FRENCH AVENUE CHAOS\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://perfumeland.co.za/wp-content/uploads/2025/12/chaos3.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.Fix0bAUdQYe-4EyU9eKuHQHaHa&pid=15.1",
+      "source_url": "https://perfumeland.co.za/french-avenue-chaos-extrait-100-ml-eau-de-parfum-leather-scent/",
+      "title": "French Avenue Chaos Extrait 100 ml Extrait De Parfum Leather scent ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfumeland.co.za"
+    },
+    {
+      "image_url": "https://alamira.co.uk/cdn/shop/files/French_Avenue_Chaos_Extrait_Perfume_Box.png?v=1775728820&width=1024",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP._Hqnp3o7etUSpd9ddg5wZQHaHa&pid=15.1",
+      "source_url": "https://alamira.co.uk/products/french-avenue-chaos-extrait",
+      "title": "French Avenue Chaos Extrait 100ml Warm Arabian Perfume – Al Amira",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=alamira.co.uk"
+    },
+    {
+      "image_url": "https://franmakes.com.br/wp-content/uploads/2025/08/49c143ee80f463d163ea81575d3a313c.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.mDV29h0Bk_jAu9Ehyc8oOwHaHa&pid=15.1",
+      "source_url": "https://franmakes.com.br/french-avenue-chaos-extrait-eau-de-parfum-perfume-unisex-100ml/",
+      "title": "French Avenue Chaos Extrait Eau De Parfum – Perfume Unissex 100ml ...",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=franmakes.com.br"
+    },
+    {
+      "image_url": "https://down-my.img.susercontent.com/file/my-11134207-820la-miv2c22xcf0k94",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.3lYktKsNe2YRUNk3nqEi6AHaHa&pid=15.1",
+      "source_url": "https://shopee.com.my/French-Avenue-Chaos-Extrait-de-Parfum-100ml-Unisex-By-The-Fragrance-World-i.979611484.53253920148",
+      "title": "French Avenue Chaos Extrait de Parfum 100ml Unisex By The Fragrance ...",
+      "provider": "web-ddgs",
+      "width": 605,
+      "height": 605,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=shopee.com.my"
+    },
+    {
+      "image_url": "https://manodecants.com/cdn/shop/files/French_Avenue_Chaos_Extrait_de_Parfum.jpg?v=1755981447&width=940",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.cw8aNBtjgElAuZwAFEIXQQHaHa&pid=15.1",
+      "source_url": "https://manodecants.com/collections/french-avenue",
+      "title": "French Avenue Perfumes | French Avenue Fragrances | Mano Decants",
+      "provider": "web-ddgs",
+      "width": 940,
+      "height": 940,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=manodecants.com"
+    }
+  ]
+}

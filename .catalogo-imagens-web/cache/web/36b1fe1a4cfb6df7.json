@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:25:07.010606+00:00",
+  "group_key": "arabes|rasasi|hawas elixir rasasi",
+  "query": "\"RASASI HAWAS ELIXIR RASASI\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22RASASI+HAWAS+ELIXIR+RASASI%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

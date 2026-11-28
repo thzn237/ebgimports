@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:21:13.360010+00:00",
+  "group_key": "arabes|maison al hambra|azura glace maison alhambra",
+  "query": "\"MAISON AL HAMBRA AZURA GLACE MAISON ALHAMBRA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdnx.jumpseller.com/tienda-de-perfumes/image/67932817/MAISON_20ALHAMBRA_20POUR_20HOME_20EDP_20100ML2.webp?1758908306",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.xZX2VfA-sdRIzZShgUXYNQHaHa&pid=15.1",
+      "source_url": "https://www.18perfumes.cl/perfume-maison-alhambra-glacier-ultra-edp-100-ml",
+      "title": "Perfume Maison Alhambra Glacier Ultra EDP 100 ML",
+      "provider": "web-ddgs",
+      "width": 1438,
+      "height": 1438,
+      "score": 73,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/3; domínio=18perfumes.cl"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/I/61Jae2B8ZfL._AC_.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.Rn1cA-fJZIhkQYbrT_NujgHaHr&pid=15.1",
+      "source_url": "https://www.amazon.com/Maison-Alhambra-Glacier-Bold-Perfume/dp/B0C9H28PX1",
+      "title": "Amazon.com : Maison Alhambra Glacier Bold for Unisex Eau de Parfum ...",
+      "provider": "web-ddgs",
+      "width": 1023,
+      "height": 1061,
+      "score": 73,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/3; domínio=amazon.com"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume-thumbs/375x500.93647.2x.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP._bUwDgzfAyDh_ug5c9HD0QHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Maison-Alhambra/Glacier-Ultra-93647.html",
+      "title": "Glacier Ultra Maison Alhambra perfume - a fragrância Compartilhável 2023",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 73,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/3; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/maison-alhambra-glacier-ultra-edp-30ml-Silk-Perfumes.png?crop=center&height=1000&v=1756483549&width=1000",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.ent4jRijIOL_4ci7is_ehwHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/maison-alhambra-glacier-ultra-edp-30-ml",
+      "title": "Maison Alhambra Glacier Ultra EDP 30 ml – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 73,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/3; domínio=silkperfumes.cl"
+    }
+  ]
+}

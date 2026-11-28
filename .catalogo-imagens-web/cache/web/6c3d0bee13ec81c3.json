@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:06:28.110275+00:00",
+  "group_key": "arabes|french avenue|french avenue vulcan baie rosa",
+  "query": "\"FRENCH AVENUE FRENCH AVENUE VULCAN BAIE (ROSA)\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22FRENCH+AVENUE+FRENCH+AVENUE+VULCAN+BAIE+%28ROSA%29%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

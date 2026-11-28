@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:36:13.753226+00:00",
+  "group_key": "importados|lancome|la vie est belle edp fem validade ate 09 2027",
+  "query": "\"LANCÔME LA VIE EST BELLE EDP FEM (VALIDADE ATÉ 09/2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://res.cloudinary.com/beleza-na-web/image/upload/w_1500,f_auto,fl_progressive,q_auto:eco,w_1800,c_limit/e_trim/v1/imagens/product/20064398/987bf30e-04f0-40c0-aa2f-e14934880d4f-20064398-lancome-lveb-edp-100ml-edp-10ml-bl-50ml.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.nVAfkQrrNkiSOqIac0mnRAHaHa&pid=15.1",
+      "source_url": "https://www.belezanaweb.com.br/conjunto-la-vie-est-belle-lancome-feminino-3-produtos/",
+      "title": "Conjunto La Vie Est Belle Lancôme Feminino | Beleza na Web",
+      "provider": "web-ddgs",
+      "width": 1740,
+      "height": 1740,
+      "score": 82,
+      "token_coverage": 0.714,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/7; domínio=belezanaweb.com.br"
+    },
+    {
+      "image_url": "https://photos.enjoei.com.br/frasco-la-vie-est-belle-lancome-30ml-com-caixa-139979258/828xN/czM6Ly9waG90b3MuZW5qb2VpLmNvbS5ici9wcm9kdWN0cy80MDQxODU4OS85MWFlZTAxYzE5Nzc2MmRkNmE3NjA2OTQxZTUzYjg2My5qcGc",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.q0KrERJ0XNSSJVB9K7uIQQHaJ4&pid=15.1",
+      "source_url": "https://www.enjoei.com.br/p/frasco-la-vie-est-belle-lancome-30ml-com-caixa-139979258",
+      "title": "Frasco La Vie Est Belle Lancome 30ml com Caixa | Perfume Feminino ...",
+      "provider": "web-ddgs",
+      "width": 828,
+      "height": 1104,
+      "score": 82,
+      "token_coverage": 0.714,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/7; domínio=enjoei.com.br"
+    },
+    {
+      "image_url": "https://www.lancome.com.br/dw/image/v2/AAFM_PRD/on/demandware.static/-/Sites-lancome-latam-master-catalog/pt_BR/dw20f06236/images/fragance/LVEB/LABR00027-LAC/3614273694797.05.jpg?sw=1440&sh=1440&sm=cut&sfrm=jpg&q=70",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.i64GGb7QOLHjcxfIqIP9HQHaHa&pid=15.1",
+      "source_url": "https://www.lancome.com.br/perfume-feminino-la-vie-est-belle-eau-de-parfum/LABR00027-LAC.html",
+      "title": "Descubra a Magia: La Vie Est Belle Eau de Parfum | Lancôme Brasil",
+      "provider": "web-ddgs",
+      "width": 1440,
+      "height": 1440,
+      "score": 82,
+      "token_coverage": 0.714,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/7; domínio=lancome.com.br"
+    },
+    {
+      "image_url": "https://photos.enjoei.com.br/caixa-perfume-la-vie-est-belle/1200xN/czM6Ly9waG90b3MuZW5qb2VpLmNvbS5ici9wcm9kdWN0cy8xMjU5NDc4MC8zMmQ3ZWMwNzA4ODY0MWQxMDhhZTUyNTc1NGJhMjE2ZC5qcGc",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP._QzHl4LvsdiAbL23DW4KDgHaI3&pid=15.1",
+      "source_url": "https://www.enjoei.com.br/p/caixa-perfume-la-vie-est-belle-80120281",
+      "title": "Caixa Perfume La Vie Est Belle | Perfume Feminino Lancome Usado ...",
+      "provider": "web-ddgs",
+      "width": 1002,
+      "height": 1200,
+      "score": 82,
+      "token_coverage": 0.714,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/7; domínio=enjoei.com.br"
+    }
+  ]
+}

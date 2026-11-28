@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:25:33.816865+00:00",
+  "group_key": "arabes|rasasi|hawas verde rasasi",
+  "query": "\"RASASI HAWAS VERDE RASASI\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://product-hub-prd.madeiramadeira.com.br/802253982/images/cb820228-94ca-460e-b662-e300ad4794ff4a509fd8standardresolution.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.73w4pPm_1nkmcy-wl2rdeQHaHa&pid=15.1",
+      "source_url": "https://www.madeiramadeira.com.br/lavanderia-modulada-kappesberg-celeste-9-pecas-branco-verde-310-5cm-802253982.html",
+      "title": "Lavanderia Modulada Kappesberg Celeste 9 Peças Branco/verde 310,5cm ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": -28,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/2; domínio=madeiramadeira.com.br"
+    },
+    {
+      "image_url": "https://product-hub-prd.madeiramadeira.com.br/583885295/images/5dfd77e4-55b4-43ac-8556-e53b535b8ce1laminamelcinzasupremofiok1.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.Ni5BLBsZBASlUKvQXkkhfgHaFf&pid=15.1",
+      "source_url": "https://www.madeiramadeira.com.br/kit-para-lavanderia-aereo-1p-e-balcao-1p-600-esmeralda-cinza-583885295.html",
+      "title": "Kit para Lavanderia Aéreo 1p e Balcão 1p 600 Esmeralda:cinza ...",
+      "provider": "web-ddgs",
+      "width": 2915,
+      "height": 2160,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=madeiramadeira.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/sg-11134201-7rdxa-m155tb5akh2600",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.xbEuDhvhETka05ljMdWn4wHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Lavanderia-Modulada-1-Armário-Multiuso-e-Balcão-Mauá-i.855489892.19997977492",
+      "title": "Lavanderia Modulada 1 Armário Multiuso e Balcão Mauá | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://casa.abril.com.br/wp-content/uploads/2021/09/variedade-de-tons-e-materiais-define-estilo-da-cozinha-lavanderia1.jpg?quality=95&strip=info&w=374&w=636",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.hrqCi6jLXC4e-ZFvACg_HwHaMJ&pid=15.1",
+      "source_url": "https://casa.abril.com.br/minha-casa/10-lavanderias-pequenas-e-funcionais/",
+      "title": "14 lavanderias pequenas e funcionais | CASA.COM.BR",
+      "provider": "web-ddgs",
+      "width": 610,
+      "height": 1000,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=casa.abril.com.br"
+    }
+  ]
+}

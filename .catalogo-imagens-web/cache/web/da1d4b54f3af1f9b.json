@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:21:41.244244+00:00",
+  "group_key": "arabes|maison al hambra|in perfect harmony maison alhambra",
+  "query": "\"MAISON AL HAMBRA IN PERFECT HARMONY MAISON ALHAMBRA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://premiumperfumes.cl/cdn/shop/files/Disenosintitulo-2026-03-11T144325.440.png?v=1773251013&width=1800",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.juE2VvdBupPChnHSimDzrwHaHa&pid=15.1",
+      "source_url": "https://premiumperfumes.cl/products/maison-alhambra-perfect-harmony-edp-60-ml",
+      "title": "Maison Alhambra In Perfect Harmony EDP 60ml | Fragancia Floral Unisex ...",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=premiumperfumes.cl"
+    },
+    {
+      "image_url": "https://cdnx.jumpseller.com/sairam/image/65249600/thumb/1500/1500?1752094348",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.rok1djODHhNG3USigabHhAHaHa&pid=15.1",
+      "source_url": "https://sairam.cl/perfume-maison-alhambra-in-perfect-harmony-unisex-edp-60-ml",
+      "title": "PERFUME MAISON ALHAMBRA IN PERFECT HARMONY UNISEX EDP 60 ML",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=sairam.cl"
+    },
+    {
+      "image_url": "https://www.bloomingcorner.gr/wp-content/uploads/2025/07/masionalhambraperfectharmonyedp100ml.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.Yl-94XoqmkMv2bbgLffpIAHaHa&pid=15.1",
+      "source_url": "https://www.bloomingcorner.gr/shop/αρώματα/unisex-αρώματα/maison-alhambra-perfect-harmony-eau-de-parfum-100-ml/",
+      "title": "Maison Alhambra Perfect Harmony Eau De Parfum 100ml - bloomingcorner.gr",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=bloomingcorner.gr"
+    },
+    {
+      "image_url": "https://cl-cenco-pim-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/3840x0/filters:quality(75)/prd-cl/product-medias/f3e18e27-340d-4e7c-9a04-f2d3b188f35c/MKXLIQ77OE/MKXLIQ77OE-1/1779726049928-MKXLIQ77OE-1-3.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.-WCy2R0U1Qym4hERhRF0VgHaHa&pid=15.1",
+      "source_url": "https://www.paris.cl/maison-alhambra-in-perfect-harmony-edp-60ml-unisex-MKXLIQ77OE.html",
+      "title": "Maison Alhambra In Perfect Harmony EDP 60ml Unisex Maison Alhambra ...",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=paris.cl"
+    }
+  ]
+}

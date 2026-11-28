@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T15:49:41.686994+00:00",
+  "group_key": "arabes|armaf|miss armaf dazzling",
+  "query": "\"ARMAF MISS ARMAF DAZZLING\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22ARMAF+MISS+ARMAF+DAZZLING%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

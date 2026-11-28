@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:32:16.125397+00:00",
+  "group_key": "importados|giorgio armani|acqua di gio profondo parfum masc validade ate 03 2027",
+  "query": "\"GIORGIO ARMANI ACQUA DI GIO PROFONDO PARFUM MASC (VALIDADE ATÉ 03/2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://m.media-amazon.com/images/I/71nt9iXiNTL.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.NppSrkctR6_ggqLBz8RC0gHaKG&pid=15.1",
+      "source_url": "https://www.amazon.co.uk/LEGO-The-Hobbit-Xbox-One/dp/B00HFTORMQ",
+      "title": "LEGO The Hobbit (Xbox One) : Amazon.co.uk: PC & Video Games",
+      "provider": "web-ddgs",
+      "width": 1650,
+      "height": 2250,
+      "score": -36,
+      "token_coverage": 0.143,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/7; domínio=amazon.co.uk"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2391/2391623/produto/220142036/jogo-lego-the-ho-143hhk2jzj.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.iEhm9deTfmE8kL_4F8X6gQHaEK&pid=15.1",
+      "source_url": "https://www.playce.com.br/lego-the-hobbit-jogo-xbox-one-midia-digital",
+      "title": "LEGO The Hobbit Jogo Xbox One Mídia Digital - Playce - Games & Gift Cards",
+      "provider": "web-ddgs",
+      "width": 1280,
+      "height": 720,
+      "score": -44,
+      "token_coverage": 0.143,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/7; domínio=playce.com.br"
+    },
+    {
+      "image_url": "https://ir.ozone.ru/s3/multimedia-1-j/8588756251.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.bkDjRvV8vpmDd9b7NU2sawHaJ4&pid=15.1",
+      "source_url": "https://www.ozon.ru/product/igra-lego-the-hobbit-xbox-xbox-one-series-x-s-elektronnyy-klyuch-aktivatsii-3267371104/",
+      "title": "Игра LEGO The Hobbit xbox (Xbox One, Series X/S) Электронный ключ ...",
+      "provider": "web-ddgs",
+      "width": 3072,
+      "height": 4096,
+      "score": -44,
+      "token_coverage": 0.143,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/7; domínio=ozon.ru"
+    },
+    {
+      "image_url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/23957552_fpx.tif?op_sharpen=1&wid=700&hei=855&fit=fit,1",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.aCrm1_v1t1jJDgQMapeNxQHaJC&pid=15.1",
+      "source_url": "https://www.macys.com/shop/product/lego-the-hobbit-xbox-one?ID=15670721",
+      "title": "Warner Bros. LEGO The Hobbit - Xbox One - Macy's",
+      "provider": "web-ddgs",
+      "width": 700,
+      "height": 855,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/7; domínio=macys.com"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:25:46.430372+00:00",
+  "group_key": "arabes|rayhaan|rayhaan corium",
+  "query": "\"RAYHAAN RAYHAAN CORIUM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.heritagechristiancollege.com/wp-content/uploads/2019/05/templates-word-free-of-avery-label-template-5160-for-word-templates-data-of-templates-word-free.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.23j5GFmT5WgyBW36THc3GAHaJk&pid=15.1",
+      "source_url": "https://giozjdzco.blob.core.windows.net/avery-5163-label-template-ms-word.html",
+      "title": "Avery 5163 Label Template Ms Word at Melissa Ruf blog",
+      "provider": "web-ddgs",
+      "width": 2565,
+      "height": 3315,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/1; domínio=giozjdzco.blob.core.windows.net"
+    },
+    {
+      "image_url": "https://www.word-templates.com/wp-content/uploads/2024/08/avery-lable-tamplae-OL8250.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.p7_iosClGkBi1KmwC83irwHaJf&pid=15.1",
+      "source_url": "https://www.word-templates.com/avery-label.html",
+      "title": "Free Avery Label Templates for Word (All Sizes)",
+      "provider": "web-ddgs",
+      "width": 811,
+      "height": 1039,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/1; domínio=word-templates.com"
+    },
+    {
+      "image_url": "https://www.word-templates.com/wp-content/uploads/2024/08/avery-lable-tamplae-10MS010610E-790x1024.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.Bhv9MAcIi7KNYSr8JvtoLgHaJm&pid=15.1",
+      "source_url": "https://www.word-templates.com/avery-label.html",
+      "title": "Free Avery Label Templates for Word (All Sizes)",
+      "provider": "web-ddgs",
+      "width": 790,
+      "height": 1024,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/1; domínio=word-templates.com"
+    },
+    {
+      "image_url": "https://www.heritagechristiancollege.com/wp-content/uploads/2019/05/free-avery-labels-templates-download-of-new-avery-label-template-8160-for-windows-of-free-avery-labels-templates-download.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.ukLIeHD8cKgiRlfYwlIRBQHaKe&pid=15.1",
+      "source_url": "https://tour.qiqtek.com/avery-microsoft-word-labels-video-create-and-print-labels/",
+      "title": "Avery Microsoft Word Labels | Video: Create and print labels – SSMSR",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 2122,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/1; domínio=tour.qiqtek.com"
+    }
+  ]
+}

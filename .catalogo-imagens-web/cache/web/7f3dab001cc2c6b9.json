@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:28:54.643674+00:00",
+  "group_key": "importados|benetton|aim high edt masc",
+  "query": "\"BENETTON AIM HIGH EDT MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://mir-s3-cdn-cf.behance.net/project_modules/2800_opt_1/f14c8c85700837.5da706e8d374d.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.UngaWX-2v7D44v0txpmhlAHaFP&pid=15.1",
+      "source_url": "https://www.behance.net/gallery/85700837/United-Colors-of-Benetton-Collection-FW-1920",
+      "title": "United Colors of Benetton – Collection FW 19/20 :: Behance",
+      "provider": "web-ddgs",
+      "width": 2800,
+      "height": 1980,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=behance.net"
+    },
+    {
+      "image_url": "https://1.bp.blogspot.com/-fBAaY3KULwI/Wr0v6JephuI/AAAAAAACUe4/idTjwVviPQIhNYWVxsNhAsnJ0uJDKaLdQCEwYBhgL/s1600/united-colors-of-benetton-spring-summer-2018-2.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.y_Ko37PlJNGWofsOA5w7OAHaFi&pid=15.1",
+      "source_url": "https://storage.googleapis.com/doieazybljiiye/benetton-united-colors.html",
+      "title": "Benetton United Colors at Erin Patteson blog",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1196,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=storage.googleapis.com"
+    },
+    {
+      "image_url": "https://www.benettongroup.com/site/assets/files/7589/01_ucb_012_ss22_pag_singole8.1024x0.jpg",
+      "thumbnail_url": "https://ts1.explicit.bing.net/th?id=OIP.U3S9yOHLvHfztvNF7aMD_wHaKe&pid=15.1",
+      "source_url": "https://www.benettongroup.com/en/media-press/image-gallery/brand-communication/united-colors-of-benetton-ss-2022-kids/",
+      "title": "United Colors of Benetton – S/S 2022 – Kids | Benetton Group",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1449,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=benettongroup.com"
+    },
+    {
+      "image_url": "https://image-cdn.hypb.st/https://hypebeast.com/image/2023/02/united-colors-of-benetton-fw23-fall-winter-2023-collection-runway-milan-fashion-week-16.jpg?cbr=1&q=90",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.zZIajsM01M341BqXqzMv7gHaLH&pid=15.1",
+      "source_url": "https://hypebeast.com/2023/2/united-colors-of-benetton-fw23-fall-winter-2023-collection-runway-milan-fashion-week",
+      "title": "United Colors of Benetton Fall/Winter 2023 Collection | Hypebeast",
+      "provider": "web-ddgs",
+      "width": 853,
+      "height": 1280,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=hypebeast.com"
+    }
+  ]
+}

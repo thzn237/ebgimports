@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:29:11.647407+00:00",
+  "group_key": "importados|bvlgari|aqva edt masc",
+  "query": "\"BVLGARI AQVA EDT MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://nissei.com/media/catalog/product/cache/24e3af3791642c18c52611620aeb2e21/1/2/121896-_1_.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.bJ6uITuLyUa-_GmmBwOECwHaHa&pid=15.1",
+      "source_url": "https://nissei.com/br/perfume-bvlgari-aqva-edt-masculino-100ml",
+      "title": "Perfume Bvlgari Aqva EDT - Masculino 100mL",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=nissei.com"
+    },
+    {
+      "image_url": "https://anbeauty.vtexassets.com/arquivos/ids/173314/783320413681.png?v=638271878510630000",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.tywcINDaRl4hH50j0oyREgHaHa&pid=15.1",
+      "source_url": "https://www.anbeauty.com.br/aqva-pour-homme-bvlgari-eau-de-toilette-perfume-masculino/p",
+      "title": "Perfume Masculino Aqva Pour Homme Bvlgari EDT 100ml",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=anbeauty.com.br"
+    },
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/614841-800-800/783320421204.jpg?v=638538189039200000",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.CZhdEIV7UNjCSj-htCA4ygHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/aqva-bvlgari-coffret-perfume-masculino-eau-de-toilette-travel-size/p",
+      "title": "Aqva Bvlgari Coffret - Perfume Masculino - Eau de Toilette + Travel ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=epocacosmeticos.com.br"
+    },
+    {
+      "image_url": "https://cdn.vnda.com.br/950x/delmondostore/2021/06/21/16_6_1_110_bvlgari_aqvapourhomme_edt_50ml_02.jpg?v=1624302009",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.yKF2-rPcrCE2xEDauxvRCwHaHa&pid=15.1",
+      "source_url": "https://www.delmondostore.com.br/produto/aqva-pour-homme-bvlgari-perfume-masculino-eau-de-toilette-50ml-6950",
+      "title": "Aqva Pour Homme Bvlgari Perfume Masculino Eau de Toilette 50Ml - Del Mondo",
+      "provider": "web-ddgs",
+      "width": 950,
+      "height": 950,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=delmondostore.com.br"
+    }
+  ]
+}

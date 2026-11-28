@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T01:58:29.313368+00:00",
+  "group_key": "arabes|al wataniah|graphite al wataniah",
+  "query": "\"AL WATANIAH GRAPHITE AL WATANIAH\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://mchodessastore.com/cdn/shop/files/unisex-garment-dyed-heavyweight-t-shirt-crunchberry-front-68e430c047385.jpg?v=1759785165",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.i45pY3wpBDa1x5g7Ezi8sAHaHa&pid=15.1",
+      "source_url": "https://mchodessastore.com/",
+      "title": "Medical Center Health System Store",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/1; domínio=mchodessastore.com"
+    },
+    {
+      "image_url": "https://ih1.redbubble.net/image.4202223861.8931/ssrco,slim_fit_t_shirt,mens,fafafa:ca443f4786,front,square_product,600x600.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.YaCuqVgT784GuyW21fLWuAHaHa&pid=15.1",
+      "source_url": "https://www.redbubble.com/i/t-shirt/Massachusetts-General-Hospitaly-by-AnjaJostx/125268931.NL9AC",
+      "title": "\"Massachusetts General Hospitaly\" T-shirt for Sale by AnjaJostx ...",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/1; domínio=redbubble.com"
+    },
+    {
+      "image_url": "http://mocomemorialhospital.myshopify.com/cdn/shop/files/65.png?v=1714691392",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.uR_niTPY1cFfRhHMiZEkcwHaHa&pid=15.1",
+      "source_url": "https://mocomemorialhospital.myshopify.com/products/mcmhp-carhartt®-long-sleeve-henley-t-shirt",
+      "title": "MCMHP Carhartt® Long Sleeve Henley T-Shirt – Montgomery County Memorial ...",
+      "provider": "web-ddgs",
+      "width": 3375,
+      "height": 3375,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/1; domínio=mocomemorialhospital.myshopify.com"
+    },
+    {
+      "image_url": "https://mocomemorialhospital.myshopify.com/cdn/shop/files/71.png?v=1714689887&width=1946",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.OGW6Yr0X8yadiCh3nvgl4gHaHa&pid=15.1",
+      "source_url": "https://mocomemorialhospital.myshopify.com/products/mcmht-bella-canvas-long-sleeve-t-shirt",
+      "title": "MCMHT Bella Canvas Long Sleeve T-Shirt – Montgomery County Memorial ...",
+      "provider": "web-ddgs",
+      "width": 1946,
+      "height": 1946,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/1; domínio=mocomemorialhospital.myshopify.com"
+    },
+    {
+      "image_url": "https://mocomemorialhospital.myshopify.com/cdn/shop/files/70.png?v=1714689855&width=1946",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.6sXvUDAUHyybv_yrsEp5wwHaHa&pid=15.1",
+      "source_url": "https://mocomemorialhospital.myshopify.com/products/mcmht-bella-canvas-t-shirt-athletic-heather",
+      "title": "MCMHT Bella Canvas T-Shirt – Montgomery County Memorial Hospital",
+      "provider": "web-ddgs",
+      "width": 1946,
+      "height": 1946,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/1; domínio=mocomemorialhospital.myshopify.com"
+    }
+  ]
+}

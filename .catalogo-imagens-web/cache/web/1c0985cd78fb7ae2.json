@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:34:43.100721+00:00",
+  "group_key": "importados|jean paul gaultier|coffret scandal edp fem",
+  "query": "\"JEAN PAUL GAULTIER COFFRET SCANDAL EDP FEM +\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.notinoimg.com/detail_main_mq/jean-paul-gaultier/8435415091978_01/jean-paul-gaultier-scandal-coffret-cadeau-pour-femme___240108.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.NCBP7qlXzQzaKiQJKx8z_gHaE3&pid=15.1",
+      "source_url": "https://www.notino.fr/jean-paul-gaultier/scandal-coffret-cadeau-pour-femme-6974803/",
+      "title": "Jean Paul Gaultier Scandal coffret cadeau pour femme | notino.fr",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 526,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=notino.fr"
+    },
+    {
+      "image_url": "https://cdn.notinoimg.com/social/jean-paul-gaultier/8435415103282_01/scandal___250117.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.WAM4p4wZNMqpHmQATIOFoQHaD4&pid=15.1",
+      "source_url": "https://www.notino.fr/jean-paul-gaultier/scandal-coffret-cadeau-pour-femme-7053532/",
+      "title": "Jean Paul Gaultier Scandal Coffret cadeau pour femme | notino.fr",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 630,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=notino.fr"
+    },
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/594280-800-800/_8435415092609_0065200698_2.jpg?v=638442933559230000",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.aR7Sijb73CQmryW3e88sFwHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/jean-paul-gaultier-kit-scandal-perfumed-creme-corporal-eau-de-parfum/p",
+      "title": "Jean Paul Gaultier Scandal Coffret - Perfume Feminino EDP + Creme ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=epocacosmeticos.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1087072/kit_coffret_scandal_jean_paul_gaultier_edp_80ml_body_lotion_75ml_feminino_1185_1_b7948142fb6b8bd06d985963eedc8b13.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.t5SBQvtri9BtmFlj7tyLEwHaHa&pid=15.1",
+      "source_url": "https://www.dlumian.com.br/perfumes/kit-coffret-scandal-jean-paul-gaultier-edp-80ml-body-lotion-75ml-feminino",
+      "title": "Kit Coffret Scandal Jean Paul Gaultier EDP 80ml + Body Lotion 75ml ...",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=dlumian.com.br"
+    }
+  ]
+}

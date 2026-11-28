@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:24:45.416848+00:00",
+  "group_key": "arabes|orientica|royal noble luxury unissex orientica",
+  "query": "\"ORIENTICA ROYAL NOBLE LUXURY UNISSEX ORIENTICA\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22ORIENTICA+ROYAL+NOBLE+LUXURY+UNISSEX+ORIENTICA%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

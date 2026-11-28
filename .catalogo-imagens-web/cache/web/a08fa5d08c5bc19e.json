@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:38:50.531720+00:00",
+  "group_key": "importados|rabanne|fame intense edp fem",
+  "query": "\"RABANNE FAME INTENSE EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://acdn-us.mitiendanube.com/stores/001/073/145/products/fame-intense-2a3cc2a7b1fc5e98ac17156208561758-1024-1024.png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.-Od-bBE9ZcjyEFDFmSKmjwHaHa&pid=15.1",
+      "source_url": "https://www.casadosperfumesimportados.com.br/produtos/fame-intense-paco-rabanne-perfume-feminino-eau-de-parfum-80ml-lacrado/",
+      "title": "Fame INTENSE - Paco Rabanne - Perfume Feminino - Eau de Parfum - 80ml ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=casadosperfumesimportados.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1255763/rabanne_fame_intense_refil_feminino_200ml_6751_3_58a12b3542f03f6d8658288b0cdd3cd7.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.WKErNULwP22GWCiLDN081wHaHa&pid=15.1",
+      "source_url": "https://www.aumaperfumaria.com.br/perfumes/perfumes-femininos/rabanne-fame-intense-refil-feminino-200ml",
+      "title": "Rabanne Fame Intense Refil - Feminino 200ml - Auma Perfumaria I As ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=aumaperfumaria.com.br"
+    },
+    {
+      "image_url": "https://anbeauty.vtexassets.com/arquivos/ids/178911-800-800?width=800&height=800&aspect=true",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.J1Z-olX8MjQkF1rKlHPUgAHaHa&pid=15.1",
+      "source_url": "https://www.anbeauty.com.br/fame-intense-eau-de-parfum-rabanne/p",
+      "title": "Fame Intense Rabanne EDP – Perfume Feminino",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=anbeauty.com.br"
+    },
+    {
+      "image_url": "https://anbeauty.vtexassets.com/arquivos/ids/178912-800-800?width=800&height=800&aspect=true",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.fDxlR6TZc8Q5j7p2JFIKRQHaHa&pid=15.1",
+      "source_url": "https://www.anbeauty.com.br/fame-intense-eau-de-parfum-rabanne/p",
+      "title": "Fame Intense Rabanne EDP – Perfume Feminino",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=anbeauty.com.br"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T01:58:40.537137+00:00",
+  "group_key": "arabes|al wataniah|oleo shagaf al ward al wataniah",
+  "query": "\"AL WATANIAH OLEO SHAGAF AL WARD AL WATANIAH\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/al-wataniah-shagaf-al-ward-edp-100-ml-silk-perfumes.png?v=1762195208&width=1214",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.edB39b3U5KtEWjoinmZVeQHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/al-wataniah-shagaf-al-ward-edp-100-ml",
+      "title": "Al Wataniah Shagaf Al Ward EDP 100 ml – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=silkperfumes.cl"
+    },
+    {
+      "image_url": "https://cdn.dooca.store/181275/products/frasco-al-wataniah-shagaf-al-ward-100ml-edp-perfume-feminino-floral-ambar-perfumes_640x640+fill_ffffff.jpg?v=1771330347&webp=0",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.mk_Tqrj_MFCoC0qwwRefFQHaHa&pid=15.1",
+      "source_url": "https://www.ambarperfumes.com.br/produtos-shagaf-al-ward-100ml-edp-feminino",
+      "title": "Shagaf Al Ward Al Wataniah EDP 100ml | Fixação que Surpreende | Ambar ...",
+      "provider": "web-ddgs",
+      "width": 640,
+      "height": 640,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=ambarperfumes.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-81ztc-mkiqqsyw6tqb70",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.E1O842_JwLWjkrbiBQqZsgHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Shagaf-Al-ward-Al-Wataniah-100ml-i.1075970315.58204953659",
+      "title": "Perfume Shagaf Al ward Al Wataniah 100ml | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/sg-11134201-824id-mdxgmxaezfnl2a",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.DnGrTZbk3z1811vHcBFOBQHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Arabe-Shagaf-Al-Ward-Al-Wataniah-100ml-i.1565981772.23294352627",
+      "title": "Perfume Arabe Shagaf Al Ward Al Wataniah 100ml | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mgwxgwinl3if35",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.mf21v3rdafKlBrYJwjC4wQHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/SHAGAF-AL-WARD-EDP-100-ml-AL-WATANIAH-PERFUME-ARABE-i.610798234.22694683670",
+      "title": "SHAGAF AL WARD EDP 100 ml AL WATANIAH - PERFUME ARABE | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=shopee.com.br"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:35:46.343533+00:00",
+  "group_key": "importados|kenzo|flower la recolte parisienne edp fem validade ate 04 2027",
+  "query": "\"KENZO FLOWER LA RECOLTE PARISIENNE EDP FEM (VALIDADE ATÉ 04/2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://img.lojasrenner.com.br/item/928160124/original/6.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.5f_soOdyXgJFK1pfzTphnQHaIl&pid=15.1",
+      "source_url": "https://www.lojasrenner.com.br/p/perfume-flower-by-kenzo-la-recolte-parisienne-eau-de-parfum-feminino/-/A-928160116-br.lr",
+      "title": "Perfume Flower By Kenzo La Recolte Parisienne Eau de Parfum Feminino 40ML",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1855,
+      "score": 82,
+      "token_coverage": 0.714,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/7; domínio=lojasrenner.com.br"
+    },
+    {
+      "image_url": "https://lojawebcontinental.vtexassets.com/arquivos/ids/69462279/MKP003690009914-3.jpg?v=638929507422770000",
+      "thumbnail_url": "https://ts2.explicit.bing.net/th?id=OIP.rcR35HDDU1DDwgfzwYCvmgHaHa&pid=15.1",
+      "source_url": "https://www.webcontinental.com.br/kenzo-flower-by-kenzo-la-recolte-parisienne-eau-de-parfum---perfume-feminino-75ml-003690009914/p",
+      "title": "Kenzo Flower By Kenzo La Récolte Parisienne Eau De Parfum - Perfume ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 82,
+      "token_coverage": 0.714,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/7; domínio=webcontinental.com.br"
+    },
+    {
+      "image_url": "https://img.lojasrenner.com.br/item/928160124/zoom/3.jpg",
+      "thumbnail_url": "https://ts3.explicit.bing.net/th?id=OIP.vPfh776biwNd6XP0jIt37AHaIl&pid=15.1",
+      "source_url": "https://www.lojasrenner.com.br/ashua/p/flower-by-kenzo-la-recolte-parisienne-eau-de-parfum-feminino/-/A-928160116-br.lr?sku=928160124",
+      "title": "Perfume Flower By Kenzo La Recolte Parisienne Eau de Parfum Feminino ...",
+      "provider": "web-ddgs",
+      "width": 1035,
+      "height": 1200,
+      "score": 82,
+      "token_coverage": 0.714,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/7; domínio=lojasrenner.com.br"
+    },
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/693652-800-800/kenzo-flower-by-kenzo-la-recolte-parisienne-coffret-perfume-feminino-ts-locao-corporal.jpg.jpg?v=638658939862030000",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.4Hcc9ZF26Qg0rUiTSSOv3gHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/kenzo-flower-by-kenzo-la-recolte-parisienne-coffret-perfume-feminino-ts-locao-corporal/p",
+      "title": "Kenzo Flower By Kenzo La Recolte Parisienne Coffret Perfume Feminino ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 82,
+      "token_coverage": 0.714,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/7; domínio=epocacosmeticos.com.br"
+    }
+  ]
+}

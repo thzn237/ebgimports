@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:26:40.034452+00:00",
+  "group_key": "importados|al haramain|amber oud carbon edp",
+  "query": "\"AL HARAMAIN AMBER OUD CARBON EDP\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2844/2844598/produto/399899659/perfume-al-haramain-amber-oud-carbon-edp-unissex-100ml-1-qrndaznbpr.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.n-CtThUe8IMXcizzvXkm3AHaHa&pid=15.1",
+      "source_url": "https://www.clubedaessencia.com.br/perfume-al-haramain-amber-oud-carbon-edition-eau-de-parfum-unissex-100ml",
+      "title": "Perfume Al Haramain Amber Oud Carbon Edition Eau de Parfum Unissex ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=clubedaessencia.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_703978-MLV51784662246_102022-O.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.vqEWQdTNLCe3i7iNe4hmTQHaGW&pid=15.1",
+      "source_url": "https://articulo.mercadolibre.com.ve/MLV-725469274-perfume-al-haramain-amber-oud-carbon-edp-100ml-unisex-_JM",
+      "title": "Perfume Al Haramain Amber Oud Carbon Edp 100ml Unisex. | MercadoLibre",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 429,
+      "score": 107,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=articulo.mercadolibre.com.ve"
+    },
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/feb5eb39b3a2004abcc3bcd79041ba64/produtos/68f9695b4196f/amber-oud-carbom7-68f98473314ef.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.lGBuwrM5K9cco6YSnms8mAHaHa&pid=15.1",
+      "source_url": "https://www.boutiquedosperfumes.com.br/perfume-amber-oud-carbon-edition-al-haramain-eau-de-parfum100ml/",
+      "title": "Amber Oud Carbon Edition Al Haramain EDP - a partir de R$1.137,15",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=boutiquedosperfumes.com.br"
+    },
+    {
+      "image_url": "https://www.myperfumeshop.com/cdn/shop/files/al-haramain-amber-oud-carbon-edition-edp-perfume-cologne-156921.webp?v=1712852602&width=1060",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.akMrJeQuAv-XDSnn04RsLgHaHa&pid=15.1",
+      "source_url": "https://www.myperfumeshop.com/products/al-haramain-amber-oud-carbon-edition-edp",
+      "title": "Shop Al Haramain Amber Oud Carbon Edition EDP | My Perfume Shop",
+      "provider": "web-ddgs",
+      "width": 1060,
+      "height": 1060,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=myperfumeshop.com"
+    }
+  ]
+}

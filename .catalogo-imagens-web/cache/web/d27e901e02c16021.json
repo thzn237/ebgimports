@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T16:06:49.504872+00:00",
+  "group_key": "arabes|lattafa|ajayeb dubai portrait lattafa",
+  "query": "\"LATTAFA AJAYEB DUBAI PORTRAIT LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/lattafa-ajayeb-dubai-portrait-edp-100-ml-silk-perfumes.png?crop=center&height=1000&v=1784043915&width=1000",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.S1C84f4e5nylTiQa1C-GAQHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/lattafa-ajayeb-dubai-portrait-edp-100-ml",
+      "title": "Lattafa Ajayeb Dubai Portrait EDP 100 ml – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=silkperfumes.cl"
+    },
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/6958136d17130/15403283330-perfume-arabe-ajayeb-dubai-portrait-lattafa-unissex-edp-100ml-6958139db726d.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.xsOVC7LIu5y7bOJdq4ThRQHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-ajayeb-dubai-portrait-lattafa-unissex-edp-100ml/",
+      "title": "Comprar Perfume Arabe Ajayeb Dubai Portrait Lattafa Unissex EDP 100ml ...",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=brandcollectionatacado.com.br"
+    },
+    {
+      "image_url": "https://cdnx.jumpseller.com/tienda-de-perfumes/image/64882990/Lattafa_20Ajayeb_20Dubai_20Portrait.webp?1750878971",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.gd5iyzBmriieagGjBhPMWgHaHa&pid=15.1",
+      "source_url": "https://www.18perfumes.cl/lattafa-ajayeb-dubai-portrait-eau-de-parfum-unisex-100-ml",
+      "title": "Lattafa Ajayeb Dubai Portrait – Eau de Parfum Unisex 100 ml",
+      "provider": "web-ddgs",
+      "width": 1438,
+      "height": 1438,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=18perfumes.cl"
+    },
+    {
+      "image_url": "https://media.parfumo.com/perfume_imagery/19/19044c-ajayeb-dubai-portrait-lattafa_1200.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.-JcrB9rId8yvlN9mLcP-XwHaI5&pid=15.1",
+      "source_url": "https://www.parfumo.com/Perfumes/Lattafa/ajayeb-dubai-portrait",
+      "title": "Ajayeb Dubai Portrait by Lattafa » Reviews & Perfume Facts",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1441,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=parfumo.com"
+    },
+    {
+      "image_url": "https://www.perfumepur.com/cdn/shop/files/lattafa-ajayeb-dubai-portrait-by-lattafa-for-unisex-eau-de-parfum-spray-unisex-34-oz-perfumepur-com_1200x.webp?v=1715638603",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.EGkQKZseeEAFaXR1jzoE0wHaHa&pid=15.1",
+      "source_url": "https://www.perfumepur.com/products/lattafa-ajayeb-dubai-portrait-by-lattafa-for-unisex",
+      "title": "Lattafa Ajayeb Dubai Portrait by Lattafa for Unisex – Perfumepur.com",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 750,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=perfumepur.com"
+    }
+  ]
+}

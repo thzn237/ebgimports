@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T01:58:32.287757+00:00",
+  "group_key": "arabes|al wataniah|oleo ameerati al wataniah",
+  "query": "\"AL WATANIAH OLEO AMEERATI AL WATANIAH\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://m.media-amazon.com/images/I/812CUI9sQSL.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.iB971s8MfXNQvpjNfisXeAHaJH&pid=15.1",
+      "source_url": "https://www.amazon.ae/AL-WATANIAH-PERFUME-100ML-AMEERATI/dp/B093ZML45R",
+      "title": "AL WATANIAH PERFUME 100ML - AMEERATI : Amazon.ae: Beauty",
+      "provider": "web-ddgs",
+      "width": 2078,
+      "height": 2560,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=amazon.ae"
+    },
+    {
+      "image_url": "http://acdn-us.mitiendanube.com/stores/002/954/202/products/8-5b00a9e00f845bf59917022824636085-640-0.png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.7SBbqWmPSgaJteMluBjptwHaHa&pid=15.1",
+      "source_url": "https://clauperfumes.com.br/produtos/ameerati-de-al-wataniah-100-ml-eau-parfum/",
+      "title": "Ameerati de Al Wataniah - 100 ml eau parfum",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=clauperfumes.com.br"
+    },
+    {
+      "image_url": "https://cdn.dooca.store/181275/products/frasco-ameerati-al-wataniah-100ml-edp-perfume-unissex-fresco-limpo-ambar-perfumes_620x620+fill_ffffff.jpg?v=1771188591&webp=0",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.riV3y1MXvwyPPddcAJZr5gHaHa&pid=15.1",
+      "source_url": "https://www.ambarperfumes.com.br/produtos-ameerati-100ml-edp-unissex",
+      "title": "Ameerati Al Wataniah 100ml Original | Perfume Árabe -10% OFF | Ambar ...",
+      "provider": "web-ddgs",
+      "width": 620,
+      "height": 620,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=ambarperfumes.com.br"
+    },
+    {
+      "image_url": "https://compraperfumesoriginales.com/product-images/ameerati-5055810014902-7651.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.h54ayqcWLLTUCkj2pWluLAHaHa&pid=15.1",
+      "source_url": "https://compraperfumesoriginales.com/producto/ameerati-5055810014902",
+      "title": "Ameerati | Al Wataniah | Eau Perfume | Compra Perf...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=compraperfumesoriginales.com"
+    },
+    {
+      "image_url": "https://lujoperfume.com/wp-content/uploads/2023/11/Ameerati-100Ml-3.4Oz-by-Al-Wataniah-3.png",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.APpJo_w4qYgVeIOiyPxIKAHaHa&pid=15.1",
+      "source_url": "https://lujoperfume.com/producto/ameerati-3ml-al-wataniah/",
+      "title": "Ameerati | Al Wataniah | Perfumes y decants | Lujo Perfume",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=lujoperfume.com"
+    }
+  ]
+}

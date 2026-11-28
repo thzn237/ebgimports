@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:27:23.326336+00:00",
+  "group_key": "importados|al haramain|natural iris extrait de parfum",
+  "query": "\"AL HARAMAIN NATURAL IRIS EXTRAIT DE PARFUM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.bigbrands.ae/wp-content/uploads/2025/02/ahp1468_solo.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.956NM8Zb5LLHQdBmOnl3sAHaHa&pid=15.1",
+      "source_url": "https://www.bigbrands.ae/product/al-haramain-natural-iris-extrait-de-parfum-100ml/",
+      "title": "AL HARAMAIN NATURAL IRIS EXTRAIT DE PARFUM 100ML - Bigbrands",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 125,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=bigbrands.ae"
+    },
+    {
+      "image_url": "https://klassey.com.br/cdn/shop/files/6cb25bd3aa12a1265f503d7c56c49418.jpg?v=1734883123",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.BBA5EgS6_ADkHKITcCQ9uAHaHa&pid=15.1",
+      "source_url": "https://klassey.com.br/products/al-haramain-natural-iris-extrait-de-parfum-100ml",
+      "title": "Al Haramain Natural Iris Extrait De Parfum 100ml – klassey",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=klassey.com.br"
+    },
+    {
+      "image_url": "https://i5.walmartimages.cl/asr/baf55489-d5c8-4a3c-8c28-0c02bb187199.60c555070053328a3a1e4541aa0525d1.jpeg?odnHeight=2000&odnWidth=2000&odnBg=ffffff",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.Y6-xRVXQORRYYWP6PxvPCgHaHa&pid=15.1",
+      "source_url": "https://www.lider.cl/ip/perfumes-y-fragancias/perfume-al-haramain-natural-iris-extrait-de-parfum-100ml/00629110681453",
+      "title": "Perfume Al Haramain Natural Iris Extrait de Parfum 100ml | Lider",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=lider.cl"
+    },
+    {
+      "image_url": "https://i5.walmartimages.com/asr/d3a21cbf-c55d-41c4-b277-2215a18d5c36.d608102b9cc08e298bc0901c49cec1f0.jpeg?odnHeight=612&odnWidth=612&odnBg=FFFFFF",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.QzqjxzsAJj0Rf7psqVBMlgHaHa&pid=15.1",
+      "source_url": "https://www.bodegaaurrera.com.mx/ip/perfumes-y-lociones/al-haramain-natural-iris-extrait-de-parfum-100-ml-para-mujer/00629110681453",
+      "title": "Al Haramain Natural Iris Extrait de Parfum 100 ml para mujer | Bodega ...",
+      "provider": "web-ddgs",
+      "width": 612,
+      "height": 612,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=bodegaaurrera.com.mx"
+    }
+  ]
+}

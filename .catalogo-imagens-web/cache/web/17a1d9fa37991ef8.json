@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:29:29.897256+00:00",
+  "group_key": "importados|bvlgari|pour homme edt masc",
+  "query": "\"BVLGARI POUR HOMME EDT MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/sg-11134201-7rdxo-lxtqd1bx9p0p68",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.ZkqT9mtaT7JdP6EWAGS00AHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Bvlgari-Pour-Homme-EDT-Masculino-100ml-i.1111499488.18797733937",
+      "title": "Perfume Bvlgari Pour Homme EDT Masculino 100ml | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://www.giraofertas.com.br/wp-content/uploads/2017/01/banner_bvlgari_pour_homme_100ml.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.JPCgpX85YdY6jFCbLDcJtQHaHx&pid=15.1",
+      "source_url": "https://www.giraofertas.com.br/produto/perfume-bvlgari-pour-homme-eau-de-toilette/",
+      "title": "Bvlgari Pour Homme Eau de Toilette Masculino - GiraOfertas",
+      "provider": "web-ddgs",
+      "width": 918,
+      "height": 964,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=giraofertas.com.br"
+    },
+    {
+      "image_url": "https://panvelprd.vteximg.com.br/arquivos/ids/198039",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.vBnkAbBg2LBOnsn_Wkgk4gHaHa&pid=15.1",
+      "source_url": "https://www.panvel.com/panvel/bvlgari-pour-homme-eau-de-toilette-perfume-masculino-100-ml/p-10007404",
+      "title": "Bvlgari Pour Homme Eau De Toilette Perfume Masculino 100 Ml - Panvel ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=panvel.com"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_837334-MLB83226448164_042025-O-perfume-importado-masculino-bvlgari-pour-homme-edp-100ml-original-lacrado-com-selo-adipec-e-nota-fiscal-pronta-entrega-100-original.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.cg5SIZEZc6v-DAyFPEfYowHaHC&pid=15.1",
+      "source_url": "https://produto.mercadolivre.com.br/MLB-5338678116-perfume-importado-masculino-bvlgari-pour-homme-edp-100ml-original-lacrado-com-selo-adipec-e-nota-fiscal-pronta-entrega-100-original-_JM",
+      "title": "Perfume Importado Masculino Bvlgari Pour Homme Edp 100ml - Original ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 475,
+      "score": 93,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=produto.mercadolivre.com.br"
+    }
+  ]
+}

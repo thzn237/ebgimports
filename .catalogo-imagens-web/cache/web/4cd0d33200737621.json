@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:32:21.570266+00:00",
+  "group_key": "importados|giorgio armani|acqua di gioia edp fem",
+  "query": "\"GIORGIO ARMANI ACQUA DI GIOIA EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/1650/1650992/produto/210081225/acqua-di-gioia-frasco-e-caixa-dxxhpw.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.Ais2JDg2OQ4Ne5MxMkuIdAHaHa&pid=15.1",
+      "source_url": "https://www.ajoia.com.br/perfume-giorgio-armani-feminino-acqua-di-gioia-eau-de-parfum",
+      "title": "PERFUME GIORGIO ARMANI ACQUA DI GIOIA EAU DE PARFUM FEMININO - A Joia ...",
+      "provider": "web-ddgs",
+      "width": 539,
+      "height": 539,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=ajoia.com.br"
+    },
+    {
+      "image_url": "https://photos.enjoei.com.br/caixa-acqua-di-gioia-eau-de-parfum-giorgio-armani-133283268/828xN/czM6Ly9waG90b3MuZW5qb2VpLmNvbS5ici9wcm9kdWN0cy82MzE2NDE4L2MxYzdhM2JhNzU0YTY2OWFjMTY5YWE3ZTc3OGU5MTQzLmpwZw",
+      "thumbnail_url": "https://ts3.explicit.bing.net/th?id=OIP.JNtJu_J51SeHbyhAGqG8eQHaJ4&pid=15.1",
+      "source_url": "https://www.enjoei.com.br/p/caixa-acqua-di-gioia-eau-de-parfum-giorgio-armani-133283268",
+      "title": "Caixa Acqua Di Gioia Eau de Parfum Giorgio Armani | Perfume Feminino ...",
+      "provider": "web-ddgs",
+      "width": 828,
+      "height": 1104,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=enjoei.com.br"
+    },
+    {
+      "image_url": "https://images.fravega.com/f1000/140fd54264c890269f521751ef99c29b.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.nzps_xDZ2Ar9tGZ-n6c4fAHaGa&pid=15.1",
+      "source_url": "https://www.fravega.com/p/acqua-di-gioia-100-mledp-femgiorgio-armani-10000173/",
+      "title": "Acqua Di Gioia 100 ml. EDP FEM - Giorgio Armani",
+      "provider": "web-ddgs",
+      "width": 1155,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=fravega.com"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1222831/perfume_acqua_di_gioia_de_giorgio_armani_eau_de_parfum_837_1_cc23acc06e1a0f4ef8ae433222d715c8.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.zCOswG4aD074rkMyItcVyAHaHa&pid=15.1",
+      "source_url": "https://www.gladisperfumaria.com.br/feminino/giorgio-armani/perfume-acqua-di-gioia-de-giorgio-armani-eau-de-parfum",
+      "title": "Perfume Acqua di Gioia Giorgio Armani Eau de Parfum Feminino 100ml ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=gladisperfumaria.com.br"
+    }
+  ]
+}

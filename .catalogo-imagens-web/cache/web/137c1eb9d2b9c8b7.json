@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:17:35.670115+00:00",
+  "group_key": "arabes|lattafa|eternal vanille lattafa",
+  "query": "\"LATTAFA ETERNAL VANILLE LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://glissperfumes.com/9119-large_default/eternal-vanille.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.urFw3IqOLNnMHVkMdEpuCgHaHa&pid=15.1",
+      "source_url": "https://glissperfumes.com/perfumes-arabes/3044-lattafa-perfumes-eternal-vanille",
+      "title": "Perfume Lattafa Perfumes Eternal Vanille | Precio, Opiniones y Compra ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=glissperfumes.com"
+    },
+    {
+      "image_url": "https://ariaperfume.com/cdn/shop/files/zzmlateternalvani34p_1280x.jpg?v=1776374359",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.fxqwnsO4V0ZlawF7h0qd5AHaHa&pid=15.1",
+      "source_url": "https://ariaperfume.com/products/eternal-vanille-by-lattafa",
+      "title": "Eternal Vanille By Lattafa – Aria Perfume",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=ariaperfume.com"
+    },
+    {
+      "image_url": "https://perfumesoriginalescolombia.com.co/wp-content/uploads/2026/04/Eternal-Vanille-Lattafa-Originales-Colombia-600x600.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.EMWKzquSzPC4DmAUCFY_7AHaHa&pid=15.1",
+      "source_url": "https://perfumesoriginalescolombia.com.co/locion/eternal-vanille-lattafa-edp-100ml-unisex-original/",
+      "title": "Eternal Vanille Lattafa EDP 100ml Unisex Original – Perfumes Originales ...",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumesoriginalescolombia.com.co"
+    },
+    {
+      "image_url": "https://perfumeg.com/cdn/shop/files/s-l1600_6ea1a900-1896-4e50-bf0f-c79a4bc11f42_530x@2x.webp?v=1777335661",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.5YZmeV9bDYLpSxsJzl41hQHaHu&pid=15.1",
+      "source_url": "https://perfumeg.com/products/eternal-vanille-lattafa-3-4-oz-100-ml-eau-de-parfum-edp-for-him-her-sealed",
+      "title": "Eternal Vanille Lattafa 3.4 oz 100 ml Eau de Parfum EDP For Him / Her ...",
+      "provider": "web-ddgs",
+      "width": 1060,
+      "height": 1106,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumeg.com"
+    }
+  ]
+}

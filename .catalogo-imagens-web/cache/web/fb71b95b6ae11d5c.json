@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:39:03.220175+00:00",
+  "group_key": "importados|rabanne|invictus victory edp masc",
+  "query": "\"RABANNE INVICTUS VICTORY EDP MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://images-americanas.b2w.io/produtos/7209297546/imagens/perfume-paco-rabanne-invictus-victory-edp-masc-50ml/7209297546_1_xlarge.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.pc7oI_M7hVSnxoAA6Sr0bAHaHa&pid=15.1",
+      "source_url": "https://www.americanas.com.br/produto/7209297546/perfume-paco-rabanne-invictus-victory-edp-masc-50ml",
+      "title": "Perfume Paco Rabanne Invictus Victory Edp Masc 50ml em Promoção na ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=americanas.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/xp/pj/mMtARP0ljUb3cqFD.jpg",
+      "thumbnail_url": "https://ts2.explicit.bing.net/th?id=OIP.YmH2eHIEFI6dMKjUnOipaAHaFz&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Rabanne/Invictus-Victory-Elixir-78575.html",
+      "title": "Invictus Victory Elixir Rabanne Colônia - a fragrância Masculino 2023",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 940,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1255763/rabanne_kit_invictus_victory_edp_3_produtos_8937_1_2323306746c272bac2e86a09a5b64add.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.IyMwZ0bCcrrC6GoJpbZK3QHaHa&pid=15.1",
+      "source_url": "https://www.aumaperfumaria.com.br/perfumes/perfumes-masculinos/rabanne-kit-invictus-victory-edp-3-produtos",
+      "title": "RABANNE KIT INVICTUS VICTORY EDP (3 PRODUTOS) - Auma Perfumaria I As ...",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=aumaperfumaria.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/611043/invictus_victory_perfume_masculino_edp_100ml_paco_rabanne_5491_4_d1b25b29af9ae2cc8708be9ec2937404.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.0bJbKa-a4syHCL6ewpN0BAHaHa&pid=15.1",
+      "source_url": "https://www.bonaticompany.com.br/higiene-e-cuidados-pessoais/beleza-e-perfumaria/perfumaria/invictus-victory-perfume-masculino-edp-100ml-paco-rabanne-5491",
+      "title": "Invictus Victory Perfume Masculino EDP 100ml Paco Rabanne Fragrância ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=bonaticompany.com.br"
+    }
+  ]
+}

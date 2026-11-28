@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:37:17.040288+00:00",
+  "group_key": "importados|moschino|funny edt fem",
+  "query": "\"MOSCHINO FUNNY EDT FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://dcdn-us.mitiendanube.com/stores/001/958/707/products/15100413393-perfume-moschino-funny-edt-feminino-100ml-a955f83d-fe4215c01763b3187e16395895727205-1024-1024.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.7V4-Uen7TqKhPq-3xY-EewHaHa&pid=15.1",
+      "source_url": "https://www.perfumesdegrife.com.br/produtos/perfume-moschino-funny-edt-feminino-100ml/",
+      "title": "Perfume Moschino Funny! EDT Feminino 100ml",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 125,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumesdegrife.com.br"
+    },
+    {
+      "image_url": "https://www.sephora.com.br/on/demandware.static/-/Sites-masterCatalog_Sephora/pt_BR/dwaf1a2ae9/images/hi-res-BR/8011003991617_01_1500px.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.AWKe0CNX13qcJYAM1AvHIQHaHa&pid=15.1",
+      "source_url": "https://www.sephora.com.br/perfume-moschino-funny-feminino-eau-de-toilette-9090158505-9090158505.html",
+      "title": "Perfume Moschino Funny Feminino Eau de Toilette | Sephora",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=sephora.com.br"
+    },
+    {
+      "image_url": "https://fraguru.com/mdimg/perfume/social.1215.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.GF0BM4l3tO-MW5N9fRE9FQHaD0&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Moschino/Moschino-Funny-1215.html",
+      "title": "Moschino Funny! Moschino perfume - a fragrância Feminino 2007",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 620,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://cf.shopee.com.br/file/8ff5a4235581844c8070ce0f041abe78",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.j_WkI1WBhEyAcM4PBBq-eAHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/PERFUME-MOSCHINO-FUNNY-FEM-EDT-100-ML*ORIGINAL-E-LACRADO-)-i.393731840.9732017804",
+      "title": "Perfume Moschino Funny Fem Edt 100 Ml*original E Lacrado ;) | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 568,
+      "height": 568,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=shopee.com.br"
+    }
+  ]
+}

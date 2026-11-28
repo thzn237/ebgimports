@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:35:54.100098+00:00",
+  "group_key": "importados|kenzo|leau ambree edp fem",
+  "query": "\"KENZO LEAU AMBREE EDP FEM\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22KENZO+LEAU+AMBREE+EDP+FEM%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

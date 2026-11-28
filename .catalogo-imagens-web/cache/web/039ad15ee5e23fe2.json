@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:21:44.104724+00:00",
+  "group_key": "arabes|maison al hambra|infini musk maison alhambrw",
+  "query": "\"MAISON AL HAMBRA INFINI MUSK MAISON ALHAMBRW\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://m.media-amazon.com/images/I/71FfMqiKlFL._AC_SL1500_.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.vEBfcXRarIVU2JxCJfSKawHaNf&pid=15.1",
+      "source_url": "https://www.amazon.com.mx/Infini-Musk-Maison-Alhambra-Men/dp/B0CN55R2T4",
+      "title": "Infini Musk by Maison Alhambra for Men - 3.4 oz EDP Spray : Amazon.com ...",
+      "provider": "web-ddgs",
+      "width": 823,
+      "height": 1500,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=amazon.com.mx"
+    },
+    {
+      "image_url": "https://media.parfumo.com/perfume_imagery/e1/e1d5f3_infini-musk-maison-alhambra_1200.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.SzXByJ6i3q5dzvsaCReUPgHaOG&pid=15.1",
+      "source_url": "https://www.parfumo.com/Perfumes/maison-alhambra/infini-musk",
+      "title": "Infini Musk by Maison Alhambra » Reviews & Perfume Facts",
+      "provider": "web-ddgs",
+      "width": 524,
+      "height": 998,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=parfumo.com"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume/social.99849.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.GnUqEdcbpG19NW8PB2ffngHaD0&pid=15.1",
+      "source_url": "https://www.fragrantica.com/perfume/Maison-Alhambra/Infini-Musk-99849.html",
+      "title": "Infini Musk Maison Alhambra perfume - a new fragrance for women and men ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 620,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=fragrantica.com"
+    },
+    {
+      "image_url": "https://luxeperfumes.co.uk/cdn/shop/files/s-l1200_2fa5795c-0a37-4ffb-b4b0-ab1529bbb5bb.jpg?v=1751381942&width=1200",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.1pgSOAF5eX2USOuVtE5pjAHaHa&pid=15.1",
+      "source_url": "https://luxeperfumes.co.uk/products/maison-alhambra-infini-musk-100ml-eau-de-parfum-spray",
+      "title": "Maison Alhambra Infini Musk 100ml Eau De Parfum Spray – LuxePerfumes",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=luxeperfumes.co.uk"
+    }
+  ]
+}

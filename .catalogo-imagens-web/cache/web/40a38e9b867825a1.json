@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:32:49.146028+00:00",
+  "group_key": "importados|giorgio armani|my way edp fem",
+  "query": "\"GIORGIO ARMANI MY WAY EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://m.media-amazon.com/images/I/71FBnKhEAhL._AC_SL1500_.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.bu4cSmBG8oS0RSqd5P9DtwHaIL&pid=15.1",
+      "source_url": "https://www.amazon.sa/-/en/EMT-Bender-Aluminum-Conduit-Assembly/dp/B0C5YWC65F",
+      "title": "1/2” EMT Bender - Hand Bender with Head and Steel Handle - Aluminum ...",
+      "provider": "web-ddgs",
+      "width": 1357,
+      "height": 1500,
+      "score": -42,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=amazon.sa"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/I/71GXJ9cl-tL._AC_SL1500_.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.LbiBne8sI5DVECiaJ-cgVgHaEN&pid=15.1",
+      "source_url": "https://www.amazon.ca/Fuzbaxy-2-inch-Conduit-Bender-Aluminum/dp/B0C64C1Q39",
+      "title": "Fuzbaxy 1/2-inch Conduit Pipe,Conduit Hand Bender Tool for 1/2 in. EMT ...",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 852,
+      "score": -42,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=amazon.ca"
+    },
+    {
+      "image_url": "https://storage.googleapis.com/altisuite_edw/images/Klein_Tools_51606_Aluminum_Conduit_Bender_12_EMT_original_984929.jpeg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.JP9EvU53VRZPAURLvP9s4gHaHa&pid=15.1",
+      "source_url": "https://www.edwardssupply.com/tools/hand-tools/prying-and-bending-tools/conduit-benders/aluminum-conduit-bender-1/2-emt",
+      "title": "Klein Tools Inc 51606 Aluminum Conduit Bender 1/2\" EMT | Tools | Hand ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=edwardssupply.com"
+    },
+    {
+      "image_url": "https://shieldenstrut.com/wp-content/uploads/2025/04/Aluminum-Conduit-Bender-For-EMTRigid-½-¾-1.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.FZWbSLNUKBxMhMD5pzcPpQHaHa&pid=15.1",
+      "source_url": "https://shieldenstrut.com/products/conduit-bender-for-emt-rigid/",
+      "title": "Aluminum Conduit Bender for EMT/Rigid Conduit – ½”, ¾”, 1” - Shielden",
+      "provider": "web-ddgs",
+      "width": 950,
+      "height": 950,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=shieldenstrut.com"
+    }
+  ]
+}

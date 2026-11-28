@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:21:07.324511+00:00",
+  "group_key": "arabes|maison al hambra|aqua jorge di profumo alhambra",
+  "query": "\"MAISON AL HAMBRA AQUA JORGE DI PROFUMO ALHAMBRA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/6953ee4f535e8/15402836347-perfume-arabe-maison-alhambra-jorge-di-profumo-aqua-edp-100ml-6953ee5e997dc.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.plGCvwXdn56TyEVozLvF5AHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-maison-alhambra-jorge-di-profumo-aqua-edp-100ml/",
+      "title": "Comprar Perfume Arabe Maison Alhambra Jorge di Profumo Aqua EDP 100ml ...",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=brandcollectionatacado.com.br"
+    },
+    {
+      "image_url": "https://beautyperfumes.cl/cdn/shop/files/notas_olfativas_beauty_-_2025-09-24T154806.876.png?v=1758739848",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.khPp_vjet8nULlX5K0IPYwHaJQ&pid=15.1",
+      "source_url": "https://beautyperfumes.cl/products/maison-alhambra-jorge-di-profumo-aqua-edp-100ml",
+      "title": "MAISON ALHAMBRA JORGE DI PROFUMO AQUA 100ML EDP (H) – Beauty Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1350,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=beautyperfumes.cl"
+    },
+    {
+      "image_url": "https://alishaperfumes.cl/cdn/shop/files/p-6290360591131-1-cd96d4d8-18c3-45eb-a230-90d03ae35ef0.jpg?v=1776991158",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.4p-j_I_eW80bsVHY7mRyfgHaHa&pid=15.1",
+      "source_url": "https://alishaperfumes.cl/products/maison-alhambra-jorge-di-profumo-aqua-edp-100ml",
+      "title": "MAISON ALHAMBRA JORGE DI PROFUMO AQUA EDP 100ML – Alisha Perfumes",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=alishaperfumes.cl"
+    },
+    {
+      "image_url": "https://www.fresh-store.eu/104314-large_default/maison-alhambra-jorge-di-profumo-aqua-edp-m-100ml.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.v_6xPM_j9N1x5jq2atDQkAHaHa&pid=15.1",
+      "source_url": "https://www.fresh-store.eu/en/72509-maison-alhambra-jorge-di-profumo-aqua-edp-m-100ml-6290360591131.html",
+      "title": "Maison Alhambra Jorge Di Profumo Aqua EDP M 100ml",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=fresh-store.eu"
+    }
+  ]
+}

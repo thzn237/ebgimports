@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:33:33.600636+00:00",
+  "group_key": "importados|givenchy|ange ou demon le secret edp fem validade ate 12 2027",
+  "query": "\"GIVENCHY ANGE OU DEMON LE SECRET EDP FEM (VALIDADE ATÉ 12/2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://imgix.bustle.com/uploads/image/2025/3/7/f4717011/givenchy_womenswear_aw25_look_47.jpg?w=414&h=621&fit=crop&crop=focalpoint&dpr=2&fp-x=0.5&fp-y=0.1269",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.rD1quYTC7XqabucozatYkAHaLH&pid=15.1",
+      "source_url": "https://www.wmagazine.com/fashion/givenchy-sarah-burton-fall-2025-paris-fashion-week-runway-photos",
+      "title": "Givenchy’s New Designer Sarah Burton Does Fall 2025 Through the Female Gaze",
+      "provider": "web-ddgs",
+      "width": 828,
+      "height": 1242,
+      "score": 66,
+      "token_coverage": 0.375,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=3/8; domínio=wmagazine.com"
+    },
+    {
+      "image_url": "https://www.givenchy.com/coremedia/resource/image/1745460/portrait_ratio4x5/768/960/4177a9dc290019e1761057378af2fa8e/0E6C2CC6B1E121B5B58C50B6B546B8A2/givenchy-womenswear-aw25-look-09.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.PvhADijzZvUjVyiLSt_iogHaJQ&pid=15.1",
+      "source_url": "https://www.givenchy.com/int/en/cm/explore/collections/fall-winter-25-womenswear-show",
+      "title": "Fall Winter 2025 Womenswear Show | Givenchy",
+      "provider": "web-ddgs",
+      "width": 768,
+      "height": 960,
+      "score": 61,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/8; domínio=givenchy.com"
+    },
+    {
+      "image_url": "https://www.givenchy.com/coremedia/resource/blob/1840068/60df775acac1999a3ba1770c7dc094d7/fw25-1080x1350-crop-18-data.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.22UXHSOdhwLsmxjyfHJpAwHaJQ&pid=15.1",
+      "source_url": "https://www.givenchy.com/gb/en/cm?contentId=explore--campaigns--winter-25-womenswear-campaign?dclid&gad_source=7",
+      "title": "Winter 2025 Collection | Givenchy",
+      "provider": "web-ddgs",
+      "width": 2250,
+      "height": 2813,
+      "score": 61,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/8; domínio=givenchy.com"
+    },
+    {
+      "image_url": "https://assets-global.website-files.com/5cc60ba2b2ea2ebc993540be/6495a0f06408bc79e2a5e459_GIV_242_DH_RTW_FRONT_06.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.BDAPx55HY4V09Hs0GBODIgHaNK&pid=15.1",
+      "source_url": "https://www.reeditionmagazine.com/fashion/givenchy-spring-summer-2024-mens-ready-to-wear-collection",
+      "title": "Givenchy Spring - Summer 2024 Men's Ready-to-wear Collection",
+      "provider": "web-ddgs",
+      "width": 991,
+      "height": 1762,
+      "score": 55,
+      "token_coverage": 0.125,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/8; domínio=reeditionmagazine.com"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:35:56.959686+00:00",
+  "group_key": "importados|lancome|idole body cream",
+  "query": "\"LANCÔME IDOLE BODY CREAM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.vuahanghieu.com/unsafe/0x0/left/top/smart/filters:quality(90)/https://admin.vuahanghieu.com/upload/news/content/2024/04/kem-duong-the-huong-nuoc-hoa-lancome-idole-body-cream-200ml-1-jpg-1712569956-08042024165236.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.N05JGNx4ZLdShmpLm8Ux-gHaHa&pid=15.1",
+      "source_url": "https://vuahanghieu.com/kem-duong-the-huong-nuoc-hoa-lancome-idole-body-cream-200ml-ph140106",
+      "title": "Kem Dưỡng Thể Hương Nước Hoa Lancôme Idôle Body Cream 200ml | Vua Hàng Hiệu",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=vuahanghieu.com"
+    },
+    {
+      "image_url": "https://image.scifibeauty.co.uk/wm/6/6cf5ad76-96ba-477d-b4be-06742297a0ef.0c34f15c50355b136a444d9fc14aef17.jpeg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.P_dZRUxONEgwWmrXM6lqkgHaHa&pid=15.1",
+      "source_url": "https://scifibeauty.co.uk/product/lancome-idole-3-pc-gift-set-1-7oz-edp-spray-1-6oz-body-cream-0-34oz-le-parfum-spray",
+      "title": "Lancome Idole , 3 Pc Gift Set 1.7oz EDP Spray, 1.6oz Body Cream, 0.34oz ...",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=scifibeauty.co.uk"
+    },
+    {
+      "image_url": "https://res.cloudinary.com/beleza-na-web/image/upload/w_1500,f_auto,fl_progressive,q_auto:eco,w_1800,c_limit/e_trim/v1/imagens/product/20047460/73cf2360-ff46-489d-8814-0fc8c7db7a6d-conjunto-idole-lancome-feminino-eau-de-parfum-75ml-body-lotion-la-power-cream-50ml-lash-idole-2ml.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.M6EAFbClYB3weKIPWJtk0gHaE0&pid=15.1",
+      "source_url": "https://www.belezanaweb.com.br/conjunto-idole-lancome-feminino-eau-de-parfum-75ml-body-lotion-la-power-cream-50ml-lash-idole-2ml/",
+      "title": "Conjunto Idôle Lancôme Feminino | Beleza na Web",
+      "provider": "web-ddgs",
+      "width": 1678,
+      "height": 1091,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=belezanaweb.com.br"
+    },
+    {
+      "image_url": "https://a.cdnsbn.com/images/products/l/26211380903-1.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.NhayEDGH0-LppnjsqLoy3gHaHa&pid=15.1",
+      "source_url": "https://www.strawberrynet.com/en-AU/lancome-idole-scented-body-cream-200ml-6-8oz/262113",
+      "title": "Lancome Idole Scented Body Cream 200ml/6.8oz | Strawberrynet AU",
+      "provider": "web-ddgs",
+      "width": 700,
+      "height": 700,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=strawberrynet.com"
+    }
+  ]
+}

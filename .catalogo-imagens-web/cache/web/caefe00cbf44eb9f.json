@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:23:09.537759+00:00",
+  "group_key": "arabes|maison asrar|legacy asrar",
+  "query": "\"MAISON ASRAR LEGACY ASRAR\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/Disenosintitulo-2025-10-23T141710.983.png?v=1761239858&width=1214",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.7VenZNGzQL8D6B2xhlQFigHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/maison-asrar-legacy-edp-100-ml",
+      "title": "Maison Asrar Legacy EDP 100 ml – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=silkperfumes.cl"
+    },
+    {
+      "image_url": "https://www.duneperfumes.com.au/cdn/shop/files/161.png?v=1750994327&width=1946",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.LMZk6R_hG5nHfcD7EWE6-QHaHa&pid=15.1",
+      "source_url": "https://www.duneperfumes.com.au/products/legacy-100ml-edp-maison-asrar",
+      "title": "Legacy 100ml EDP - Maison Asrar – Dune Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=duneperfumes.com.au"
+    },
+    {
+      "image_url": "https://media.parfumo.com/user_imagery/77/77_a94f7ce3d5fc0f227667732f063f05461e1bf021_1200.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.cuh5tIAHlKdskzU7kTpfkQHaJ4&pid=15.1",
+      "source_url": "https://www.parfumo.com/Perfumes/maison-asrar/legacy",
+      "title": "Legacy by Maison Asrar » Reviews & Perfume Facts",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=parfumo.com"
+    },
+    {
+      "image_url": "https://media.parfumo.com/user_imagery/b7/b7_d866ecfc4da957517c5e9029b1cf76771f4d506a_1200.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.ZPmre4F7lle_oOGDvCaAZAHaLq&pid=15.1",
+      "source_url": "https://www.parfumo.com/Perfumes/maison-asrar/legacy",
+      "title": "Legacy by Maison Asrar » Reviews & Perfume Facts",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1891,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=parfumo.com"
+    }
+  ]
+}

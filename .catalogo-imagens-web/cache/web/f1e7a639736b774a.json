@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T01:58:34.846816+00:00",
+  "group_key": "arabes|al wataniah|oleo amnia al wataniah",
+  "query": "\"AL WATANIAH OLEO AMNIA AL WATANIAH\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2429/2429224/produto/400024099/f6073c610a10def061a4ee1ec35342bd-c74npobur6.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.dGYFwpEPOxvOJ2ML3BzApgHaHa&pid=15.1",
+      "source_url": "https://www.cosmeticosdaray.com.br/amnia-al-wataniah-perfume-em-oleo-concentrado-perfume-arabe-feminino-12ml",
+      "title": "Amnia Al Wataniah Perfume em Óleo Concentrado - Perfume Árabe Feminino ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=cosmeticosdaray.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88546.2x.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.dB-hnXZHQavPWPVaDRC-AQHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Al-Wataniah/Amnia-88546.html",
+      "title": "Amnia Al Wataniah perfume - a fragrância Compartilhável 2022",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://cdn.dooca.store/63020/products/am-3_640x640+fill_ffffff.jpeg?v=1717712000&webp=0",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.dzLyihepYOiYLnAFFDSu8QHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionsp.com.br/amnia-al-wataniah-100ml-compartilhavel",
+      "title": "Amnia Al Wataniah - 100ml - Compartilhável | Brand Collection SP",
+      "provider": "web-ddgs",
+      "width": 640,
+      "height": 640,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=brandcollectionsp.com.br"
+    },
+    {
+      "image_url": "https://babalooperfumes.com.br/wp-content/uploads/2024/06/762097565674d4f555d67c568cee9c648d8263ec.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.z3-JhNfdOBHUfy7W6eRfzAHaHa&pid=15.1",
+      "source_url": "https://babalooperfumes.com.br/produto/decant-amnia-al-wataniah/",
+      "title": "Decant Amnia – Al Wataniah – Perfume da Pimenta – Babaloo Perfumes",
+      "provider": "web-ddgs",
+      "width": 550,
+      "height": 550,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=babalooperfumes.com.br"
+    },
+    {
+      "image_url": "https://acdn-us.mitiendanube.com/stores/004/342/941/products/jk-perfumes-14-4c27f0bf27aea491a317296120636289-1024-1024.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.aZ0gwgqVgr6SVAA28xFQGAHaHa&pid=15.1",
+      "source_url": "https://www.jkperfumes.com.br/produtos/amnia-al-wataniah-100ml/",
+      "title": "Amnia – Al Wataniah – 100ml",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=jkperfumes.com.br"
+    }
+  ]
+}

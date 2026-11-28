@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:38:08.125375+00:00",
+  "group_key": "importados|prada|luna rossa black edp masc validade ate 12 2027",
+  "query": "\"PRADA LUNA ROSSA BLACK EDP MASC (VALIDADE ATÉ 12/2027)\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22PRADA+LUNA+ROSSA+BLACK+EDP+MASC+%28VALIDADE+AT%C3%89+12%2F2027%29%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

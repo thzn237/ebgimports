@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:20:56.258452+00:00",
+  "group_key": "arabes|lattafa|yara moi feminino lattafa",
+  "query": "\"LATTAFA YARA MOI FEMININO LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.dooca.store/181275/products/mulher-segurando-frasco-lattafa-yara-moi-perfume-pessego-caramelo-ambar-perfumes_620x620+fill_ffffff.jpg?v=1771211833&webp=0",
+      "thumbnail_url": "https://ts2.explicit.bing.net/th?id=OIP.MJJ_WVYstDtMYjPJpfUICgHaHa&pid=15.1",
+      "source_url": "https://www.ambarperfumes.com.br/produtos-lattafa-yara-moi-100ml-edp-feminino",
+      "title": "Lattafa Yara Moi 100ml Original Perfume Árabe | Ambar | Ambar Perfumes",
+      "provider": "web-ddgs",
+      "width": 620,
+      "height": 620,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=ambarperfumes.com.br"
+    },
+    {
+      "image_url": "https://perfumespremiumperu.com/wp-content/uploads/2024/08/YARA-MOI-EDP_5.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.FRqR0ikRNaC_Q_3-dTj2ugHaHa&pid=15.1",
+      "source_url": "https://perfumespremiumperu.com/product/yara-moi-by-lattafa-perfumes/",
+      "title": "Lattafa Yara Moi for Women Eau De Parfum 100ml - perfumespremiumperu.com",
+      "provider": "web-ddgs",
+      "width": 752,
+      "height": 752,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumespremiumperu.com"
+    },
+    {
+      "image_url": "https://cdn.shopify.com/s/files/1/0847/1901/0140/files/Yara_Moi_Lattafa_Eau_de_Parfum_Para_Mujer_con_su_caja.webp?v=1730491938&width=2048",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.4DmPcTcFDbN1TzZnYfGhRwHaHa&pid=15.1",
+      "source_url": "https://fragarabic.com/",
+      "title": "Perfumes Árabes - Ofertas Exclusivas - Fragarabic",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 2048,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragarabic.com"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/487119/yara_moi_lattafa_eau_de_parfum_100ml_613_2_6ab8c2cd3ea6bb6271cbdd9819bc51ee.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.arjCzT6mu2Jxy92YGbxR7gHaHa&pid=15.1",
+      "source_url": "https://www.ousamaisbrasil.com.br/perfumes-femininos/yara-moi-lattafa-eau-de-parfum-100ml",
+      "title": "Lattafa Yara Moi Eau De Parfum: O Luxo do Oriente",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=ousamaisbrasil.com.br"
+    }
+  ]
+}

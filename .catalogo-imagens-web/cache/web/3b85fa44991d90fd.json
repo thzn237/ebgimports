@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:19:21.608368+00:00",
+  "group_key": "arabes|lattafa|lattafa tharwah gold lattafa feminino",
+  "query": "\"LATTAFA LATTAFA THARWAH GOLD LATTAFA FEMININO\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_669457-MLA77275086471_062024-O.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.2PCjzDB1CxsEYMdM8GpJkAHaJ4&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-tharwah-gold-lattafa-5ml-original-feminino-fracionad/up/MLBU3825777484",
+      "title": "Perfume Tharwah Gold Lattafa 5ml Original Feminino Fracionad ...",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2667/2667788/produto/371645380/de16591cd19301d269103700cef215f8-zouat8cvig.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.ZV2UhSka-RcEcfYBr64MOAHaHa&pid=15.1",
+      "source_url": "https://www.perfumebrandcollection.com.br/perfume-arabe-lattafa-tharwah-gold-edp-100ml-unissex",
+      "title": "Perfume Árabe Lattafa Tharwah Gold EDP 100ml Unissex - Brand Collection",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumebrandcollection.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_617065-MLA77275086475_062024-O.webp",
+      "thumbnail_url": "https://ts2.explicit.bing.net/th?id=OIP.XF8jRxhbTp724oWh_i2kiAHaJ4&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-tharwah-gold-lattafa-5ml-original-feminino-fracionad/up/MLBU3825777484",
+      "title": "Perfume Tharwah Gold Lattafa 5ml Original Feminino Fracionad ...",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_645125-MLA71111289136_082023-O.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.9DgW88fhCtFQfzOtAQxL1AHaJ4&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-tharwah-gold-lattafa-5ml-original-feminino-fracionad/up/MLBU3825777484",
+      "title": "Perfume Tharwah Gold Lattafa 5ml Original Feminino Fracionad ...",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mercadolivre.com.br"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:24:42.567825+00:00",
+  "group_key": "arabes|orientica|royal monarch orientica",
+  "query": "\"ORIENTICA ROYAL MONARCH ORIENTICA\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22ORIENTICA+ROYAL+MONARCH+ORIENTICA%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

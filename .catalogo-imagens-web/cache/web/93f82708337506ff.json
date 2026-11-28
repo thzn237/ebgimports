@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:37:29.927135+00:00",
+  "group_key": "importados|moschino|toy 2 pearl edp",
+  "query": "\"MOSCHINO TOY 2 PEARL EDP\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.moschino.com/cdn/shop/files/blocco3_6a1a8ca0-393e-4a52-9b87-e2821009e81d.jpg?crop=center&v=1756396666&width=960",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.iSjO1unLoNUuHSw1aGAyRgHaJQ&pid=15.1",
+      "source_url": "https://www.moschino.com/en-gb",
+      "title": "Moschino EN | Online Boutique: Luxury Clothing and Accessories",
+      "provider": "web-ddgs",
+      "width": 960,
+      "height": 1200,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=moschino.com"
+    },
+    {
+      "image_url": "https://assets.vogue.com/photos/65d7b3c64384b4d0863843e9/master/w_2560,c_limit/00009-moschino-fall-2024-ready-to-wear-credit-gorunway.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.aZIT_2-t9ErpPfvmcnsU1AHaLH&pid=15.1",
+      "source_url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/moschino",
+      "title": "Moschino Fall 2024 Ready-to-Wear Collection | Vogue",
+      "provider": "web-ddgs",
+      "width": 2560,
+      "height": 3840,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=vogue.com"
+    },
+    {
+      "image_url": "https://s2-vogue.glbimg.com/JZG7DL6YE3NQD4oCvQw7ojb46Cw=/1600x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_5dfbcf92c1a84b20a5da5024d398ff2f/internal_photos/bs/2024/x/4/BO5IuSSaaFW9qVHJsIDg/moschino-milao-verao-2025-16-.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.YtUvMzWaB4HByMTOVG7N4wHaLH&pid=15.1",
+      "source_url": "https://vogue.globo.com/desfiles/noticia/2024/09/moschino-or-milao-or-verao-2025.ghtml",
+      "title": "Moschino | Milão | Verão 2025",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 2400,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=vogue.globo.com"
+    },
+    {
+      "image_url": "https://assets.vogue.com/photos/65d7b3c2eaa57975ebf8270a/master/w_2560,c_limit/00007-moschino-fall-2024-ready-to-wear-credit-gorunway.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.rwdan1SbYOktUCRMutiXBQHaLH&pid=15.1",
+      "source_url": "https://www.vogue.com/fashion-shows/fall-2024-ready-to-wear/moschino",
+      "title": "Moschino Fall 2024 Ready-to-Wear Collection | Vogue",
+      "provider": "web-ddgs",
+      "width": 2560,
+      "height": 3840,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=vogue.com"
+    }
+  ]
+}

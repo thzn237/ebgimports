@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:25:03.964528+00:00",
+  "group_key": "arabes|rasasi|hawas eclat rasasi",
+  "query": "\"RASASI HAWAS ECLAT RASASI\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://perfumeriaimperium.com/wp-content/uploads/2025/07/Rasasi_Hawas_Eclat-600x600.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.Cl_m6KKRCnwVymLgJETW0AHaHa&pid=15.1",
+      "source_url": "https://perfumeriaimperium.com/tienda/perfumes-para-mujer/rasasi-hawas-eclat-rasasi/",
+      "title": "Rasasi Hawas Éclat Rasasi - Afrutado Brillante | Perfumería Imperium",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 125,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumeriaimperium.com"
+    },
+    {
+      "image_url": "https://www.prideperfumes.lk/cdn/shop/files/rasasi-hawas-eclat-perfume-bottle-beside-box-against-white-background.webp?v=1757669739&width=1445",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.6yWCC9QJFEeZnyN8cxx9IgHaJR&pid=15.1",
+      "source_url": "https://www.prideperfumes.lk/products/rasasi-hawas-eclat",
+      "title": "RASASI HAWAS ECLAT – Pride Perfumes",
+      "provider": "web-ddgs",
+      "width": 1445,
+      "height": 1808,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=prideperfumes.lk"
+    },
+    {
+      "image_url": "https://perfumescardales.com.ar/wp-content/uploads/2025/07/eclat-1.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.TCTMDeh639vg8HsxCeolKQHaHa&pid=15.1",
+      "source_url": "https://perfumescardales.com.ar/tienda/perfumes/fragancias-arabes/hawas-eclat-edp-100-ml-rasasi/",
+      "title": "Hawas Eclat | EDP | 100 ml – Perfumes Cardales",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumescardales.com.ar"
+    },
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/rasasi-hawas-eclat-for-her-edp-100-ml-silk-perfumes.png?v=1784568278&width=1214",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.troHLsNQr8VTbgj846wuqgHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/rasasi-hawas-eclat-for-her-edp-100-ml",
+      "title": "Rasasi Hawas Eclat For Her EDP 100 ml – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1214,
+      "height": 1214,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=silkperfumes.cl"
+    }
+  ]
+}

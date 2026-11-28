@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:29:43.644942+00:00",
+  "group_key": "importados|calvin klein|coffret eternity edp fem locao shower gel",
+  "query": "\"CALVIN KLEIN COFFRET ETERNITY EDP FEM + LOÇÃO + SHOWER GEL\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_664016-MLB80631742623_112024-O.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.MmxGhbzXAsKaXQNVfncM9gHaHo&pid=15.1",
+      "source_url": "https://produto.mercadolivre.com.br/MLB-3906096205-coffret-calvin-klein-eternity-feminino-edp-100-ml-10-ml-loco-corporal-original-selo-de-importaco-_JM",
+      "title": "Coffret Calvin Klein Eternity Feminino Edp 100 Ml + 10 Ml + Loção ...",
+      "provider": "web-ddgs",
+      "width": 485,
+      "height": 500,
+      "score": 78,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/6; domínio=produto.mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://cdn.vnda.com.br/dolcevitaperfumes/2021/11/26/12_11_3_340_KitEternityforWomenCalvinKleinPerfumeFemininoEaudeParfum100mlLooCorporal100mlTravelSize10ml.jpg?v=1637942226",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.GwsZD9kL-AFfER8LgSUxpQHaHa&pid=15.1",
+      "source_url": "https://www.dolcevitaperfumes.com.br/produto/kit-eternity-for-women-calvin-klein-perfume-feminino-eau-de-parfum-100ml-locao-corporal-100ml-travel-size-10ml-6296",
+      "title": "Kit Eternity for Women Calvin Klein Perfume Feminino Eau-de-Parfum ...",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=3/6; domínio=dolcevitaperfumes.com.br"
+    },
+    {
+      "image_url": "https://www.lodoro.cl/cdn/shop/files/01CTYCKLETERNEPWS3100.png?v=1749920235&width=1080",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.7JKww2MI2xVb8-jxMLBy-gHaHa&pid=15.1",
+      "source_url": "https://www.lodoro.cl/products/calvin-klein-eternity-women-edp-100-ml-10-ml-shower-gel-100-ml-set-3-pcs",
+      "title": "Perfume Calvin Klein Eternity Women Edp 100 Ml + 10 Ml + Shower Gel 100 ...",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=3/6; domínio=lodoro.cl"
+    },
+    {
+      "image_url": "https://cdn11.bigcommerce.com/s-y76gmm/images/stencil/1280x1280/products/175276/339504/Coty-CK455040-Calvin-Klein-Eternity-Gift-Set-for-Men-2-Piece_b66241d2-12e5-4bff-83d5-f8ea307519e5.de1bbe82c80da4294eb0fb608afe9517__97161.1775061983.jpg?c=2",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.g6uq62lsz8nZTV4M1QqB_gHaF3&pid=15.1",
+      "source_url": "https://www.eauyesny.com/calvin-klein-eternity-2pc-gift-set-for-men-50ml-edt-100ml-shower-gel/",
+      "title": "Calvin Klein Eternity 2pc Gift Set For Men 50ml EDT + 100ml Shower Gel",
+      "provider": "web-ddgs",
+      "width": 1280,
+      "height": 1014,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=3/6; domínio=eauyesny.com"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:41:38.712441+00:00",
+  "group_key": "importados|yves saint laurent|myslf edp masc",
+  "query": "\"YVES SAINT LAURENT MYSLF EDP MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_674831-MLA100371114369_122025-O.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.Sc06BxQpPVNXmW1m9EDrZwHaNJ&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-masculino-yves-saint-laurent-myslf-le-parfum-60ml-spray/p/MLB45600512",
+      "title": "Perfume Masculino Yves Saint Laurent MYSLF Le Parfum 60ml Spray | Frete ...",
+      "provider": "web-ddgs",
+      "width": 563,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_705997-MLA76614941088_062024-O.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.-B2LMu835qqmKZL2zTCAoAHaNL&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/yves-saint-laurent-myslf-edp-perfume-masculino-100ml-volume-da-unidade-100-ml/p/MLB29084275",
+      "title": "Yves Saint Laurent Myslf Edp - Perfume Masculino 100ml Volume da ...",
+      "provider": "web-ddgs",
+      "width": 562,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://paguemenos.vtexassets.com/arquivos/ids/919804-800-auto?v=638594234063730000&width=800&height=auto&aspect=true",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.PofsFDf16VjvyUvQf5kHjAHaHa&pid=15.1",
+      "source_url": "https://www.extrafarma.com.br/yves-saint-laurent-myslf-eau-de-parfum-perfume-masculino-60ml-w1l715276140d813/p",
+      "title": "Yves Saint Laurent MYSLF Eau de Parfum - Perfume Masculino 60ml ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=extrafarma.com.br"
+    },
+    {
+      "image_url": "https://photos.enjoei.com.br/perfume-myslf-edp-100ml-135628529/828xN/czM6Ly9waG90b3MuZW5qb2VpLmNvbS5ici9wcm9kdWN0cy8xNDU0MzU4OS82YjgwMGI5NmMyNTllOWUyZDkwZjNkY2I5Yjg2MzU5Zi5qcGc",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.-IzjChvvZEhyYB4Zdv--YgHaNK&pid=15.1",
+      "source_url": "https://www.enjoei.com.br/p/perfume-myslf-edp-100ml-135628529",
+      "title": "Perfume Myslf Edp 100ml | Perfume Masculino Yves Saint Laurent Usado ...",
+      "provider": "web-ddgs",
+      "width": 828,
+      "height": 1472,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=enjoei.com.br"
+    }
+  ]
+}

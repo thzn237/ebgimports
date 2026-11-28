@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:20:28.060146+00:00",
+  "group_key": "arabes|lattafa|sugar crown ameerat al arab lattafa",
+  "query": "\"LATTAFA SUGAR CROWN AMEERAT AL ARAB LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://perfumesanisha.com/cdn/shop/files/3_cb508022-86d2-4a55-bba6-add2dff68b97.jpg?v=1765977560&width=800",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.3eIxiCUZyg4a1zLMGDFtIwHaHa&pid=15.1",
+      "source_url": "https://perfumesanisha.com/products/perfume-ameerat-al-arab-sugar-crown-100ml-lattafa",
+      "title": "PERFUME AMEERAT AL ARAB SUGAR CROWN 100ML – LATTAFA",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=perfumesanisha.com"
+    },
+    {
+      "image_url": "https://imperian.co.uk/cdn/shop/files/ameerat-al-arab-sugar-crown-perfume-asdaaf-by-lattafa.png?v=1771435233",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.XPC5p2UHSHir_YsLxg1GngHaHa&pid=15.1",
+      "source_url": "https://imperian.co.uk/products/ameerat-al-arab-sugar-crown-perfume-asdaaf-by-lattafa",
+      "title": "Ameerat Al Arab Sugar Crown Perfume 100ml EDP Asdaaf by Lattafa",
+      "provider": "web-ddgs",
+      "width": 4096,
+      "height": 4096,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=imperian.co.uk"
+    },
+    {
+      "image_url": "https://i.otto.de/i/otto/47f6a6d5-2a0a-5aa4-b4fd-f870c3f7aa33/lattafa-eau-de-parfum-asdaaf-ameerat-al-arab-sugar-crown-eau-de-parfum.jpg?$formatz$",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.u7fzh5OEcYyGFy7kSlOURAHaHa&pid=15.1",
+      "source_url": "https://www.otto.de/p/lattafa-eau-de-parfum-asdaaf-ameerat-al-arab-sugar-crown-eau-de-parfum-S01GB06R/",
+      "title": "Lattafa Eau de Parfum Asdaaf Ameerat Al Arab SUGAR CROWN Eau de Parfum",
+      "provider": "web-ddgs",
+      "width": 960,
+      "height": 960,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=otto.de"
+    },
+    {
+      "image_url": "https://atacadousa.com.py/3426-large_default/perfume-lattafa-ameerat-al-arab-sugar-crown-100ml.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.Ycyvvj3ETNzKmAU-sAKDpgHaHa&pid=15.1",
+      "source_url": "https://atacadousa.com.py/perfumes/12210-perfume-lattafa-ameerat-al-arab-sugar-crown-100ml.html",
+      "title": "PERFUME LATTAFA AMEERAT AL ARAB SUGAR CROWN 100ML",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=atacadousa.com.py"
+    }
+  ]
+}

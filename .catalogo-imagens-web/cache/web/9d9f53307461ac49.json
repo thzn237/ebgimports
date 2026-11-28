@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:41:17.157101+00:00",
+  "group_key": "importados|versace|versace eros parfum masc",
+  "query": "\"VERSACE VERSACE EROS PARFUM MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1251682/kit_versace_eros_parfum_2519_2_7c247128653c9a99940d2190aad15245.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.fCRxKGU8mpmUDSGQqtFSRQHaJQ&pid=15.1",
+      "source_url": "https://www.iconicperfumes.com.br/perfumes-masculinos/kit-versace-eros-parfum",
+      "title": "Iconic Perfumes | Loja Oficial",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1350,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=iconicperfumes.com.br"
+    },
+    {
+      "image_url": "https://limalimon.com.py/wp-content/uploads/2023/02/2097.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.9d2VxpW0HanTacLb1TyHXwHaHa&pid=15.1",
+      "source_url": "https://limalimon.com.py/comprar/kit-versace-eros-edp-100-ml-3-pzas/",
+      "title": "KIT VERSACE EROS MASC EDP 100 ML 3 PZAS - LIMA LIMÓN",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=limalimon.com.py"
+    },
+    {
+      "image_url": "https://puntotienda.com.py/wp-content/uploads/2023/11/796237.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.iowzQz6XIhkVZvbkqubCzAHaHa&pid=15.1",
+      "source_url": "https://puntotienda.com.py/comprar/kit-versace-eros-edp-100-ml-necesser-3-pzas/",
+      "title": "KIT VERSACE EROS MASC EDP 100 ML NECESSER 3 PZAS - Punto Tienda",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=puntotienda.com.py"
+    },
+    {
+      "image_url": "https://res.cloudinary.com/beleza-na-web/image/upload/w_1500,f_auto,fl_progressive,q_auto:eco,w_1800,c_limit/e_trim/v1/imagens/product/20069904/309bea72-e20b-4801-aff4-d346a39ca3a5-20069904-versace-eros-hm-edp100ml-sg150ml-edp10ml.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.AOAOjWD6mZmR2QK25lNFVAHaFR&pid=15.1",
+      "source_url": "https://www.belezanaweb.com.br/conjunto-eros-versace-masculino-3-produtos/",
+      "title": "Conjunto Eros Versace Masculino | Beleza na Web",
+      "provider": "web-ddgs",
+      "width": 1676,
+      "height": 1195,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=belezanaweb.com.br"
+    }
+  ]
+}

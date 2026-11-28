@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:21:15.996903+00:00",
+  "group_key": "arabes|maison al hambra|azure jean lowe alhambra",
+  "query": "\"MAISON AL HAMBRA AZURE JEAN LOWE ALHAMBRA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.isramorenoperfumes.com/cdn/shop/files/MAISONALHAMBRAJEANLOWEAZURE.jpg?v=1753131769&width=1445",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.u6OjBzMEhiZMEk3ydWIH0gHaHa&pid=15.1",
+      "source_url": "https://www.isramorenoperfumes.com/products/maison-alhambra-jean-lowe-azure-edp-100ml",
+      "title": "MAISON ALHAMBRA JEAN LOWE AZURE EDP 100ML – isra morenoshop",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=isramorenoperfumes.com"
+    },
+    {
+      "image_url": "https://www.nmperfumerias.cl/cdn/shop/files/LattafaAsadEDP12MLTravelSpay_13_8cd57837-8628-4869-9a55-7cd54b2f89e8.jpg?v=1766851137&width=2000",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.gMl9KkCrE0JKu8jAZvmHhgHaHa&pid=15.1",
+      "source_url": "https://www.nmperfumerias.cl/products/jean-lowe-azure-maison-alhambra-100ml-unisex-edp",
+      "title": "Jean Lowe Azure Maison Alhambra",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=nmperfumerias.cl"
+    },
+    {
+      "image_url": "https://perfumeland.co.za/wp-content/uploads/2026/02/leanloweazure1.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.i6sOqaPDgXDeGg5DXmI-dgHaHa&pid=15.1",
+      "source_url": "https://perfumeland.co.za/alhambra-jean-lowe-azure-100-ml-eau-de-parfum-citrus-fresh-scent/",
+      "title": "Maison Alhambra Jean Lowe Azure 100 ml Eau De Parfum Citrus Fresh scent ...",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=perfumeland.co.za"
+    },
+    {
+      "image_url": "https://dcperfumes.ae/wp-content/uploads/2026/01/Jean-Lowe-Azure-Maison-Alhambra-2-800x800.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.zWN54vKpeNJIqafWZjhTiwHaHa&pid=15.1",
+      "source_url": "https://dcperfumes.ae/product/jean-lowe-azure-maison-alhambra/",
+      "title": "Jean Lowe Azure Maison Alhambra - 100 ml - DC Perfumes",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=dcperfumes.ae"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:22:09.722881+00:00",
+  "group_key": "arabes|maison al hambra|leonie maison alhambra",
+  "query": "\"MAISON AL HAMBRA LÉONIE MAISON ALHAMBRA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/66d0840e6153d/perfume-arabe-maison-alhambra-leonie-feminino-edp-100ml-2-68dd5cf0eaea9.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.OAuilrPY9RX6ce1ffkKhEgHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-maison-alhambra-leonie-feminino-edp-100ml/",
+      "title": "Perfume Arabe Maison Alhambra Léonie Feminino EDP 100ml - a partir de R ...",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=brandcollectionatacado.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1251682/maison_alhambra_leonie_2417_2_ad4a0028927defecc98e9e0a61dec9e4.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.rUoAKJJ97-zJjp4KYd7J5AHaJQ&pid=15.1",
+      "source_url": "https://www.iconicperfumes.com.br/perfumes-arabes/maison-alhambra-leonie",
+      "title": "Iconic Perfumes | Loja Oficial",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1350,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=iconicperfumes.com.br"
+    },
+    {
+      "image_url": "https://multimarcasperfumes.cl/cdn/shop/files/4_a4eae9ea-97a9-4c2f-be72-2a4e9e2a6d4c_2048x.jpg?v=1728578638",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.NcrY-E2zEkoKlj81WMydNgHaHa&pid=15.1",
+      "source_url": "https://multimarcasperfumes.cl/products/leonie-edp-100-ml-unisex-maison-alhambra",
+      "title": "Leonie EDP 100 ML Unisex - Maison Alhambra - (Inspirado En Libre ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=multimarcasperfumes.cl"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1438726/perfume_rabemaison_alhambra_lonie100ml_2_20260325121248_04fac8812cf6.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.PAWLIbluX0j1TeyV8ilX-AHaHa&pid=15.1",
+      "source_url": "https://www.nardopuro.com.br/perfumes/perfume-arabe-maison-alhambra-leonie-100ml",
+      "title": "Perfume Árabe Maison Alhambra Léonie 100ml - Fragrância Floral e Amadeirada",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=nardopuro.com.br"
+    }
+  ]
+}

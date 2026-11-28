@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:49:33.321968+00:00",
+  "group_key": "arabes|armaf|club de nuit untold armaf feminino",
+  "query": "\"ARMAF CLUB DE NUIT UNTOLD ARMAF FEMININO\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.cityperfume.com.au/assets/alt_1/AR214.png?20250114082117",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.157fXcPuDxGPSeyJ41sG9AHaHT&pid=15.1",
+      "source_url": "https://www.cityperfume.com.au/Armaf-Club-De-Nuit-Untold-EDP-105ml",
+      "title": "Armaf Club De Nuit Untold EDP 105ml | City Perfume - Authorised ...",
+      "provider": "web-ddgs",
+      "width": 781,
+      "height": 770,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=cityperfume.com.au"
+    },
+    {
+      "image_url": "https://cierraperfumes.com/cdn/shop/files/ARMAF_CLUB_DE_NUIT_UNTOLD_EDP_105ML_U.png?v=1770563614&width=1200",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.Y_wI2TuU5G8nUcAs6aS5JgHaHa&pid=15.1",
+      "source_url": "https://cierraperfumes.com/products/armaf-club-de-nuit-untold-edp-105ml-u",
+      "title": "Armaf, Club De Nuit Untold Edp 105Ml U – Cierra Perfumes - Home of ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=cierraperfumes.com"
+    },
+    {
+      "image_url": "https://perfumeclubdenuit.com/images/product_untold.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.axVY8I4HncN-eSK_60oZ4wHaJD&pid=15.1",
+      "source_url": "https://perfumeclubdenuit.com/mujer",
+      "title": "Perfume Club de Nuit Women | Fragancia Mujer Armaf",
+      "provider": "web-ddgs",
+      "width": 900,
+      "height": 1100,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=perfumeclubdenuit.com"
+    },
+    {
+      "image_url": "https://cdn.dooca.store/181275/products/frasco-perfume-arabe-untold-armaf-original-loja-ambarjpg_640x640+fill_ffffff.jpg?v=1770254386&webp=0",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.Zyz7kNUshCm_TwZ4L4h-iAHaHa&pid=15.1",
+      "source_url": "https://www.ambarperfumes.com.br/produtos-armaf-club-de-nuit-untold-105ml-edp-masculino",
+      "title": "Club de Nuit Untold Armaf 105ml Original | Ambar Perfumes | Ambar Perfumes",
+      "provider": "web-ddgs",
+      "width": 640,
+      "height": 640,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=ambarperfumes.com.br"
+    },
+    {
+      "image_url": "https://lajolieperfumes.com/wp-content/uploads/2023/07/Armaf-Club-De-Nuit-Untold-la-jolie-perfumes05.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.eck7aP48zjP64m2v7KkGhgHaHa&pid=15.1",
+      "source_url": "https://lajolieperfumes.com/product/armaf-club-de-nuit-untold-105ml/",
+      "title": "Armaf Club De Nuit Untold 105ml - La Jolie Perfumes",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=lajolieperfumes.com"
+    }
+  ]
+}

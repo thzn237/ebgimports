@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:17:46.571144+00:00",
+  "group_key": "arabes|lattafa|fakhar rose feminino lattafa",
+  "query": "\"LATTAFA FAKHAR ROSE FEMININO LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/677d3ea429b52/15317985119-perfume-arabe-feminino-lattafa-fakhar-rose-edp-100ml-5-677d3eb42e2b1.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.4XLIc3QD6fR4JBjpEhxSwAHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-feminino-lattafa-fakhar-rose-edp-100ml/",
+      "title": "Perfume Arabe Feminino Lattafa Fakhar Rose EDP 100ml - a partir de R$237,40",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=brandcollectionatacado.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/sg-11134201-8262s-mjjidg5wsq9s8e",
+      "thumbnail_url": "https://ts4.explicit.bing.net/th?id=OIP.Bscf3ZumLvY5tHhlY-l3xAHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Lattafa-Fakhar-Rose-Feminino-EDP-100ml-–-Original-Lacrado-Floral-Intenso-e-Longa-Duração-i.1715990861.58253386337",
+      "title": "Perfume Lattafa Fakhar Rose Feminino EDP 100ml – Original Lacrado ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mf4kqh8rlk3r6a",
+      "thumbnail_url": "https://ts3.explicit.bing.net/th?id=OIP.h7MjggolfSIkdbzcUD6piAHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Lattafa-Fakhar-Rose-Eau-de-Parfum-Feminino-100ML-i.1117041089.23798932427",
+      "title": "Perfume Lattafa Fakhar Rose Eau de Parfum Feminino 100ML | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://fraganzi.com/cdn/shop/files/fakhar-rose_lattafa_100_ml_caracteristicas.jpg?v=1743778774&width=1080",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.cjaDQLXuSkJ4r_jCuFyzIQHaHa&pid=15.1",
+      "source_url": "https://fraganzi.com/products/fakhar-rose-100-ml",
+      "title": "Fakhar Rose de Lattafa 100ml - Perfume Floral Femenino con Toques ...",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fraganzi.com"
+    }
+  ]
+}

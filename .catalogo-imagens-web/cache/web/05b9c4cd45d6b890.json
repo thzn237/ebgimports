@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:16:52.357966+00:00",
+  "group_key": "arabes|lattafa|body mist fakhar rose lattafa",
+  "query": "\"LATTAFA BODY MIST FAKHAR ROSE LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_678157-MLB89220334976_082025-O.webp",
+      "thumbnail_url": "https://ts2.explicit.bing.net/th?id=OIP.TaNUpiYSa9L3rw_A3EMMawAAAA&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-lattafa-mist-fakhar-rose-fem-250ml/up/MLBU3343120037",
+      "title": "Perfume Lattafa Mist Fakhar Rose Fem 250ml | Frete grátis",
+      "provider": "web-ddgs",
+      "width": 132,
+      "height": 500,
+      "score": 81,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://acdn-us.mitiendanube.com/stores/004/420/260/products/perfume-femino-fakhar-rose-5-bb23e1a0883ee5e40217355740202280-1024-1024.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.6tIudAhkXxFMda_Xrd42AQHaHa&pid=15.1",
+      "source_url": "https://samadiperfumes.com.br/produtos/perfume-feminino-fakhar-rose-edp-lattafa/",
+      "title": "Perfume Arabe Feminino Fakhar Rose Perfume da Sereia",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=samadiperfumes.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/tg/ci/5oVgg97D51IZ5yyG.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.NUzAWYQdqRKW7BEcevOK9gHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Lattafa-Perfumes/Fakhar-Rose-70466.html",
+      "title": "Fakhar Rose Lattafa Perfumes perfume - a fragrância Feminino 2022",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 2000,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_865939-MLB85291990408_062025-O.webp",
+      "thumbnail_url": "https://ts3.explicit.bing.net/th?id=OIP.wKLRPCZN9_nrQhWONxw3ugHaHa&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-fakhar-rose-lattafa-100ml-feminino-original-floral-arabe-com-fixacao-intensa-perfume-da-sereia-seducao-no-frasco/up/MLBU3201595517",
+      "title": "Perfume Fakhar Rose Lattafa 100ml Feminino Original Floral Árabe Com ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=mercadolivre.com.br"
+    }
+  ]
+}

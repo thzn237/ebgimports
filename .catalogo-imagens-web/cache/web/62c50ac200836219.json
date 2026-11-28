@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T15:51:10.415198+00:00",
+  "group_key": "arabes|bidaya|elliur bidaya",
+  "query": "\"BIDAYA ELLIUR BIDAYA\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22BIDAYA+ELLIUR+BIDAYA%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

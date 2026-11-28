@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:23:48.148745+00:00",
+  "group_key": "arabes|maison asrar|treasure maison asrar",
+  "query": "\"MAISON ASRAR TREASURE MAISON ASRAR\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://m.media-amazon.com/images/I/71jfPw0gkgL._AC_SX679_.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.FueXK7HcqXOkxUNsbkm4kwHaMi&pid=15.1",
+      "source_url": "https://www.amazon.se/-/en/MAISON-ASRAR-Treasure-perfume-100ml/dp/B0CH52KR4P",
+      "title": "MAISON ASRAR Treasure edp perfume 100ml : Amazon.se: Beauty",
+      "provider": "web-ddgs",
+      "width": 679,
+      "height": 1149,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=amazon.se"
+    },
+    {
+      "image_url": "https://perfumespassion.com/wp-content/uploads/2026/03/5ABBDDBF-24BC-4CC2-BC99-61049096F30B-600x806.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.1V17Ehox1YEl-oW4WPTwZwHaJ8&pid=15.1",
+      "source_url": "https://perfumespassion.com/product/treasure-by-maison-asrar-eau-de-parfum-100ml/",
+      "title": "Treasure by Maison Asrar – Eau De Parfum 100ml | Perfume Passion",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 806,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfumespassion.com"
+    },
+    {
+      "image_url": "https://perfumeoriental.com/cdn/shop/files/maison-asrar-treasure-edp-u-100ml-perfume-oriental.webp?v=1766501837&width=1946",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.oSW36IrZFZthUzzZdFvOMgHaHa&pid=15.1",
+      "source_url": "https://perfumeoriental.com/products/maison-asrar-treasure-edp-100ml",
+      "title": "MAISON ASRAR TREASURE-edp-100ml | Perfume Oriental Arabe",
+      "provider": "web-ddgs",
+      "width": 700,
+      "height": 700,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfumeoriental.com"
+    },
+    {
+      "image_url": "https://zaoud.it/cdn/shop/files/treasure-perfume-bottle-with-box-against-white-background.jpg?v=1729064345&width=1946",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.yhECiD6_A-mjo4Za412UVgHaJQ&pid=15.1",
+      "source_url": "https://zaoud.it/products/maison-asrar-treasure",
+      "title": "Maison Asrar TREASURE Edp 100 ML",
+      "provider": "web-ddgs",
+      "width": 1474,
+      "height": 1844,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=zaoud.it"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:34:34.343193+00:00",
+  "group_key": "importados|issey miyake|coffret issey miyake edt masc shower gel",
+  "query": "\"ISSEY MIYAKE COFFRET ISSEY MIYAKE EDT MASC + SHOWER GEL\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.vnda.com.br/dolcevitaperfumes/2026/04/10/16_02_06_304_3423222119683-16043240.jpg?v=1775847726",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.K1ePeBBYop-TjhT2XdPYyQHaHa&pid=15.1",
+      "source_url": "https://www.dolcevitaperfumes.com.br/produto/kit-l-eau-d-issey-pour-homme-issey-miyake-eau-de-toilette-perfume-masculino-125ml-10ml-shower-gel-50ml-13848",
+      "title": "Kit L'Eau d'Issey Pour Homme Issey Miyake Eau de Toilette Perfume ...",
+      "provider": "web-ddgs",
+      "width": 900,
+      "height": 900,
+      "score": 91,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=dolcevitaperfumes.com.br"
+    },
+    {
+      "image_url": "http://acdn.mitiendanube.com/stores/002/414/181/products/whatsapp-image-2024-04-02-at-3-39-23-pm-5fe5d959fc913395f217120832433835-640-0.jpeg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.-EMqc3QS_-40VDuH51oh0gHaJ3&pid=15.1",
+      "source_url": "https://www.jbarrosimports.com.br/produtos/kit-issey-miyake-leau-dissey-masculino-perfume-100ml-perfume-15ml-shower-gel-50ml/",
+      "title": "Kit de perfume masculino Issey Miyake L'eau D'issey com 3 peças",
+      "provider": "web-ddgs",
+      "width": 640,
+      "height": 853,
+      "score": 83,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=jbarrosimports.com.br"
+    },
+    {
+      "image_url": "https://product-data.raiadrogasil.io/images/18922057.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.q4On5NUe6CEN5LoaZGSVCgHaHa&pid=15.1",
+      "source_url": "https://www.drogasil.com.br/kit-issey-miyake-l-039eau-d-039issey-masculino-eau-de-toilette-75ml-shower-gel-50ml-1455364.html",
+      "title": "Kit Issey Miyake L'Eau D'Issey Masculino - Eau de Toilette 75Ml ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 83,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=drogasil.com.br"
+    },
+    {
+      "image_url": "https://kiero.com.py/wp-content/uploads/2025/08/Kit-Perfume-Issey-Miyake-Leau-Dissey-EDT-100mL10mLShower-Gel-50mL-Masculino.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.8qaffRfF14Gd0YfuzdVimgHaHa&pid=15.1",
+      "source_url": "https://kiero.com.py/comprar/kit-perfume-issey-miyake-leau-dissey-edt-100ml10mlshower-gel-50ml-masculino/",
+      "title": "Kit Perfume Issey Miyake L'eau D'issey EDT 100mL+10mL+Shower Gel 50mL ...",
+      "provider": "web-ddgs",
+      "width": 616,
+      "height": 616,
+      "score": 83,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=kiero.com.py"
+    }
+  ]
+}

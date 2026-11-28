@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:27:07.525233+00:00",
+  "group_key": "importados|al haramain|coffret amber oud gold edition deo",
+  "query": "\"AL HARAMAIN COFFRET AMBER OUD GOLD EDITION + +DEO\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.perfumesecompanhia.pt/dw/image/v2/BGXV_PRD/on/demandware.static/-/Sites-master-catalog-pc/default/dwd26f5fcb/images/hi-res/P11/435676_356720.jpg?sw=1080&sh=1080&sm=fit",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.MYyZDiyzMlSvcE8LV-9ebwHaHa&pid=15.1",
+      "source_url": "https://www.perfumesecompanhia.pt/pt/al-haramain-amber-oud-gold-edition-eau-de-parfum/78631M.html",
+      "title": "Amber Oud Gold Edition Eau de Parfum - Al Haramain | Perfumes e Companhia",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/6; domínio=perfumesecompanhia.pt"
+    },
+    {
+      "image_url": "https://perfumescardales.com.ar/wp-content/uploads/2025/02/Perfumes-Decants-42.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.SH573VpEP9LV0VxVT1f8-AHaHa&pid=15.1",
+      "source_url": "https://perfumescardales.com.ar/tienda/perfumes/fragancias-arabes/amber-oud-gold-edition-edp-200-ml-al-haramain/",
+      "title": "Amber Oud Gold Edition | EDP | 200 ml – Perfumes Cardales",
+      "provider": "web-ddgs",
+      "width": 1654,
+      "height": 1654,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/6; domínio=perfumescardales.com.ar"
+    },
+    {
+      "image_url": "https://compraperfumesoriginales.com/product-images/amber-oud-gold-edition-6291100131587.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.QKB4T-Kk-KHjBwvHFed8bQHaHa&pid=15.1",
+      "source_url": "https://compraperfumesoriginales.com/producto/amber-oud-gold-edition-6291100131587",
+      "title": "Amber Oud Gold Edition | Al Haramain | Eau Perfume...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/6; domínio=compraperfumesoriginales.com"
+    },
+    {
+      "image_url": "https://cdn.notinoimg.com/social/al-haramain/6291106813050_01-o/amber-oud-gold-edition-extreme___230106.jpg",
+      "thumbnail_url": "https://ts2.explicit.bing.net/th?id=OIP.6BUWzQQ2QZDUMY_j18sTtQHaD4&pid=15.1",
+      "source_url": "https://www.notino.co.uk/al-haramain/amber-oud-gold-edition-extreme-gift-set-i-unisex/",
+      "title": "Al Haramain Amber Oud Gold Edition Extreme gift set unisex | notino.co.uk",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 630,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/6; domínio=notino.co.uk"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:26:08.038810+00:00",
+  "group_key": "arabes|rayhaan|rayhaan nocturno elixir",
+  "query": "\"RAYHAAN RAYHAAN NOCTURNO ELIXIR\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.eliteperfumes.cl/cdn/shop/files/rayhaan-1240880382.png?v=1780078930&width=1214",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.J2m4mgx0MyZxFYgDJUMINwHaHa&pid=15.1",
+      "source_url": "https://www.eliteperfumes.cl/products/rayhaan-rayhaan-nocturno-elixir-edp-100-ml-h",
+      "title": "Rayhaan Nocturno Elixir EDP 100 ML (H) – Elite Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 125,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=eliteperfumes.cl"
+    },
+    {
+      "image_url": "https://perfumeshop.com.bd/wp-content/uploads/2026/04/66941-800x800.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.ZFB_CA1x6Ps1fWQZpghBOQHaHa&pid=15.1",
+      "source_url": "https://perfumeshop.com.bd/shop/rayhaan-nocturno-elixir/",
+      "title": "Buy Rayhaan Nocturno Elixir EDP 100ml | Original Men's Fragrance BD",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumeshop.com.bd"
+    },
+    {
+      "image_url": "https://perfumesagustin.cl/3485-large_default/perfume-rayhaan-nocturno-elixir-100-ml-edp.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.schTHOwY5Dyfgu0IUEIVXwHaHa&pid=15.1",
+      "source_url": "https://perfumesagustin.cl/inicio/2018-perfume-rayhaan-nocturno-elixir-100-ml-edp.html",
+      "title": "Perfume - Rayhaan Nocturno Elixir 100 ml EDP",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumesagustin.cl"
+    },
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/rayhaan-nocturno-elixir-edp-100ml-silk-perfumes.png?v=1781968027&width=1214",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.1bi1-IkHoppcHijMuELqtAHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/rayhaan-nocturno-elixir-edp-100-ml",
+      "title": "Rayhaan Nocturno Elixir EDP 100 ml – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=silkperfumes.cl"
+    }
+  ]
+}

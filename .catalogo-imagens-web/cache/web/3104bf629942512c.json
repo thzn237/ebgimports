@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:27:10.299972+00:00",
+  "group_key": "importados|al haramain|l aventure blanche edp",
+  "query": "\"AL HARAMAIN L'AVENTURE BLANCHE EDP\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://i3.ytimg.com/vi/uFetB9Dbyrs/maxresdefault.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.qaP3NVOUEAqy2Zu5a7vfQwHaEK&pid=15.1",
+      "source_url": "https://zakruti.com/fanjoy/ice_and_fire/video-8228",
+      "title": "BATMAN ARKHAM ASYLUM REMASTERED PS5 Gameplay Walkthrough Part 1 FULL ...",
+      "provider": "web-ddgs",
+      "width": 1280,
+      "height": 720,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=zakruti.com"
+    },
+    {
+      "image_url": "https://i.ytimg.com/vi/Ts2vc0XtYhk/maxresdefault.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.3TFgMHj9jQUONjiCzW757wHaEK&pid=15.1",
+      "source_url": "https://www.youtube.com/watch?v=Ts2vc0XtYhk",
+      "title": "Batman: Arkham Asylum Remastered (PS5) 4K HDR Gameplay - YouTube",
+      "provider": "web-ddgs",
+      "width": 1280,
+      "height": 720,
+      "score": -85,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=youtube.com"
+    },
+    {
+      "image_url": "https://i.ytimg.com/vi/IvbUdAuSuB4/maxresdefault.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.z8461Y7948HtlG72q3_qMQHaEK&pid=15.1",
+      "source_url": "https://www.youtube.com/watch?v=IvbUdAuSuB4",
+      "title": "BATMAN ARKHAM ASYLUM REMASTERED PS5 Walkthrough Gameplay Part 1 - No ...",
+      "provider": "web-ddgs",
+      "width": 1280,
+      "height": 720,
+      "score": -85,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=youtube.com"
+    },
+    {
+      "image_url": "https://i.ytimg.com/vi/nvC1BAh_Yac/maxresdefault.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.4m9tFc19HOS8v9N17Pj2ogHaEK&pid=15.1",
+      "source_url": "https://www.youtube.com/watch?v=nvC1BAh_Yac",
+      "title": "BATMAN PS5 Gameplay 4K ULTRA HD DC SUPERHERO - Batman Arkham Asylum ...",
+      "provider": "web-ddgs",
+      "width": 1280,
+      "height": 720,
+      "score": -85,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=youtube.com"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:36:55.638172+00:00",
+  "group_key": "importados|michael kors|pour homme absolu edp masc",
+  "query": "\"MICHAEL KORS POUR HOMME ABSOLU EDP MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://wallpaperaccess.com/full/1651104.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.83mQnTELcpm88xRJEtz1uAHaEK&pid=15.1",
+      "source_url": "https://wallpaperaccess.com/michael-jackson-hd",
+      "title": "Michael Jackson HD Wallpapers - Top Free Michael Jackson HD Backgrounds ...",
+      "provider": "web-ddgs",
+      "width": 2560,
+      "height": 1440,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=wallpaperaccess.com"
+    },
+    {
+      "image_url": "https://i.pinimg.com/originals/76/87/df/7687df794a89ece47335a987a40a90d4.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.OgkT9BE93o6tvfnylZeimAHaLH&pid=15.1",
+      "source_url": "https://www.pinterest.cl/pin/626563366877900061/",
+      "title": "In Photos: Michael Jackson Style Retrospective | Michael jackson dance ...",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 3000,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=pinterest.cl"
+    },
+    {
+      "image_url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/11/maven-poster.jpg?q=49&fit=contain&w=480&dpr=2",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.bJFgLKIipx-O3zMaVlEABwHaK-&pid=15.1",
+      "source_url": "https://screenrant.com/michael-movie-trailer-michael-jackson/",
+      "title": "Michael Jackson’s Long-Delayed Biopic Gets First Trailer Covering The ...",
+      "provider": "web-ddgs",
+      "width": 960,
+      "height": 1422,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=screenrant.com"
+    },
+    {
+      "image_url": "https://wallpapers.com/images/file/michael-jackson-pictures-46piwnbuzzrmm0he.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.7XMPgMj-BhIR8d-JhRmDqQHaF_&pid=15.1",
+      "source_url": "https://wallpapers.com/picture/michael-jackson-pictures-46piwnbuzzrmm0he.html",
+      "title": "Download Michael Jackson Pictures | Wallpapers.com",
+      "provider": "web-ddgs",
+      "width": 2560,
+      "height": 2071,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=wallpapers.com"
+    }
+  ]
+}

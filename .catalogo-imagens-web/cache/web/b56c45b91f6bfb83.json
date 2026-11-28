@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:31:56.912478+00:00",
+  "group_key": "importados|gabriela sabatini|gabriela sabatini miss night edt fem",
+  "query": "\"GABRIELA SABATINI GABRIELA SABATINI MISS NIGHT EDT FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://thedroidguy.com/wp-content/uploads/2026/11/street-view-google-maps.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIF.mwoTFpgEa8GeKwCKvwom9A&pid=15.1",
+      "source_url": "https://thedroidguy.com/street-view-google-maps-1296806",
+      "title": "How To Use Street View In Google Maps (2026)",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 675,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=thedroidguy.com"
+    },
+    {
+      "image_url": "https://cdn.mos.cms.futurecdn.net/jTSKyM5PExPCPcN9vM2hSW-1200-80.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.Wy2FBuPJfIprezeDpzJh5QHaEx&pid=15.1",
+      "source_url": "https://www.tomsguide.com/how-to/how-to-use-street-view-on-google-maps",
+      "title": "Here's how to use Street View on Google Maps | Tom's Guide",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 774,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=tomsguide.com"
+    },
+    {
+      "image_url": "https://www.androidcentral.com/sites/androidcentral.com/files/styles/mediumplus/public/article_images/2015/02/google-maps-street-view-screens.jpg?itok=D-OFz-Vb",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.iWhaURl0JCvXWMWI6fQP3AHaD5&pid=15.1",
+      "source_url": "https://www.androidcentral.com/how-use-google-maps-street-view-your-phone-or-tablet",
+      "title": "How to use Google Maps Street View on your phone or tablet | Android ...",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 1076,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=androidcentral.com"
+    },
+    {
+      "image_url": "https://static1.makeuseofimages.com/wordpress/wp-content/uploads/2022/02/Google-Street-View-Featured-Image-1.jpeg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.IxNdk3hfp-eNVhi6UvOkQAHaDt&pid=15.1",
+      "source_url": "https://www.makeuseof.com/how-to-use-google-street-view/",
+      "title": "How to Use Google Street View",
+      "provider": "web-ddgs",
+      "width": 1680,
+      "height": 840,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=makeuseof.com"
+    }
+  ]
+}

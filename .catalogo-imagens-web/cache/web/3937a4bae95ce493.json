@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T01:15:37.437029+00:00",
+  "group_key": "arabes|al wataniah|al daiem al wataniah",
+  "query": "\"AL WATANIAH AL DAIEM AL WATANIAH\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume/o.121270.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.122T672pniNS_khUFHjJaQHaHa&pid=15.1",
+      "source_url": "https://www.fragrantica.es/perfume/Al-Wataniah/Al-Daiem-Elixir-121270.html",
+      "title": "Al Daiem Elixir Al Wataniah fragancia - una nuevo fragancia para ...",
+      "provider": "web-ddgs",
+      "width": 3400,
+      "height": 3400,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=fragrantica.es"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume/social.121269.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.dNs_lyjnpWnpaQnzemvO1QHaD0&pid=15.1",
+      "source_url": "https://www.fragrantica.co.il/perfumes/Al-Wataniah/Al-Daiem-121269.html",
+      "title": "Al Daiem Al Wataniah בושם - הינו ניחוח חדש 2025 לנשים וגברים",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 620,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=fragrantica.co.il"
+    },
+    {
+      "image_url": "https://shoparomatix.com/cdn/shop/files/shoparomatix-101_72c7c9a5-2cbc-4667-ae0b-9b0641a29e92.jpg?v=1781100537",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.Go1bc8TNL1w-QfdeLTgC0gHaHa&pid=15.1",
+      "source_url": "https://shoparomatix.com/products/al-daiem-by-al-wataniah-niche-perfume-100ml",
+      "title": "Al Daiem by Al Wataniah Niche Perfume 100ml – Shop Aromatix",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=shoparomatix.com"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/600x1000/2844/2844598/produto/398855991/screenshot_119-a6u4hbt17x.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.6FF4-VUiJoIZUVeMFa4Y6gHaH7&pid=15.1",
+      "source_url": "https://www.clubedaessencia.com.br/perfume-al-wataniah-al-daiem-eau-de-parfum-unissex-75ml",
+      "title": "Perfume Al Wataniah Al Daiem Eau de Parfum Unissex 75ml - Perfumes ...",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 643,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=clubedaessencia.com.br"
+    },
+    {
+      "image_url": "https://resource.megaeletronicos.com/uploads/Product/new/1/5/8/8/8/2/158882/1771681369_1771681369.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.MYjZeb94xoTH9k1lcytEHAHaHa&pid=15.1",
+      "source_url": "https://megaelectronicos.com.py/producto/1588828/perfume-unisex-al-wataniah-al-daiem-edp-75-ml",
+      "title": "Comprá Perfume Unisex Al Wataniah Al Daiem EDP - Mega...",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=megaelectronicos.com.py"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:38:24.205765+00:00",
+  "group_key": "importados|prada|paradoxe essence parfum fem",
+  "query": "\"PRADA PARADOXE ESSENCE PARFUM FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.notinoimg.com/detail_main_hq/prada/3614274305401_02-o/paradoxe-radical-essence___250604.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.XmZyCWHe2JHoCPud_wHw6gHaEd&pid=15.1",
+      "source_url": "https://www.notino.fr/prada/paradoxe-radical-essence-parfum-pour-femme/",
+      "title": "Prada Paradoxe Radical Essence Parfum pour femme | notino.fr",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 602,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=notino.fr"
+    },
+    {
+      "image_url": "https://product-data.raiadrogasil.io/images/18313298.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.rvEVjeXoX9GgwEx2atSa9gHaHa&pid=15.1",
+      "source_url": "https://www.drogasil.com.br/prada-paradoxe-radical-essence-parfum-perfume-feminino-90-ml-90-ml-1431561.html",
+      "title": "Prada Paradoxe Radical Essence Parfum - Perfume Feminino 90 Ml 90 ML ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=drogasil.com.br"
+    },
+    {
+      "image_url": "https://static.riachuelo.com.br/RCHLO/16419545001/portrait/f5dd41784e5743f168b9b9bdef85a92846ab56b9.jpg?imwidth=600",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.7cPkfSN2Pua7t9GpZTy2KgHaJP&pid=15.1",
+      "source_url": "https://www.riachuelo.com.br/perfume-feminino-paradoxe-radical-essence-prada-16419545_sku_sku_50-ml",
+      "title": "Riachuelo | Perfume feminino Paradoxe Radical Essence - 50 ML | Prada",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 936,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=riachuelo.com.br"
+    },
+    {
+      "image_url": "https://product-data.raiadrogasil.io/images/19497730.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.IcOhl0_ZZhqnk-EEWWR8WAHaHa&pid=15.1",
+      "source_url": "https://www.drogasil.com.br/prada-paradoxe-radical-essence-parfum-perfume-feminino-50ml-1479646.html",
+      "title": "Prada Paradoxe Radical Essence Parfum - Perfume Feminino 50Ml 1479646 ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=drogasil.com.br"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:20:59.003030+00:00",
+  "group_key": "arabes|lattafa|yara rosa lattafa feminino",
+  "query": "\"LATTAFA YARA ROSA LATTAFA FEMININO\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://perfumesymarcas.com/wp-content/uploads/2023/05/Yara-lattafa-100ml-mujer-caja.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.YAA8PX8bXHoOQ8y_t_WLhwHaHa&pid=15.1",
+      "source_url": "https://perfumesymarcas.com/yara-de-lattafa/",
+      "title": "Yara de Lattafa | Perfumes y Marcas",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=perfumesymarcas.com"
+    },
+    {
+      "image_url": "https://i5.walmartimages.com/seo/Lattafa-Perfumes-Yara-Eau-de-Parfum-for-Women-100ml-3-4oz_ae281192-52d2-48d9-a444-d73da8054d5f.73d3f3ed2fcbe8c395688ccd366386cf.jpeg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.gKVG2PCagwCNmfHKcTxXEwHaHa&pid=15.1",
+      "source_url": "https://www.ubuy.com.ph/product/JLQB3SR0Q-yara-by-lattafa-3-4-oz-eau-de-perfume-spray-for-women",
+      "title": "Lattafa Perfumes Yara Eau de Parfum for Women 100ml Philippines | Ubuy",
+      "provider": "web-ddgs",
+      "width": 2577,
+      "height": 2577,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=ubuy.com.ph"
+    },
+    {
+      "image_url": "https://emiratesoud.co.uk/cdn/shop/files/Khamrah-Perfume-100ml-EDP-Lattafa-153337882.jpg?v=1732556798",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP._GuWtLhuIx01uf5Ej29T7AHaHa&pid=15.1",
+      "source_url": "https://emiratesoud.co.uk/collections/lattafa",
+      "title": "Buy Lattafa Perfumes in UK | Khamrah, Asad, Yara & 190+ More",
+      "provider": "web-ddgs",
+      "width": 1956,
+      "height": 1956,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=emiratesoud.co.uk"
+    },
+    {
+      "image_url": "https://blog.vperfumes.com/wp-content/uploads/2025/04/best-lattafa-perfumes-1170x585.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.YqS_S6bWOczy1y1Mjm4rHQHaDt&pid=15.1",
+      "source_url": "https://blog.vperfumes.com/best-lattafa-perfumes/",
+      "title": "5+ Best Lattafa Perfumes We Can't Stop Wearing | V Perfumes Blog",
+      "provider": "web-ddgs",
+      "width": 1170,
+      "height": 585,
+      "score": 58,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=blog.vperfumes.com"
+    }
+  ]
+}

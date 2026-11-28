@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:18:14.881220+00:00",
+  "group_key": "arabes|lattafa|khamrah waha azul lattafa",
+  "query": "\"LATTAFA KHAMRAH WAHA AZUL LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://palaciodelsultan.com/wp-content/uploads/2026/05/khamrah-waha-perfume-azul-lattafa.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.g7dKADx4nuVBeKJyU3XC7gHaIv&pid=15.1",
+      "source_url": "https://palaciodelsultan.com/lattafa-perfumes/lattafa-khamrah-waha/",
+      "title": "Lattafa Khamrah Waha EDP 100 ml · Aroma fresco sofisticado para uso ...",
+      "provider": "web-ddgs",
+      "width": 1154,
+      "height": 1363,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=palaciodelsultan.com"
+    },
+    {
+      "image_url": "https://compraperfumesoriginales.com/product-images/khamrah-waha-62903623497305413.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.H9zgvwUEo9mvmr3POq2b5AHaHa&pid=15.1",
+      "source_url": "https://compraperfumesoriginales.com/producto/khamrah-waha-6290362349730",
+      "title": "Khamrah Waha | Lattafa | Eau Perfume | Compra Perf...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=compraperfumesoriginales.com"
+    },
+    {
+      "image_url": "https://perfumeoriental.com/cdn/shop/files/khamrah-waha-lattafa-edp-100ml-perfume-oriental-heroshot.webp?v=1782208377&width=1946",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.6wXmWJDYW3XRbpW9a6LS1wHaHa&pid=15.1",
+      "source_url": "https://perfumeoriental.com/products/khamrah-waha-lattafa-perfumes-unisex-100ml-edp",
+      "title": "Khamrah WAHA Lattafa Perfumes Unisex 100ml EDP | Perfume Oriental",
+      "provider": "web-ddgs",
+      "width": 700,
+      "height": 700,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=perfumeoriental.com"
+    },
+    {
+      "image_url": "https://infinityperfumes.co.za/api/images/products/1782123865908-khamrah-waha.png?w=640",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.JM8gzNWrWBghXbPQKTnaAQHaHa&pid=15.1",
+      "source_url": "https://infinityperfumes.co.za/product/lattafa-khamrah-waha-100ml-edp",
+      "title": "Lattafa Khamrah Waha 100ml EDP | Infinity Perfumes",
+      "provider": "web-ddgs",
+      "width": 640,
+      "height": 640,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=infinityperfumes.co.za"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:29:35.089404+00:00",
+  "group_key": "importados|calvin klein|ck everyone edt unissex",
+  "query": "\"CALVIN KLEIN CK EVERYONE EDT UNISSEX\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.monarca.com.py/cdn/shop/files/448496968_467241622561111_7468766531868616926_n.jpg?v=1748959048&width=1445",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.MW3AZlb_SnuwUG0FfzfabAHaHX&pid=15.1",
+      "source_url": "https://www.monarca.com.py/products/perfume-unisex-calvin-klein-ck-everyone-eau-de-toilette-100ml",
+      "title": "Perfume Unisex Calvin Klein CK Everyone - Eau de Toilette - 100ml – Monarca",
+      "provider": "web-ddgs",
+      "width": 960,
+      "height": 954,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=monarca.com.py"
+    },
+    {
+      "image_url": "https://www.fresh-store.eu/110593-large_default/calvin-klein-ck-everyone-eau-de-toilette-unisex-50-ml.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.xUDld53aeTaq0ZrQAofCvAHaHa&pid=15.1",
+      "source_url": "https://www.fresh-store.eu/en/eau-de-toilettes/76598-calvin-klein-ck-everyone-eau-de-toilette-unisex-50-ml-3614229656138.html",
+      "title": "Calvin Klein CK Everyone eau de toilette unisex 50 ml",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fresh-store.eu"
+    },
+    {
+      "image_url": "https://product-data.raiadrogasil.io/images/17885526.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.mk5hbkckxu_ZjtvmpAS6xwHaHa&pid=15.1",
+      "source_url": "https://www.drogasil.com.br/perfume-unisex-calvin-klein-ck-everyone-edt-spray-50-ml-1420456.html",
+      "title": "Perfume Unisex Calvin Klein Ck Everyone Edt Spray 50 Ml 1420456 | Drogasil",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=drogasil.com.br"
+    },
+    {
+      "image_url": "https://perfuma.lk/wp-content/uploads/2024/07/Calvin-Klein-Ck-Everyone1-1024x1024-1.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.xLxscPTMlxyWWsGmiW5KBwHaHa&pid=15.1",
+      "source_url": "https://perfuma.lk/product/ck-everyone-edt-100ml/",
+      "title": "CK Everyone Edt 100ml Price in Sri Lanka - Perfuma.lk",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfuma.lk"
+    }
+  ]
+}

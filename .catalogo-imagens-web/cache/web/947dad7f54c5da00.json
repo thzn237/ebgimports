@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:49:24.889666+00:00",
+  "group_key": "arabes|armaf|club de nuit maleka armaf",
+  "query": "\"ARMAF CLUB DE NUIT MALEKA ARMAF\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://perfumepalace.pk/wp-content/uploads/1000513785-scaled.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.muDEXFbW5C3PcL5YvuJ1EAHaJ4&pid=15.1",
+      "source_url": "https://perfumepalace.pk/product/armaf-club-de-nuit-maleka-edp-105ml/",
+      "title": "Armaf Club De Nuit Maleka EDP 105ML - Armaf - Perfume Palace",
+      "provider": "web-ddgs",
+      "width": 1920,
+      "height": 2560,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=perfumepalace.pk"
+    },
+    {
+      "image_url": "https://ifperfumes.com.br/wp-content/uploads/2025/12/Sem-nome-Post-para-Instagram-45-6.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.znwJiFybMsil2xqsEoYYRgHaJQ&pid=15.1",
+      "source_url": "https://ifperfumes.com.br/produto/club-de-nuit-maleka-armaf-eau-de-parfum-105ml/",
+      "title": "Club de Nuit Maleka Armaf Eau de Parfum 105ml - IF Perfumes Importados",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1350,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=ifperfumes.com.br"
+    },
+    {
+      "image_url": "https://priveperfumes.com/cdn/shop/files/perfume-armaf-club-de-nuit-maleka-edp-w-100-ml-1-prive-perfumes.jpg?v=1778852881&width=1500",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.biSx_MVk9EGK5WrFFfeTQQHaHa&pid=15.1",
+      "source_url": "https://priveperfumes.com/products/perfume-armaf-club-de-nuit-maleka-edp-w-100-ml",
+      "title": "Armaf Club De Nuit Maleka EDP (W) / 100 ml",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=priveperfumes.com"
+    },
+    {
+      "image_url": "https://decantsdeperfumes.com/cdn/shop/files/200_d09ce1f2-37f3-4170-a276-f9449ffdb8b7_1400x.jpg?v=1773645592",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.xpKYXJ8gaHPA3xF6C9TfegHaJ2&pid=15.1",
+      "source_url": "https://decantsdeperfumes.com/products/club-de-nuit-maleka-armaf",
+      "title": "Decants de Club De Nuit Maleka de Armaf – Decants de Perfumes",
+      "provider": "web-ddgs",
+      "width": 1400,
+      "height": 1861,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=decantsdeperfumes.com"
+    },
+    {
+      "image_url": "https://www.myperfumeshop.ae/cdn/shop/files/FullSizeRender_1800x1800_e3c7bf21-65bc-4931-aca6-223563f5b7db.webp?v=1754623886&width=1272",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.prjnzYEzv_KbomBT90clvgHaHa&pid=15.1",
+      "source_url": "https://www.myperfumeshop.ae/products/armaf-club-de-nuit-maleka-edp",
+      "title": "Shop Armaf Club De Nuit Maleka EDP 100ml | My Perfume Shop Middle East",
+      "provider": "web-ddgs",
+      "width": 1272,
+      "height": 1272,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=myperfumeshop.ae"
+    }
+  ]
+}

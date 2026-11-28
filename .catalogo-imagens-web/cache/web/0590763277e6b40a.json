@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T16:07:34.914443+00:00",
+  "group_key": "arabes|lattafa|badee al oud amethyst lattafa",
+  "query": "\"LATTAFA BADEE AL OUD AMETHYST LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://mpfperfumeserelogios.com.br/2228-large_default/badee-al-oud-amethyst-lattafa-edp-100ml-compartilhavel.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.nDJV5Cu8G6IlPb_mWIPH2wHaHa&pid=15.1",
+      "source_url": "https://mpfperfumeserelogios.com.br/inicio/1515-badee-al-oud-amethyst-lattafa-edp-100ml-compartilhavel.html",
+      "title": "LATTAFA BADE E AL OUD AMETHYST EAU DE PARFUM UNISEX-100ML- ARABE",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=mpfperfumeserelogios.com.br"
+    },
+    {
+      "image_url": "https://albaazperfumes.com/cdn/shop/files/Bade_elOudAmethyst03_1024x1024.jpg?v=1696261379",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.FGzFvOCqJ3GkUV0yNU96cgHaHa&pid=15.1",
+      "source_url": "https://albaazperfumes.com/products/badee-al-oud-amethyst-100ml-by-lattafa-perfumes-unisex",
+      "title": "BADE'E AL OUD AMETHYST 100ML by LATTAFA PERFUMES UNISEX",
+      "provider": "web-ddgs",
+      "width": 900,
+      "height": 900,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=albaazperfumes.com"
+    },
+    {
+      "image_url": "https://elmejorperfume.com/wp-content/uploads/2023/04/perfumes-badee-al-oud-amethyst-de-lattafa-FRASCO.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.ta8HKTpnnntjjcIreiFjiQHaHa&pid=15.1",
+      "source_url": "https://elmejorperfume.com/perfume-badee-al-oud-amethyst/",
+      "title": "Perfume Bade'e Al Oud Amethyst | El Mejor Perfume",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=elmejorperfume.com"
+    },
+    {
+      "image_url": "https://cdn11.bigcommerce.com/s-nhruxm7d0j/images/stencil/1280x1280/products/495/987/s-l1600__00572.1681808031.jpg?c=1",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.SD-5bjZN_VD2z6QVoDU9uQHaHa&pid=15.1",
+      "source_url": "https://perfumepalace.com.au/lattafa-badee-al-oud-amethyst-edp-perfume-100ml-for-unisex/",
+      "title": "Lattafa Badee Al Oud Amethyst EDP Perfume 100ml For Unisex",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=perfumepalace.com.au"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/I/61s+7tb-8-L.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.qk88NyEcBKBoK3KaGeQ11wHaHa&pid=15.1",
+      "source_url": "https://www.amazon.com.mx/Lattafa-Badee-Amethyst-Unisex-Parfum/dp/B0991G7P3B",
+      "title": "Lattafa Bade'e Al Oud Amethyst for Unisex Eau de Parfum Spray, 3.4 ...",
+      "provider": "web-ddgs",
+      "width": 1754,
+      "height": 1754,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=amazon.com.mx"
+    }
+  ]
+}

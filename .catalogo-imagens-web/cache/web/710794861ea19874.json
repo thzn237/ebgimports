@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:29:49.087042+00:00",
+  "group_key": "importados|calvin klein|eternity edt masc",
+  "query": "\"CALVIN KLEIN ETERNITY EDT MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://image3.slideserve.com/5605459/cabg-vs-pci-l.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.Oo_moPstfe5pbZYuktwJbgHaFj&pid=15.1",
+      "source_url": "https://www.slideserve.com/yorick/grand-rounds",
+      "title": "PPT - GRAND ROUNDS PowerPoint Presentation, free download - ID:5605459",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 768,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=slideserve.com"
+    },
+    {
+      "image_url": "https://www.topneurodocs.com/wp-content/uploads/2024/09/cabg-vs-pci.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.-p1QsGYaoAA_HLYOG2sZGwHaD4&pid=15.1",
+      "source_url": "https://www.topneurodocs.com/stroke-after-coronary-artery-bypass-grafting-and-percutaneous-coronary-intervention/",
+      "title": "Stroke After Coronary Artery Bypass Grafting and Percutaneous Coronary ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 630,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=topneurodocs.com"
+    },
+    {
+      "image_url": "https://image3.slideserve.com/6165316/pci-or-cabg-for-multivessel-disease-n.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.DPxYtQVSH2rxJLYtT9jf-AHaFj&pid=15.1",
+      "source_url": "https://www.slideserve.com/florence-malone/pci-v-cabg-for-multivessel-disease-time-for-a-hybrid-approach",
+      "title": "PPT - PCI v. CABG for multivessel disease: Time for a hybrid approach ...",
+      "provider": "web-ddgs",
+      "width": 720,
+      "height": 540,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=slideserve.com"
+    },
+    {
+      "image_url": "http://slidetodoc.com/presentation_image_h2/92d475e92f5e6e1c71578724440fdb13/image-12.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.JUqZlv8KqdDkbvI6rVJBYwHaFj&pid=15.1",
+      "source_url": "https://slidetodoc.com/pci-v-cabg-for-multivessel-disease-time-for/",
+      "title": "PCI V CABG FOR MULTIVESSEL DISEASE TIME FOR",
+      "provider": "web-ddgs",
+      "width": 720,
+      "height": 540,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=slidetodoc.com"
+    }
+  ]
+}

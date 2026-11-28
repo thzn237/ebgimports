@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:40:32.249073+00:00",
+  "group_key": "importados|tommy hilfiger|tommy girl new york edt fem",
+  "query": "\"TOMMY HILFIGER TOMMY GIRL NEW YORK EDT FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.notinoimg.com/detail_main_hq/tommy-hilfiger/7640496672171_02-o/tommy-girl-new-york___251209.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.yD7yfUn7VXbnKFI1xoS5NgHaJf&pid=15.1",
+      "source_url": "https://www.notino.be/tommy-hilfiger/tommy-girl-new-york-eau-de-toilette-pour-femme/",
+      "title": "Tommy Hilfiger Tommy Girl New York Eau de Toilette pour femme | notino.be",
+      "provider": "web-ddgs",
+      "width": 780,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=notino.be"
+    },
+    {
+      "image_url": "https://www.sephora.com.br/dw/image/v2/BFJC_PRD/on/demandware.static/-/Sites-masterCatalog_Sephora/pt_BR/dw36104a91/images/hi-res-BR/Frag/2026/Tommy/New+York+fem/7640496672171_3_100ML-1.jpg?sw=556&sh=680&sm=fit",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.9gKHeu13hm0KeWxV4ribaAHaHa&pid=15.1",
+      "source_url": "https://www.sephora.com.br/perfume-tommy-hilfiger-tommy-girl-new-york-feminino-eau-de-toilette-9090818230-9090818230.html",
+      "title": "Perfume Tommy Hilfiger Tommy Girl New York Feminino Eau de Toilette ...",
+      "provider": "web-ddgs",
+      "width": 556,
+      "height": 556,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=sephora.com.br"
+    },
+    {
+      "image_url": "https://ultrafemme.com/media/catalog/product/3/7/377530_7640496672171_01_0e77.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.M4T9RL8uhkDf-6ljzXrEHgHaHa&pid=15.1",
+      "source_url": "https://ultrafemme.com/tommy-hilfiger-girl-new-york-edt-100-ml-000377530/",
+      "title": "Tommy Girl New York EDT 100 ml",
+      "provider": "web-ddgs",
+      "width": 1050,
+      "height": 1050,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=ultrafemme.com"
+    },
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/2199126/17787823831827.jpg?v=639154019514000000",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP._AmEil69igxYm7tLvAkcRAHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/tommy-girl-new-york-tommy-hilfiger-edt-feminino-100ml-233312/p",
+      "title": "Tommy Girl New York Tommy Hilfiger Edt Feminino 100Ml - Época ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=epocacosmeticos.com.br"
+    }
+  ]
+}

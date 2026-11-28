@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T02:12:06.560420+00:00",
+  "group_key": "arabes|al wataniah|tahaani al wataniah",
+  "query": "\"AL WATANIAH TAHAANI AL WATANIAH\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2068/2068705/produto/254153402/1-vxftuymby1.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.XW6CdVUfCrhVwmfX3h4o7QHaHX&pid=15.1",
+      "source_url": "https://www.anmyperfumes.com.br/al-wataniah-thahaani-edp-100ml",
+      "title": "AL WATANIAH THAHAANI EDP 100ML COMPARTILHAVEL - AnMY Perfumes Importados",
+      "provider": "web-ddgs",
+      "width": 636,
+      "height": 632,
+      "score": 58,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/1; domínio=anmyperfumes.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1144493/perfume_watani_al_wataniah_eau_de_parfum_100ml_feminino_5841_1_1176de1968a6ae9c55523bee0077259c.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.EXbeGWimrpxVUjvuAHclnAHaHa&pid=15.1",
+      "source_url": "https://www.lamsperfumes.com.br/perfumes/perfume-watani-al-wataniah-eau-de-parfum-100ml-feminino",
+      "title": "Perfume Watani Al Wataniah Feminino Eau de Parfum 100ml - Fragrância ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 58,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/1; domínio=lamsperfumes.com.br"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/I/71KT9F6-zgL._AC_SL1500_.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.JfOaPDXgGa4RhQosXUL6bgHaN2&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Al-Wataniah-Thahaani-Edp-100Ml/dp/B093ZM679J",
+      "title": "Al Wataniah Thahaani Edp 100Ml, Al Wataniah | Amazon.com.br",
+      "provider": "web-ddgs",
+      "width": 802,
+      "height": 1500,
+      "score": 58,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/1; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://brandss.com.py/index/wp-content/uploads/2025/09/A-133.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.mSYKf_2g1A29NnHcDJItfgHaHa&pid=15.1",
+      "source_url": "https://brandss.com.py/index/producto/perfume-unisex-al-wataniah-thahaani-edp-100ml/",
+      "title": "PERFUME UNISEX AL WATANIAH THAHAANI EDP 100ML – Brands",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 58,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/1; domínio=brandss.com.py"
+    },
+    {
+      "image_url": "https://brandss.com.py/index/wp-content/uploads/2025/09/A-134.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.6wuLPQaJz36Eo01Ehu3hZAHaHa&pid=15.1",
+      "source_url": "https://brandss.com.py/index/producto/perfume-unisex-al-wataniah-thahaani-edp-100ml/",
+      "title": "PERFUME UNISEX AL WATANIAH THAHAANI EDP 100ML – Brands",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 58,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/1; domínio=brandss.com.py"
+    }
+  ]
+}

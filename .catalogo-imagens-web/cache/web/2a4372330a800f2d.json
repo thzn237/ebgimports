@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T16:06:09.389922+00:00",
+  "group_key": "arabes|french avenue|french avenue olena",
+  "query": "\"FRENCH AVENUE FRENCH AVENUE OLENA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://perfumepalace.in/cdn/shop/files/41LjJfHuUyL._SL1500.jpg?v=1757667051&width=1080",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.JtWQ8JpXvV5E9He5uk0TxAHaLG&pid=15.1",
+      "source_url": "https://perfumepalace.in/products/french-avenue-an-equestrian-series-olena-eau-de-parfum-100ml-for-woman",
+      "title": "French Avenue An Equestrian Series Olena Eau De Parfum 100ml For Woman ...",
+      "provider": "web-ddgs",
+      "width": 1001,
+      "height": 1500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfumepalace.in"
+    },
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/uq/t1/AwuCfJWqtznvlPiD.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.8FpKc-8EFPI0jXs79iKtggHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com/perfume/French-Avenue/An-Equestrian-Series-Olena-101175.html",
+      "title": "An Equestrian Series Olena French Avenue perfume - a new fragrance for ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=fragrantica.com"
+    },
+    {
+      "image_url": "https://perfumesbyjs.com/cdn/shop/files/Olena-Equestrian-Series-Perfume-100ml-EDP-French-Avenue-169231083.webp?v=1764937537&width=1445",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.WpRlhDCZpdU_LeRkZefAXgHaHa&pid=15.1",
+      "source_url": "https://perfumesbyjs.com/products/french-avenue-an-equestrian-series-olena-eau-de-parfum-for-woman-100-ml",
+      "title": "French Avenue An Equestrian Series Olena Eau De Parfum For Women 100 M ...",
+      "provider": "web-ddgs",
+      "width": 1445,
+      "height": 1445,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfumesbyjs.com"
+    },
+    {
+      "image_url": "https://glissperfumes.com/4459-large_default/an-equestrian-series-olena.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.Qvf4zZXnkNm9NStZ_xhMwwHaHa&pid=15.1",
+      "source_url": "https://glissperfumes.com/perfumes-arabes/1570-french-avenue-an-equestrian-series-olena",
+      "title": "Gliss Beauty | Perfume French Avenue An Equestrian Series Olena",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=glissperfumes.com"
+    },
+    {
+      "image_url": "https://tienperfume.vn/wp-content/uploads/2026/03/Review-nuoc-hoa-French-Avenue-Olena-Series-Equestrian-EDP-_-Tien-Perfume.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.fQe1hSekuModEh1dIM5k7wHaHa&pid=15.1",
+      "source_url": "https://tienperfume.vn/review-nuoc-hoa-french-avenue-olena-series-equestrian-edp/",
+      "title": "Review nước hoa French Avenue Olena Series Equestrian EDP | Tiến Perfume",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=tienperfume.vn"
+    }
+  ]
+}

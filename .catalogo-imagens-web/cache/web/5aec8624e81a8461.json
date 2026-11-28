@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:22:53.866226+00:00",
+  "group_key": "arabes|maison al hambra|victorioso tradicional alhambra",
+  "query": "\"MAISON AL HAMBRA VICTORIOSO TRADICIONAL ALHAMBRA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/maison-alhambra-victorioso-edp-100ml-Silk-Perfumes.webp?v=1747429124&width=1214",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.sYHMO-Zv3yRmHUV1i9CHKQHaIV&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/maison-alhambra-victorioso-edp-100ml",
+      "title": "Maison Alhambra Victorioso EDP 100 ml – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1067,
+      "height": 1200,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=silkperfumes.cl"
+    },
+    {
+      "image_url": "https://acdn-us.mitiendanube.com/stores/001/073/145/products/15-e47f51d4afbeb76cea17162424609492-1024-1024.png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.7CM6D-7VUmYOSEeRl8eWhwHaHa&pid=15.1",
+      "source_url": "https://www.casadosperfumesimportados.com.br/produtos/victorioso-victory-maison-alhambra-perfume-masculino-eau-de-parfum-100ml/",
+      "title": "Victorioso Victory -Maison Alhambra - Perfume Masculino - Eau de Parfum ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=casadosperfumesimportados.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134201-7r98o-lxplctqar2dbec",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.OUHmc0cYURXTut2YNk2fmQHaGe&pid=15.1",
+      "source_url": "https://shopee.com.br/Maison-Alhambra-Victorioso-EDP-i.374665702.23998206929",
+      "title": "Maison Alhambra Victorioso EDP | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 859,
+      "height": 751,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mevn6lietb7m27",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.nNFSkwvAXK5sqn_G_67dawHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Victorioso-Maison-Alhambra-30ml-i.1623403367.21599884562",
+      "title": "Victorioso Maison Alhambra 30ml | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=shopee.com.br"
+    }
+  ]
+}

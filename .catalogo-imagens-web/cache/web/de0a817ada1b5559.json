@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:40:43.069345+00:00",
+  "group_key": "importados|valentino|donna green edp fem validade ate 07 2027",
+  "query": "\"VALENTINO DONNA GREEN EDP FEM (VALIDADE ATÉ 07/2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1198628/promoo_tester_valentino_donna_green_stravaganza_1_20251208204126_10f4e2d99396.png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.hxoz2N9d7Srf3ov_WDYM0gHaD4&pid=15.1",
+      "source_url": "https://www.perfumarweb.com.br/promocao/promocao-tester-valentino-donna-green-stravaganza-edp-100ml-obs-envio-em-ate-5-dias-uteis",
+      "title": "Tester Valentino Donna Green Stravaganza EDP 100ml - Perfume Feminino ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 630,
+      "score": 86,
+      "token_coverage": 0.8,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/5; domínio=perfumarweb.com.br"
+    },
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/807993-800-800/perfume-valentino-born-in-roma-green-donna-feminino-eau-de-parfum--3-.jpg.jpg?v=638778355196470000",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.vVR1pz483I9TMkhUY-sw8QHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/perfume-valentino-born-in-roma-green-donna-feminino-eau-de-parfum/p",
+      "title": "Perfume Green Valentino Born In Roma Donna Eau de Parfum Feminino ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 77,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=epocacosmeticos.com.br"
+    },
+    {
+      "image_url": "https://anbeauty.vtexassets.com/arquivos/ids/180306/GREEN-STRAVAGANZA-DONNA-EDP-30ML--3-.webp?v=638959867781470000",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.gJCIgqnW6JVeY4XPUBYM4gHaHa&pid=15.1",
+      "source_url": "https://www.anbeauty.com.br/born-in-roma-donna-green-stravaganza/p",
+      "title": "Valentino Donna Green Stravaganza EDP Feminino",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 77,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=anbeauty.com.br"
+    },
+    {
+      "image_url": "https://content.syndigo.com/asset/6527f1d7-5076-48d3-a9bc-1c1cc8bdfc52/960.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP._EGg11WnJz6LqdZb2ppJvgHaDC&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/perfume-valentino-born-in-roma-green-donna-feminino-eau-de-parfum/p",
+      "title": "Perfume Green Valentino Born In Roma Donna Eau de Parfum Feminino ...",
+      "provider": "web-ddgs",
+      "width": 960,
+      "height": 393,
+      "score": 67,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=epocacosmeticos.com.br"
+    }
+  ]
+}

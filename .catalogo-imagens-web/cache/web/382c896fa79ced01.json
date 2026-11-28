@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:39:50.607999+00:00",
+  "group_key": "importados|ralph lauren|polo 67 edt masc validade 2027",
+  "query": "\"RALPH LAUREN POLO 67 EDT MASC (VALIDADE 2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/om/bo/ht7mUeccUz6fvRd3.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.Fhu_--S2Hv_j0mulVtpkEwHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Ralph-Lauren/Polo-67-90347.html",
+      "title": "Polo 67 Ralph Lauren Colônia - a fragrância Masculino 2024",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1600,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/0b774da1-4ba5-4bc4-97a3-21b0668b6144.__CR0,12,1464,600_PT0_SX1464_V1___.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.VbpVH58tpOZrEQYzeMJ8qQHaDC&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Ralph-Lauren-Polo-Toilette-125ml/dp/B0CQ3V2KK9",
+      "title": "Polo 67 Ralph Lauren, Perfume Masculino Eau de Toilette Energizante e ...",
+      "provider": "web-ddgs",
+      "width": 1464,
+      "height": 600,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/f3cd3e07-092d-4a5e-9aa4-cbee630cffd5.__CR0,12,1464,600_PT0_SX1464_V1___.png",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.3BFkHs2pVoIQUH0owApO4AHaDC&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Ralph-Lauren-Polo-Toilette-125ml/dp/B0CQ3V2KK9",
+      "title": "Polo 67 Ralph Lauren, Perfume Masculino Eau de Toilette Energizante e ...",
+      "provider": "web-ddgs",
+      "width": 1464,
+      "height": 600,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_708760-MLA95212768100_102025-O.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.VQB680JUyqZoW45Ql9RaVQHaJ4&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-masculino-eau-de-parfum-ralph-lauren-polo-67-125-ml/p/MLB48929169",
+      "title": "Perfume Masculino Eau de Parfum - Ralph Lauren Polo 67 125 ml ...",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=mercadolivre.com.br"
+    }
+  ]
+}

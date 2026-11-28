@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:41:02.058065+00:00",
+  "group_key": "importados|versace|versace crystal noir edt fem",
+  "query": "\"VERSACE VERSACE CRYSTAL NOIR EDT FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1144493/perfume_crystal_noir_eau_de_toilette_versace_feminino_1525_1_e1b7a4bd38156f2bd7b563857da5f1ac.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.4bekvTgVbyvXtWOFfaXxrAHaHa&pid=15.1",
+      "source_url": "https://www.lamsperfumes.com.br/perfumes/crystal-noir-eau-de-toilette-versace-30ml-perfume-feminino",
+      "title": "Perfume Crystal Noir Versace Feminino Eau de Toilette 90ml - Elegância ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=lamsperfumes.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/id/dr/nEMYww7voq55g8iG.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.pbsGrq6XILMxtRS8mclk5QHaFj&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Versace/Crystal-Noir-631.html",
+      "title": "Crystal Noir Versace perfume - a fragrância Feminino 2004",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1125,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1255763/versace_kit_edp_crystal_noir_feminino_4_produtos_8969_1_81bddfeebc6adf9500b7cced5c8218f3.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.gb3f7rxq35UAt8ztXIIY8wHaHa&pid=15.1",
+      "source_url": "https://www.aumaperfumaria.com.br/perfumes/perfumes-femininos/versace-kit-edp-crystal-noir-feminino-4-produtos",
+      "title": "VERSACE KIT EDP CRYSTAL NOIR FEMININO (4 PRODUTOS) - Auma Perfumaria I ...",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=aumaperfumaria.com.br"
+    },
+    {
+      "image_url": "https://cf.shopee.com.br/file/5dcd279ad336b20c7833e64368faea36",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.Xc0nmtM2sgx4M-ZDaPrqNgHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Versace-Crystal-Noir-Feminino-EDT-90ml-Original-i.349080738.5973255224",
+      "title": "Perfume Versace Crystal Noir Feminino EDT 90ml - Original | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=shopee.com.br"
+    }
+  ]
+}

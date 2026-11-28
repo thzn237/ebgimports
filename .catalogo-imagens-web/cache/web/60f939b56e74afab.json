@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T15:51:17.865953+00:00",
+  "group_key": "arabes|bidaya|habibi prince bidaya",
+  "query": "\"BIDAYA HABIBI PRINCE BIDAYA\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22BIDAYA+HABIBI+PRINCE+BIDAYA%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

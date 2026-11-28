@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:21:30.059547+00:00",
+  "group_key": "arabes|maison al hambra|delilah femme maison feminino",
+  "query": "\"MAISON AL HAMBRA DELILAH FEMME MAISON FEMININO\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1144493/perfume_delilah_pour_femme_eau_de_parfum_maison_alhambra_100ml_feminino_6025_1_eebe2a664b3ceb3ba246428ba6a74a7a.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.7r4qZks86zuiRkKLpqdKegHaHa&pid=15.1",
+      "source_url": "https://www.lamsperfumes.com.br/perfumes/perfume-delilah-pour-femme-eau-de-parfum-maison-alhambra-100ml-feminino",
+      "title": "Perfume Delilah Pour Femme Eau de Parfum Maison Alhambra 100ml ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=lamsperfumes.com.br"
+    },
+    {
+      "image_url": "https://perfumeoriginales.cl/cdn/shop/files/LattafaMaisonAlhambraDelilahPourFemmeEaudeParfumSprayforWomen_3_4Ounce_100Ml.jpg?v=1776801447&width=736",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.eoP-dj4S1_JVLemxByjxoQHaJQ&pid=15.1",
+      "source_url": "https://perfumeoriginales.cl/products/perfume-maison-alhambra-delilah-pour-femme-edp-100-ml-mujer",
+      "title": "Perfume Maison Alhambra Delilah Pour Femme Edp 100 Ml Mujer",
+      "provider": "web-ddgs",
+      "width": 736,
+      "height": 920,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumeoriginales.cl"
+    },
+    {
+      "image_url": "https://brandss.com.py/index/wp-content/uploads/2025/07/a-1095.png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.c4TbVDIpS-OCWVdWnsBxQgHaHa&pid=15.1",
+      "source_url": "https://brandss.com.py/index/producto/perfume-femenino-maison-alhambra-delilah-pour-femme-edp-100ml/",
+      "title": "PERFUME FEMENINO MAISON ALHAMBRA DELILAH POUR FEMME EDP 100ML – Brands",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=brandss.com.py"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mebkornvbdhfaa",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.57j_ShdT7XhYbVTeYczI-wHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/DELILAH-POUR-FEMME-MAISON-ALHAMBRA-100ML-i.1613111963.23798872525",
+      "title": "DELILAH POUR FEMME ,MAISON ALHAMBRA 100ML | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 732,
+      "height": 732,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=shopee.com.br"
+    }
+  ]
+}

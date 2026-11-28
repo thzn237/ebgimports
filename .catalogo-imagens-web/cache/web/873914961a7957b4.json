@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:20:09.127825+00:00",
+  "group_key": "arabes|lattafa|pure crystal lattafa",
+  "query": "\"LATTAFA PURE CRYSTAL LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://perfumebytay.co.za/cdn/shop/files/Pure-Crystal-100ml-EDP-by-Lattafa-Pride.jpg?v=1763539359&width=1100",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.zHFtz805MmELMNf_xiJCpQHaHa&pid=15.1",
+      "source_url": "https://perfumebytay.co.za/products/pure-crystal-perfume-100ml-edp-lattafa",
+      "title": "Pure Crystal Perfume 100ml EDP Lattafa – Perfume By Tay",
+      "provider": "web-ddgs",
+      "width": 1100,
+      "height": 1100,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumebytay.co.za"
+    },
+    {
+      "image_url": "https://media.parfumo.com/user_imagery/82/82_aeb8d86917db73fda8994779ac02221fd8da5681_1200.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.c1jTglxSK33G02k02PstcgHaJ4&pid=15.1",
+      "source_url": "https://www.parfumo.de/Parfums/lattafa-pride/pure-crystal",
+      "title": "Pure Crystal von Lattafa Pride » Meinungen & Duftbeschreibung",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=parfumo.de"
+    },
+    {
+      "image_url": "https://perfumesamerica.com/cdn/shop/files/5242b9c2-915c-40c2-aaa3-dd9ac1e78641.jpg?v=1772672538&width=1946",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.yqd9Ir8M8whqeVHwvLe-2gHaK-&pid=15.1",
+      "source_url": "https://perfumesamerica.com/products/pure-crystal-by-lattafa-3-4-oz-edp-spray-for-unisex",
+      "title": "Pure Crystal by Lattafa, 3.4 oz EDP Spray for Unisex – PerfumesAmerica.com",
+      "provider": "web-ddgs",
+      "width": 1075,
+      "height": 1593,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumesamerica.com"
+    },
+    {
+      "image_url": "https://cdn-shopkit.com/usercontent/expobeauty/media/images/1046847-144228-1046847-153412-lattafa-unisex-pride-pure-crystal-edp-spray-34-oz-fragrances-6290362347095.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.EEaEfng8onctxeiszx1hnQHaHa&pid=15.1",
+      "source_url": "https://www.expobeauty.pt/product/pure-crystal-lattafa-perfumes-compartilhavel-100ml",
+      "title": "Pure Crystal Lattafa Perfumes Compartilhável - 100ml | expobeauty",
+      "provider": "web-ddgs",
+      "width": 546,
+      "height": 546,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=expobeauty.pt"
+    }
+  ]
+}

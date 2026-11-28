@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:50:15.530977+00:00",
+  "group_key": "arabes|aurora scents|deciduous winter aurora",
+  "query": "\"AURORA SCENTS DECIDUOUS WINTER AURORA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://perfumescardales.com.ar/wp-content/uploads/2025/03/winter-2.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.ipH_CAAo_4N_GIibhlne1gHaHa&pid=15.1",
+      "source_url": "https://perfumescardales.com.ar/tienda/perfumes/fragancias-arabes/deciduous-winter-edp-100-ml-aurora-scents/",
+      "title": "Deciduous Winter | EDP | 100 ml – Perfumes Cardales",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumescardales.com.ar"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume-thumbs/375x500.88610.2x.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.mGfqAi8NPBVc--QmGvuzcQHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.es/perfume/Aurora-Scents/Deciduous-Winter-88610.html",
+      "title": "Deciduous Winter Aurora Scents fragancia - una fragancia para Mujeres 2022",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragrantica.es"
+    },
+    {
+      "image_url": "https://perfumescardales.com.ar/wp-content/uploads/2025/03/winter-3.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.oqTZqf-73kQgVdnKFm3CpAHaHa&pid=15.1",
+      "source_url": "https://perfumescardales.com.ar/tienda/perfumes/fragancias-arabes/deciduous-winter-edp-100-ml-aurora-scents/",
+      "title": "Deciduous Winter | EDP | 100 ml – Perfumes Cardales",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumescardales.com.ar"
+    },
+    {
+      "image_url": "https://perfumescardales.com.ar/wp-content/uploads/2025/03/winter-1.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.3aLGojcjCVGob4rY9Sw2LAHaHa&pid=15.1",
+      "source_url": "https://perfumescardales.com.ar/tienda/perfumes/fragancias-arabes/deciduous-winter-edp-100-ml-aurora-scents/",
+      "title": "Deciduous Winter | EDP | 100 ml – Perfumes Cardales",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumescardales.com.ar"
+    },
+    {
+      "image_url": "https://fraguru.com/mdimg/secundar/o.112231.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.wgqAFEKm-dI-WGAHknscmQHaHa&pid=15.1",
+      "source_url": "https://www.fragrantica.es/perfume/Aurora-Scents/Deciduous-Winter-88610.html",
+      "title": "Deciduous Winter Aurora Scents fragancia - una nuevo fragancia para ...",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragrantica.es"
+    }
+  ]
+}

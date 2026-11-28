@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:51:15.551868+00:00",
+  "group_key": "arabes|bidaya|habibi king masculino bidaya",
+  "query": "\"BIDAYA HABIBI KING MASCULINO - BIDAYA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume-thumbs/375x500.120497.2x.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.zcHuWxSpr9Vo6k51_2SCdAHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Bidaya-Parfums/Habibi-King-120497.html",
+      "title": "Habibi King Bidaya Parfums Colônia - a novo fragrância Masculino 2025",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/secundar/o.145866.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.qtHOSuuI0ihzarqpslSp-QHaHa&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Bidaya-Parfums/Habibi-King-120497.html",
+      "title": "Habibi King Bidaya Parfums Colônia - a novo fragrância Masculino 2025",
+      "provider": "web-ddgs",
+      "width": 1920,
+      "height": 1920,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume/o.120497.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.8EqEe_zgfOFYiDlyOaVCJQHaHa&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Bidaya-Parfums/Habibi-King-120497.html",
+      "title": "Habibi King Bidaya Parfums Colônia - a novo fragrância Masculino 2025",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/secundar/o.142856.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.hl0QtdTpxpEl_UAoN2NaJwHaHa&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Bidaya-Parfums/Habibi-King-120497.html",
+      "title": "Habibi King Bidaya Parfums Colônia - a novo fragrância Masculino 2025",
+      "provider": "web-ddgs",
+      "width": 1920,
+      "height": 1920,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/secundar/o.145868.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.d6Yz65-8PDEg7lZG68OeEQHaHa&pid=15.1",
+      "source_url": "https://www.fragrantica.es/perfume/Bidaya-Parfums/Habibi-King-120497.html",
+      "title": "Habibi King Bidaya Parfums Colonia - una nuevo fragancia para Hombres 2025",
+      "provider": "web-ddgs",
+      "width": 1920,
+      "height": 1920,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragrantica.es"
+    }
+  ]
+}

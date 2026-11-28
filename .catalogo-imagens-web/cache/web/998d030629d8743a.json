@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:18:41.122467+00:00",
+  "group_key": "arabes|lattafa|lattafa art of wood",
+  "query": "\"LATTAFA LATTAFA ART OF WOOD\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://media.parfumo.com/user_imagery/f3/f3_39ea7bfaa664a69d5a2717f1641b81bdfbb4ad91_1200.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.VbGQoDFOKy1Bai4l5CnT9AHaKx&pid=15.1",
+      "source_url": "https://www.parfumo.com/Perfumes/lattafa-pride/art-of-wood-1",
+      "title": "Art of Wood by Lattafa Pride » Reviews & Perfume Facts",
+      "provider": "web-ddgs",
+      "width": 1050,
+      "height": 1527,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=parfumo.com"
+    },
+    {
+      "image_url": "https://media.parfumo.com/user_imagery/03/03_37d76a9760aea15acb741889cdba59f20b7ef807_1200.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.2Q3Rr0TqJb5-8mv0dgT0CwHaFj&pid=15.1",
+      "source_url": "https://www.parfumo.com/Perfumes/lattafa-pride/art-of-wood-1",
+      "title": "Art of Wood by Lattafa Pride » Reviews & Perfume Facts",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 900,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=parfumo.com"
+    },
+    {
+      "image_url": "https://www.oudstore.com/cdn/shop/files/FullSizeRender_cb8d6677-4863-4c3f-b848-c22821e6efea.jpg?v=1741307907",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.giOLDKGNVODfqQ5f5_4FUwHaH-&pid=15.1",
+      "source_url": "https://www.oudstore.com/products/art-of-wood-edp-perfume-by-lattafa-pride-3-4oz-100ml",
+      "title": "Art Of Wood EDP Perfume By Lattafa Pride 3.4oz / 100ml – The Oud Store",
+      "provider": "web-ddgs",
+      "width": 1179,
+      "height": 1269,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=oudstore.com"
+    },
+    {
+      "image_url": "https://wholesale.intenseoud.com/cdn/shop/files/1_3e904fdd-35aa-46ac-af5b-89bcf14d68f5.jpg?v=1748884322",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.tdKz9F8b7gGYRtxAJwzlHAHaHa&pid=15.1",
+      "source_url": "https://wholesale.intenseoud.com/products/art-of-wood-eau-de-parfum-spray-100ml-3-4-oz-by-lattafa-pride",
+      "title": "Art of Wood Eau de Parfum Spray 100ml (3.4 oz) by Lattafa Pride ...",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=wholesale.intenseoud.com"
+    }
+  ]
+}

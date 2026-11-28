@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:22:15.306351+00:00",
+  "group_key": "arabes|maison al hambra|mindset alhambra",
+  "query": "\"MAISON AL HAMBRA MINDSET ALHAMBRA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/maison-alhambra-mindset-edp-100ml-dupe-Silk-Perfumes-2.png?v=1772221942&width=1214",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.urEwHNnWVBzy5NlzqCRyGQHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/maison-alhambra-mindset-edp-100-ml",
+      "title": "Maison Alhambra Mindset Edp 100 ml – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=silkperfumes.cl"
+    },
+    {
+      "image_url": "https://perfumex.com.mx/cdn/shop/files/5B8ED16B-2BEA-40A6-A3D0-748CBA7DC241.jpg?v=1776896365&width=1024",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.vbl3tSeQdopgERicSCfEZwHaHa&pid=15.1",
+      "source_url": "https://perfumex.com.mx/products/mindset-maison-alhambra-edp-decant-hombre",
+      "title": "Mindset Maison Alhambra EDP Decant-Hombre – PERFUMEX",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumex.com.mx"
+    },
+    {
+      "image_url": "https://www.parfumerie-de-dubai.com/wp-content/uploads/2025/11/boite-parfum-mindset-maison-alhambra.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.eH0FtzOCJvyPGyjwbnAqxwHaHa&pid=15.1",
+      "source_url": "https://www.parfumerie-de-dubai.com/es/producto/mentalidad-casa-alhambra/",
+      "title": "Mindset de Maison Alhambra | Perfume para hombre | Amaderado y almizclado",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=parfumerie-de-dubai.com"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1255365/perfume_mindset_maison_alhambra_100ml_lacrado_ref_2_20260219173958_1a45123d57c2.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.RFqlLA0UVTTGILskNAmh_AHaHa&pid=15.1",
+      "source_url": "https://www.mayaimportados.com.br/perfumes-masculinos/arabes/perfume-mindset-maison-alhambra-100ml-lacrado-ref-olfativa-myslf",
+      "title": "Perfume Mindset Maison Alhambra 100ml (Lacrado) Ref. Olfativa: Myslf ...",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mayaimportados.com.br"
+    }
+  ]
+}

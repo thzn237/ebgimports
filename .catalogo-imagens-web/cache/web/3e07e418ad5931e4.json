@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:28:29.028753+00:00",
+  "group_key": "importados|banderas|king of seduction summerland edt masc",
+  "query": "\"BANDERAS KING OF SEDUCTION SUMMERLAND EDT MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.awsli.com.br/1650/1650992/arquivos/perfume-kau-1-.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.A7eO-qtlDwITT_zsXf7gDgHaHa&pid=15.1",
+      "source_url": "https://www.ajoia.com.br/perfume-antonio-banderas-king-of-seduction-summerland-eau-de-toilette-masculino",
+      "title": "Perfume Antonio Banderas King Of Seduction Summerland Eau De Toilette ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=ajoia.com.br"
+    },
+    {
+      "image_url": "https://dmvfarma.vtexassets.com/arquivos/ids/332483-800-auto?v=639107569610500000&width=800&height=auto&aspect=true",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.EiSuvytxjxdN0sgy3hFehAHaJ3&pid=15.1",
+      "source_url": "https://www.drogasmil.com.br/banderas-king-of-seduction-summerland-eau-de-toilette-perfume-masculino-1t76599i603400c1/p",
+      "title": "Banderas King Of Seduction Summerland Eau de Toilette - Perfume ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 1066,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=drogasmil.com.br"
+    },
+    {
+      "image_url": "https://resource.megaeletronicos.com/uploads/Product/new/1/5/3/3/7/4/153374/68e91c0f205cc.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.r7Kmfpjprtg67dZ6pYlDpAHaHa&pid=15.1",
+      "source_url": "https://www.megaeletronicos.com/producto/1533743/perfume-masculino-antonio-banderas-king-of-seduction-summerland-edt-100-ml",
+      "title": "Perfume Masculino Antonio Banderas King Of Seduction - Mega...",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=megaeletronicos.com"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1384053/perfume_king_of_seduction_summerland_masculino_banderas_100ml_4961_2_e21e99d6fc41149a34c05af5a139d9a8.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.4h6Z1vxBFJo0wFr1oTnZqAHaHa&pid=15.1",
+      "source_url": "https://www.dahliaperfumaria.com.br/perfumes/perfume-masculino/perfume-king-of-seduction-summerland-masculino-banderas-100ml",
+      "title": "Perfume King of Seduction Summerland Masculino Banderas 100ml ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=dahliaperfumaria.com.br"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-11-28T16:40:00.508339+00:00",
+  "group_key": "importados|ralph lauren|polo blue edt masc",
+  "query": "\"RALPH LAUREN POLO BLUE EDT MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://wallpapers.com/images/hd/cristiano-ronaldo-manchester-united-hands-up-3agw1m6v7yjgmlb0.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.9VEnPD-rQs8hHMlWShlk-gHaEs&pid=15.1",
+      "source_url": "https://wallpapers.com/cristiano-ronaldo-manchester-united-pictures",
+      "title": "[100+] Cristiano Ronaldo Manchester United Pictures | Wallpapers.com",
+      "provider": "web-ddgs",
+      "width": 1920,
+      "height": 1216,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=wallpapers.com"
+    }
+  ]
+}

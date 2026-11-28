@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T16:05:56.195791+00:00",
+  "group_key": "arabes|french avenue|french avenue le falcon",
+  "query": "\"FRENCH AVENUE FRENCH AVENUE LE FALCON\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://alhusseinperfumes.com/cdn/shop/files/61BXuBag4-L._SL1500.jpg?v=1774255478&width=1780",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.TyZo3BsUHYCiPlCdes_NRQHaLG&pid=15.1",
+      "source_url": "https://alhusseinperfumes.com/products/le-falcon-edp-100ml-by-french-avenue",
+      "title": "Le Falcon EDP 100ml by French Avenue",
+      "provider": "web-ddgs",
+      "width": 1001,
+      "height": 1500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=alhusseinperfumes.com"
+    },
+    {
+      "image_url": "https://alhusseinperfumes.com/cdn/shop/files/61m86p-JxbL._SL1500.jpg?v=1774255468&width=1780",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.NDtcr_V-Ra6K4plH_WTJzwHaLG&pid=15.1",
+      "source_url": "https://alhusseinperfumes.com/products/le-falcon-edp-100ml-by-french-avenue",
+      "title": "Le Falcon EDP 100ml by French Avenue",
+      "provider": "web-ddgs",
+      "width": 1001,
+      "height": 1500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=alhusseinperfumes.com"
+    },
+    {
+      "image_url": "https://media.parfumo.com/perfume_imagery/de/de924d_le-falcon-french-avenue_1200.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.puHZTcfOfCBz2UlBE58BWQHaM1&pid=15.1",
+      "source_url": "https://www.parfumo.com/Perfumes/french-avenue/le-falcon",
+      "title": "Le Falcon by French Avenue » Reviews & Perfume Facts",
+      "provider": "web-ddgs",
+      "width": 818,
+      "height": 1417,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=parfumo.com"
+    },
+    {
+      "image_url": "https://nrperfumesarabes.com/cdn/shop/files/IMG-3384.png?v=1774630181&width=1445",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.g_lFsECcWDptFKruxA2RwAHaE7&pid=15.1",
+      "source_url": "https://nrperfumesarabes.com/products/le-falcone-french-avenue",
+      "title": "LE FALCON French Avenue",
+      "provider": "web-ddgs",
+      "width": 1445,
+      "height": 963,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=nrperfumesarabes.com"
+    },
+    {
+      "image_url": "https://alhusseinperfumes.com/cdn/shop/files/51Mp_Jo3YbL._SL1500.jpg?v=1774255457&width=1780",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.rnWOsv2b8oOxDAj2G1SV4gHaLG&pid=15.1",
+      "source_url": "https://alhusseinperfumes.com/products/le-falcon-edp-100ml-by-french-avenue",
+      "title": "Le Falcon EDP 100ml by French Avenue",
+      "provider": "web-ddgs",
+      "width": 1001,
+      "height": 1500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=alhusseinperfumes.com"
+    }
+  ]
+}

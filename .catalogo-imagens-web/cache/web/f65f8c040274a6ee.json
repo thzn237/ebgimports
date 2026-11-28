@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T02:12:36.848720+00:00",
+  "group_key": "arabes|armaf|armaf infinity silver",
+  "query": "\"ARMAF ARMAF INFINITY SILVER\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://valenciaperfumes.com/cdn/shop/files/IMG-5476.png?v=1771179462",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.H8I59hMqHg0g2Ooi1U6DAAHaHa&pid=15.1",
+      "source_url": "https://valenciaperfumes.com/products/infinity-silver-by-armaf",
+      "title": "Infinity Silver by Armaf – Valencia",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=valenciaperfumes.com"
+    },
+    {
+      "image_url": "https://armafperfume.com/cdn/shop/files/Box-Side-Angle_1024x1024.jpg?v=1771242596",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.2_3_z0CcSf5UmHiFo6omCgHaHa&pid=15.1",
+      "source_url": "https://armafperfume.com/products/armaf-infinity-silver-edp-105ml",
+      "title": "Armaf Infinity Silver Eau De Parfum (EDP) 105ML - Perfume for Men ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=armafperfume.com"
+    },
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/armaf-infinity-silver-edp-105ml-Silk-Perfumes-2.png?v=1772826440&width=1214",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.tTNX868ZY67rnUkl8sbKpQHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/armaf-infinity-silver-edp-105-ml",
+      "title": "Armaf Infinity Silver EDP 105 ml – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=silkperfumes.cl"
+    },
+    {
+      "image_url": "https://cazanovaonline.mx/cdn/shop/files/1_30fb41c4-62b1-4cc9-89a6-0d9d1a5b0ea4.png?v=1781378516&width=2045",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.1xh0UG-AmEJ6yrX_Kesh5wHaHa&pid=15.1",
+      "source_url": "https://cazanovaonline.mx/products/perfume-armaf-infinity-silver-de-100ml-edp",
+      "title": "Perfume Armaf Infinity Silver de 105ml EDP – Cazanovaonline",
+      "provider": "web-ddgs",
+      "width": 2045,
+      "height": 2045,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=cazanovaonline.mx"
+    },
+    {
+      "image_url": "https://rawzera.com/cdn/shop/files/46_9ebafdfa-ca1a-4c6d-8a18-61fee8fc6e01_1000x.png?v=1777446311",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.MiJQjQxSASne6lWRr__6VAHaHa&pid=15.1",
+      "source_url": "https://rawzera.com/products/armaf-infinity-silver-edp-105ml",
+      "title": "ARMAF INFINITY SILVER EDP 105ML – Rawzera Perfumes",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=rawzera.com"
+    }
+  ]
+}

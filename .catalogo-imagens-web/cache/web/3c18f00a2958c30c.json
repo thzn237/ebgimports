@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:36:58.171056+00:00",
+  "group_key": "importados|michael kors|wonderlust edp fem",
+  "query": "\"MICHAEL KORS WONDERLUST EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://kiero.com.py/wp-content/uploads/2025/07/Perfume-Michael-Kors-Wonderlust-EDP-Femenino.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP._2GwWXz8-CBG3zVTysTJ0QHaHa&pid=15.1",
+      "source_url": "https://kiero.com.py/comprar/perfume-michael-kors-wonderlust-edp-femenino/",
+      "title": "Perfume Michael Kors Wonderlust EDP - Femenino - Kiero",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=kiero.com.py"
+    },
+    {
+      "image_url": "https://paguemenos.vtexassets.com/arquivos/ids/818789/Wonderlust-Michael-Kors-Eau-de-Parfum-Feminino-100-ml.jpg?v=638446442587600000",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.GSPQDPMLOV6Y-TpjIHQZKgHaHa&pid=15.1",
+      "source_url": "https://www.paguemenos.com.br/wonderlust-michael-kors-eau-de-parfum-feminino-100-ml-17054l115896vf40/p",
+      "title": "Wonderlust Michael Kors Eau de Parfum Feminino 100ml - Pague Menos",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=paguemenos.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/sg-11134201-7rdx9-lzi29nxq5dm0d4",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.bgRL3F7AnZPFfwTjvNH9CQHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Michael-Kors-Wonderlust-Edp-Perfume-Feminino-50ml-i.681570887.22498808099",
+      "title": "Michael Kors Wonderlust Edp Perfume Feminino 50ml | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/939182/wonderlust_michael_kors_eau_de_parfum_perfume_fe_1_20250909121832_d98eea06899a.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.v2SBlE1d-waOaegYsMYVBgHaHa&pid=15.1",
+      "source_url": "https://www.cosmeticosfm.com.br/perfumes/wonderlust-michael-kors-eau-de-parfum-perfume-feminino-30ml",
+      "title": "Michael Kors Cosméticos FM - Especialistas em Tratamentos Capilares e ...",
+      "provider": "web-ddgs",
+      "width": 640,
+      "height": 640,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=cosmeticosfm.com.br"
+    }
+  ]
+}

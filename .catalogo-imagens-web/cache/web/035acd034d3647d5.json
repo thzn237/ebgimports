@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:31:28.198108+00:00",
+  "group_key": "importados|coach|coach gold edp fem",
+  "query": "\"COACH COACH GOLD EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1255763/coach_gold_parfum_perfume_feminino_30ml_9649_1_c3d01054ea94d5a9123f7bf23bc0faa7.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.w9AQVOqU1akSP3vyO8D6pwHaHa&pid=15.1",
+      "source_url": "https://www.aumaperfumaria.com.br/perfumes/perfumes-femininos/coach-gold-parfum-perfume-feminino-30ml",
+      "title": "Coach Gold Parfum - Perfume Feminino 30ml - Auma Perfumaria I As ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=aumaperfumaria.com.br"
+    },
+    {
+      "image_url": "https://amobeleza.vtexassets.com/arquivos/ids/335790-800-auto?v=639117029986100000&width=800&height=auto&aspect=true",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.rkCLaS4Kk8UMbjE4gZNEXQHaHa&pid=15.1",
+      "source_url": "https://www.amobeleza.com.br/perfume-coach-gold-feminino-parfum-90ml/p",
+      "title": "Perfume Coach Gold Feminino - Parfum 90ml | Amobeleza",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=amobeleza.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1255763/coach_gold_parfum_perfume_feminino_30ml_9649_2_a3afcce74789d5a2cb80685936c8c5f8.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.o6_M50eJ1aLLgGhZNsjF-AHaHa&pid=15.1",
+      "source_url": "https://www.aumaperfumaria.com.br/perfumes/perfumes-femininos/coach-gold-parfum-perfume-feminino-30ml",
+      "title": "Coach Gold Parfum - Perfume Feminino 30ml - Auma Perfumaria I As ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=aumaperfumaria.com.br"
+    },
+    {
+      "image_url": "https://www.perfumepur.com/cdn/shop/files/coach-gold-by-coach-for-women-eau-de-parfum-spray-tester-3-oz-perfumepur-com_1200x.webp?v=1777320940",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.9ju8JkaRXrIQSfVB61-iuwHaHa&pid=15.1",
+      "source_url": "https://www.perfumepur.com/products/coach-gold-by-coach-for-women",
+      "title": "Coach Gold by Coach for Women – Perfumepur.com",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 750,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=perfumepur.com"
+    }
+  ]
+}

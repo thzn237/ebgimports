@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:29:13.904631+00:00",
+  "group_key": "importados|bvlgari|blossom delight edp fem",
+  "query": "\"BVLGARI BLOSSOM DELIGHT EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://media.bulgari.com/image/upload/f_auto,q_auto/cm/140654/data/352eecf5fedd81147281cee086a1acc6/portrait_ratio3x4/1950/discover-all-2.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.n4-dt0XsHdycvQP4F4ZvMQHaJ4&pid=15.1",
+      "source_url": "https://www.bulgari.com/en-gb/jewellery",
+      "title": "High-Quality Italian Jewellery | Bvlgari Official Store",
+      "provider": "web-ddgs",
+      "width": 1950,
+      "height": 2600,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=bulgari.com"
+    },
+    {
+      "image_url": "https://media.bulgari.com/image/upload/f_auto,q_auto/v1733238038/homepage/xmas/24/JW-24_Xmas_BB_B01_Product01_1080x1080_nvtsjk.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.DOzWMzx3iHIueBfDpU0acQHaHa&pid=15.1",
+      "source_url": "https://www.bulgari.com/en-us/",
+      "title": "Fine Italian Jewelry, Watches and Luxury Goods | BVLGARI Official Store ...",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=bulgari.com"
+    },
+    {
+      "image_url": "https://media.bulgari.com/image/upload/f_auto,q_auto/cm/156030/data/2aac9f7d1456374d1a7aa4e5e71834a7/portrait_ratio3x4/1950/discover-all-1.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.uItVrvaXFRhotPc85ONI7QHaJ4&pid=15.1",
+      "source_url": "https://www.bulgari.com/en-us/jewelry",
+      "title": "High Quality Italian Jewelry | Bvlgari Official Store",
+      "provider": "web-ddgs",
+      "width": 1950,
+      "height": 2600,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=bulgari.com"
+    },
+    {
+      "image_url": "https://media.bulgari.com/image/upload/f_auto,q_auto/cm/235632/data/0eaa6ebddcb3f2b2f2d705fe5ee30af0/landscape_ratio4x3/2000/lvcea-definitive.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.q3HfzzfFO7f7_lbp_FGgwAHaFj&pid=15.1",
+      "source_url": "https://www.bulgari.com/en-in/",
+      "title": "Fine Italian Jewellery, Watches and Luxury Goods | BVLGARI India",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 1500,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=bulgari.com"
+    }
+  ]
+}

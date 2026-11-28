@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T01:15:23.519872+00:00",
+  "group_key": "arabes|afnan|9pm elixir masculino afnan",
+  "query": "\"AFNAN 9PM ELIXIR MASCULINO AFNAN\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.aromaperfume.lk/cdn/shop/files/afan-9pm-elixer_97f986f5-c534-4fd0-8dfe-a3d0a195dc30.jpg?v=1769166214&width=1080",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.ezOG0APqMaqf8p7ZHhhc3wHaHa&pid=15.1",
+      "source_url": "https://www.aromaperfume.lk/products/afnan-9-pm-elixir-100-ml",
+      "title": "Afnan 9 PM Elixir 100 ml – Aroma Perfume",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=aromaperfume.lk"
+    },
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/fp/4m/WMRgUZufWGy3mvY7.jpg",
+      "thumbnail_url": "https://ts4.explicit.bing.net/th?id=OIP.38re_wUfEyeYxd6MBXfDHQHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Afnan/9PM-Elixir-111894.html",
+      "title": "9PM Elixir Afnan perfume - a novo fragrância Compartilhável 2025",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 2000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://media.parfumo.com/user_imagery/5c/5c_8f83ec924de2a3ef3e4a7af73c3391dc77ed7b95_1200.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.D0eYWVQEPhJ1PbK_UQPAWQHaJ4&pid=15.1",
+      "source_url": "https://www.parfumo.de/Parfums/Afnan_Perfumes/9pm-elixir",
+      "title": "9pm Elixir von Afnan Perfumes » Meinungen & Duftbeschreibung",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=parfumo.de"
+    },
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/b1/pd/bdQPmTCQ02hznB6n.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.kyiiE6lDKEfeb0S1nggcngHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.es/perfume/Afnan/9PM-Elixir-111894.html",
+      "title": "9PM Elixir Afnan fragancia - una nuevo fragancia para Hombres y Mujeres ...",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 2000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragrantica.es"
+    },
+    {
+      "image_url": "https://perfumeoriental.com/cdn/shop/files/perfume-9pm-elixir-afnan-extrait-de-parfum.webp?v=1753399004&width=1445",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.zs16yGKoeEPo9K97tUWnlgHaHa&pid=15.1",
+      "source_url": "https://perfumeoriental.com/products/9-pm-elixir-extrait-100ml-afnan",
+      "title": "Afnan 9PM ELIXIR Unisex Perfume Intenso | Perfume Oriental",
+      "provider": "web-ddgs",
+      "width": 700,
+      "height": 700,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumeoriental.com"
+    }
+  ]
+}

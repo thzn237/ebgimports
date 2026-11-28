@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:26:00.034383+00:00",
+  "group_key": "arabes|rayhaan|rayhaan jungle vibe",
+  "query": "\"RAYHAAN RAYHAAN JUNGLE VIBE\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://palaciodelsultan.com/wp-content/uploads/2025/12/rayhaan-jungle-vibe-edp-100ml-comprar-espana-800x851.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.MFbTOhOBQrG1ZvAt3sUncwHaH4&pid=15.1",
+      "source_url": "https://palaciodelsultan.com/rayhaan/rayhaan-jungle-vibe-eau-de-parfum-edp-100-ml-para-hombre/",
+      "title": "Rayhaan Jungle Vibe Eau de Parfum (EDP) 100 ml para Hombre | Perfume ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 851,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=palaciodelsultan.com"
+    },
+    {
+      "image_url": "https://www.bibiperfumesarabes.com/cdn/shop/files/rn-image_picker_lib_temp_eaa38eab-8f39-4bf7-a790-b359aca64a45.jpg?v=1772513195&width=1445",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.1HpdYonAbb2bL7KltvFQAAHaHa&pid=15.1",
+      "source_url": "https://www.bibiperfumesarabes.com/products/rayhaan-jungle-vibe-100ml-edp",
+      "title": "Rayhaan Jungle Vibe 100ml EDP – Bibi Perfumes Arabes",
+      "provider": "web-ddgs",
+      "width": 1445,
+      "height": 1445,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=bibiperfumesarabes.com"
+    },
+    {
+      "image_url": "https://perfumescardales.com.ar/wp-content/uploads/2025/12/jungle-1.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP._tbTkRWIhXQOa1vdFopdtQHaHa&pid=15.1",
+      "source_url": "https://perfumescardales.com.ar/tienda/perfumes/fragancias-arabes/jungle-vibe-edp-100-ml-rayhaan/",
+      "title": "Jungle Vibe | EDP | 100 ml – Perfumes Cardales",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumescardales.com.ar"
+    },
+    {
+      "image_url": "https://perfumedaddy.pk/cdn/shop/files/Rayhaan-1-scaled_1c291304-ca62-4cc9-8492-03594f21fa69.jpg?v=1775422882&width=1946",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.vNoFC1t6FAkR6VTrMk53zwHaHa&pid=15.1",
+      "source_url": "https://perfumedaddy.pk/products/rayhaan-jungle-vibe-eau-de-parfum-for-men-100ml",
+      "title": "Buy Rayhaan Jungle 100ml EDP in Pakistan | PerfumeDaddy.pk",
+      "provider": "web-ddgs",
+      "width": 1946,
+      "height": 1946,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumedaddy.pk"
+    }
+  ]
+}

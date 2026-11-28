@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:19:35.250689+00:00",
+  "group_key": "arabes|lattafa|mashrabya lattafa",
+  "query": "\"LATTAFA MASHRABYA LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.notinoimg.com/detail_main_hq/lattafa/6290360598321_02-o/mashrabya___250326.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.t79a1HSNAIxubRTH41svrwHaIW&pid=15.1",
+      "source_url": "https://www.notino.be/lattafa/mashrabya-eau-de-parfum-mixte/",
+      "title": "Lattafa Mashrabya Eau de Parfum mixte | notino.be",
+      "provider": "web-ddgs",
+      "width": 887,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=notino.be"
+    },
+    {
+      "image_url": "https://beautyperfumes.cl/cdn/shop/files/notas_olfativas_beauty_22.png?v=1750101343&width=1214",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.cTMHXMJEJ628NcxG1_fVeAHaJQ&pid=15.1",
+      "source_url": "https://beautyperfumes.cl/products/lattafa-mashrabya-edp-100-ml-unisex-amaderado-dulce-unisex-perfume-de-invierno",
+      "title": "LATTAFA MASHRABYA EDP 100ML UNISEX – Beauty Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1350,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=beautyperfumes.cl"
+    },
+    {
+      "image_url": "https://img.perfume.com/images/products/parent/medium/83449w.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.FgNJEgQWRFJMFilTcZ4TmAHaHa&pid=15.1",
+      "source_url": "https://www.perfume.com/lattafa/lattafa-mashrabya/women-perfume",
+      "title": "Lattafa Mashrabya Perfume for Women | Perfume.com",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfume.com"
+    },
+    {
+      "image_url": "https://brandss.com.py/index/wp-content/uploads/2025/06/A-1097.png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.FWGjVS5jWoZToD4LsqiJ_AHaHa&pid=15.1",
+      "source_url": "https://brandss.com.py/index/producto/perfume-unisex-lattafa-mashrabya-edp-100ml/",
+      "title": "PERFUME UNISEX LATTAFA MASHRABYA EDP 100ML – Brands",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=brandss.com.py"
+    }
+  ]
+}

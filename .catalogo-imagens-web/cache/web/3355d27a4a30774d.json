@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:24:18.305761+00:00",
+  "group_key": "arabes|orientica|giftset royal amber 2x10ml",
+  "query": "\"ORIENTICA GIFTSET ROYAL AMBER + +2X10ML\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://asapperfumes.com/cdn/shop/files/OrienticaRoyalAmbergiftset2pc.png?v=1711549474&width=1946",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.sOJepC0O8Mh_Hm7dJrx82AAAAA&pid=15.1",
+      "source_url": "https://asapperfumes.com/products/orientica-royal-amber-gift-set-2pc",
+      "title": "Orientica Royal Amber gift set 2pc – ASAP PERFUMERIA",
+      "provider": "web-ddgs",
+      "width": 438,
+      "height": 569,
+      "score": 81,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=asapperfumes.com"
+    },
+    {
+      "image_url": "https://www.orienticaperfumes.com/cdn/shop/files/20240415_Orientica27704-Internet.jpg?v=1761539964",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP._kVF975npudlVCtd1-Zp6gHaHa&pid=15.1",
+      "source_url": "https://www.orienticaperfumes.com/products/royal-amber-gift-set",
+      "title": "Royal Amber Gift Set – Orientica Perfumes",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=orienticaperfumes.com"
+    },
+    {
+      "image_url": "https://www.orienticaperfumes.com/cdn/shop/files/20240415_Orientica27709-Internet_1.jpg?v=1716544414",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.mQLBK3BYR5bfKRi3zSbrYQHaHa&pid=15.1",
+      "source_url": "https://www.orienticaperfumes.com/products/royal-amber-gift-set",
+      "title": "Royal Amber Gift Set – Orientica Perfumes",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=orienticaperfumes.com"
+    },
+    {
+      "image_url": "https://amber.perfumezilla.com/products/orientica-royal-amber-luxury-collection-gift-set-fragrance-perfume-set-sealed-46ec09ae7c.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.xFq-42nFUBMom2AttHErcwHaHa&pid=15.1",
+      "source_url": "https://amber.perfumezilla.com/products/orientica-royal-amber-luxury-collection-gift-set-fragrance-perfume-set-sealed/",
+      "title": "Orientica Royal Amber LUXURY COLLECTION Gift Set Fragrance Perfume Set ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=amber.perfumezilla.com"
+    }
+  ]
+}

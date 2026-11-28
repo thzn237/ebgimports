@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T16:05:59.231437+00:00",
+  "group_key": "arabes|french avenue|french avenue liquid brun",
+  "query": "\"FRENCH AVENUE FRENCH AVENUE LIQUID BRUN\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://perfumeoriental.com/cdn/shop/files/perfume-liquid-brun-french-avenue-fragrance-world.webp?v=1738581166&width=1946",
+      "thumbnail_url": "https://ts3.explicit.bing.net/th?id=OIP.O0chfUo2wMBacHcXRgnPZAHaHa&pid=15.1",
+      "source_url": "https://perfumeoriental.com/en/products/perfume-liquid-brun-french-avenue-edp-100ml-fragrance-world",
+      "title": "Perfume -LIQUID BRUN-French Avenue-edp-100ml-Fragrance World – Perfume ...",
+      "provider": "web-ddgs",
+      "width": 700,
+      "height": 700,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumeoriental.com"
+    },
+    {
+      "image_url": "https://perfumepalace.pk/wp-content/uploads/1000103275-scaled.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.xCQkEXfG-lpDl05DnbHjUAHaJ1&pid=15.1",
+      "source_url": "https://perfumepalace.pk/product/liquid-brun-by-french-avenue-100ml/",
+      "title": "Liquid Brun By French Avenue 100ml - French Avenue - Perfume Palace",
+      "provider": "web-ddgs",
+      "width": 1928,
+      "height": 2560,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumepalace.pk"
+    },
+    {
+      "image_url": "https://perfumesdeoriente.es/wp-content/uploads/2025/06/1000159499.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.YJt6isHj2TzFq8LC_cpaqQHaHM&pid=15.1",
+      "source_url": "https://perfumesdeoriente.es/producto/perfume-arabe-french-avenue-liquid-brun-edp-100-ml/",
+      "title": "Perfume Árabe French Avenue Liquid Brun EDP | Canarias",
+      "provider": "web-ddgs",
+      "width": 1038,
+      "height": 1008,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumesdeoriente.es"
+    },
+    {
+      "image_url": "https://elixirperfumes.es/cdn/shop/files/liquid-brun___250214_636534c2-8bc2-47dd-a59b-9817d87b1fba.webp?v=1765369937",
+      "thumbnail_url": "https://ts3.explicit.bing.net/th?id=OIP.AMkqutIS_vogDL-wZaDFAwHaIr&pid=15.1",
+      "source_url": "https://elixirperfumes.es/products/liquid-brun-french-avenue-perfume-hombre-100ml",
+      "title": "French Avenue Liquid Brun Perfume Hombre 100ml | Original + – Elixir ...",
+      "provider": "web-ddgs",
+      "width": 854,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=elixirperfumes.es"
+    },
+    {
+      "image_url": "https://fragarabic.com/cdn/shop/files/Liquid_Brun_French_Avenue_Eau_de_Parfum_Para_Hombre_con_caja_8204c599-5cdd-4edd-bdb6-6ee1a395562c.webp?v=1766166724&width=2048",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.eyzSMHmBCQGIPZxMcPkYUQHaHa&pid=15.1",
+      "source_url": "https://fragarabic.com/products/liquid-brun-french-avenue-eau-de-parfum-para-hombre",
+      "title": "Liquid Brun French Avenue EDP 100ml | Dulce y cálido",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 2048,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragarabic.com"
+    }
+  ]
+}

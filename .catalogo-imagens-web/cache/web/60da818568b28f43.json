@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:24:01.832037+00:00",
+  "group_key": "arabes|orientica|cafe arabica orientica",
+  "query": "\"ORIENTICA CAFE ARABICA ORIENTICA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.orienticaperfumes.com/cdn/shop/files/OFS5956_6298042518377_4.webp?v=1771328960",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.pC9HQYKwy1WzCLdTjOECpQHaHa&pid=15.1",
+      "source_url": "https://www.orienticaperfumes.com/en-us/products/cafe-arabica-30ml-spray-7-5ml-splash",
+      "title": "Cafe Arabica 30ml + 7.5ml – Orientica Perfumes",
+      "provider": "web-ddgs",
+      "width": 3975,
+      "height": 3975,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=orienticaperfumes.com"
+    },
+    {
+      "image_url": "https://valenciaperfumes.com/cdn/shop/files/IMG-7040.png?v=1771209304&width=1445",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP._0COwDDeeamN72dWY_RJuQHaHa&pid=15.1",
+      "source_url": "https://valenciaperfumes.com/products/cafe-arabica-by-orientica",
+      "title": "Cafe Arabica by Orientica – Valencia",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=valenciaperfumes.com"
+    },
+    {
+      "image_url": "https://www.orienticaperfumes.com/cdn/shop/files/OFS5956_6298042518377_2_grande.webp?v=1771328960",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.je3EE9tH_qDKIe5mnTqh-AHaHa&pid=15.1",
+      "source_url": "https://www.orienticaperfumes.com/en-us/products/cafe-arabica-30ml-spray-7-5ml-splash",
+      "title": "Cafe Arabica 30ml + 7.5ml – Orientica Perfumes",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=orienticaperfumes.com"
+    },
+    {
+      "image_url": "https://media.parfumo.com/perfume_imagery/88/88baea_cafe-arabica-orientica_1200.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.Iv6TDM7wT0pu6ZH2_1bEmAHaJr&pid=15.1",
+      "source_url": "https://www.parfumo.com/Perfumes/Orientica/cafe-arabica",
+      "title": "Cafe Arabica by Orientica » Reviews & Perfume Facts",
+      "provider": "web-ddgs",
+      "width": 1013,
+      "height": 1323,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=parfumo.com"
+    }
+  ]
+}

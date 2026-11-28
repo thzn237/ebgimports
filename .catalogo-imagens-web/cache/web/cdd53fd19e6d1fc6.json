@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:17:08.720559+00:00",
+  "group_key": "arabes|lattafa|body mist yara rosa lattafa",
+  "query": "\"LATTAFA BODY MIST YARA ROSA LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://i.pinimg.com/originals/1f/c8/d6/1fc8d671e3bcaf6f2cd6e92e9090bb02.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.Inr--t0YTgGeWbPV2lAWbQHaHa&pid=15.1",
+      "source_url": "https://br.pinterest.com/pin/1070379036446051907/",
+      "title": "Perfume Árabe Lattafa Yara Rosa Original - 100ml | Body spray, Bourbon ...",
+      "provider": "web-ddgs",
+      "width": 736,
+      "height": 736,
+      "score": 48,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=br.pinterest.com"
+    },
+    {
+      "image_url": "https://perfumesarabes.pe/wp-content/uploads/2024/02/Lattafa-Yara-Rosa-Perfumes-Arabes-600x750.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.EIFTR4v5_ls8kvf72V8BygHaJQ&pid=15.1",
+      "source_url": "https://perfumesarabes.pe/para-mujer/yara-rosa-lattafa-perfumes/",
+      "title": "Yara Rose | Lattafa Perfumes | Perfumes Arabes ® en Peru",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 750,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=perfumesarabes.pe"
+    },
+    {
+      "image_url": "https://www.perfumerialasvillas.net/wp-content/uploads/2026/02/Lattafa-Yara-Perfume-For-Women-3-4-oz-Edp-100-Original-Female-Long-Lasting_ae281192-52d2-48d9-a444-d73da8054d5f.73d3f3ed2fcbe8c395688ccd366386cf.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.0gBYGGX_iXrP7ECARdQ2KwHaHa&pid=15.1",
+      "source_url": "https://www.perfumerialasvillas.net/producto/yara-rosa-eau-de-parfum-100-ml-lattafa/",
+      "title": "Yara Rosa Eau de Parfum 100 ML- lattafa - Perfumería Las Villas",
+      "provider": "web-ddgs",
+      "width": 1946,
+      "height": 1946,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=perfumerialasvillas.net"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_615216-MLB97525626432_112025-O.webp",
+      "thumbnail_url": "https://ts4.explicit.bing.net/th?id=OIP.3NoIkfUs_eI9DX1hQkMCjgHaHa&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-lattafa-yara-rosa-100ml-eau-de-parfum-original-edp-com-nota-fiscal/up/MLBU3478416093",
+      "title": "Perfume Lattafa Yara Rosa 100ml Eau De Parfum Original Edp Com Nota ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=mercadolivre.com.br"
+    }
+  ]
+}

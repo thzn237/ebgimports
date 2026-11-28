@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T16:06:11.890533+00:00",
+  "group_key": "arabes|french avenue|french avenue safari breeze",
+  "query": "\"FRENCH AVENUE FRENCH AVENUE SAFARI BREEZE\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://lyko.com/globalassets/product-images/french-avenue-safari-breeze-extrait-de-parfum-u-100-ml-4122-148-0100_2.jpg?ref=C2DB1BE578&w=960&h=960&mode=max&quality=75&format=jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.p2pZbV2V4UVcZSL1NGmuSAHaJD&pid=15.1",
+      "source_url": "https://lyko.com/sv/french-avenue/french-avenue-safari-breeze-extrait-de-parfum-u-100-ml",
+      "title": "French Avenue Safari Breeze Extrait de Parfum 100 ml | lyko.com",
+      "provider": "web-ddgs",
+      "width": 785,
+      "height": 960,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=lyko.com"
+    },
+    {
+      "image_url": "https://www.perfumenz.co.nz/cdn/shop/files/french-avenue-safari-breeze_750db488-19ea-4e98-bcc6-146d2e195a6e_1463x1463.png?v=1773290196",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.1BuySKwAhYMEBqQCSJM3lgHaHa&pid=15.1",
+      "source_url": "https://www.perfumenz.co.nz/products/safari-breeze-by-french-avenue-100ml-extrait-de-parfum",
+      "title": "Safari Breeze by French Avenue 100ml Extrait De Parfum — Perfume NZ",
+      "provider": "web-ddgs",
+      "width": 1463,
+      "height": 1463,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumenz.co.nz"
+    },
+    {
+      "image_url": "https://perfumeshop.com.bd/wp-content/uploads/2026/04/French-Avenue-Safari-Breeze-Bangladesh-_20260420_234932_0000.png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.KVPA-wAbxevBR0qqgO8EZQHaD4&pid=15.1",
+      "source_url": "https://perfumeshop.com.bd/shop/french-avenue-safari-breeze/",
+      "title": "French Avenue Safari Breeze Extrait de Parfum 100ml | Fresh, Long-Lasting",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 630,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumeshop.com.bd"
+    },
+    {
+      "image_url": "https://alhusseinperfumes.com/cdn/shop/files/SafariBreeze-04.png?v=1765799239",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.IoZHWVUWzKpRBH9wunmQTgHaHa&pid=15.1",
+      "source_url": "https://alhusseinperfumes.com/products/safari-breeze-edp-100ml-by-french-avenue",
+      "title": "SAFARI BREEZE EDP 100ml by French Avenue",
+      "provider": "web-ddgs",
+      "width": 1459,
+      "height": 1459,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=alhusseinperfumes.com"
+    },
+    {
+      "image_url": "https://www.lojaajoaninha.net/wp-content/uploads/2026/04/Polish_20260417_151821446.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.V04B4BM00Mr0FpeGD25IFwHaHa&pid=15.1",
+      "source_url": "https://www.lojaajoaninha.net/produto/safari-breeze-100ml-french-avenue/",
+      "title": "Safari Breeze – 100ml – French Avenue – Loja a Joaninha",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=lojaajoaninha.net"
+    }
+  ]
+}

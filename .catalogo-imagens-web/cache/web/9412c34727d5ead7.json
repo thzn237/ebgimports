@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:20:38.938002+00:00",
+  "group_key": "arabes|lattafa|the kingdom man lattafa",
+  "query": "\"LATTAFA THE KINGDOM MAN LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://blog.vperfumes.com/wp-content/uploads/2025/04/best-lattafa-perfumes-1170x585.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.YqS_S6bWOczy1y1Mjm4rHQHaDt&pid=15.1",
+      "source_url": "https://blog.vperfumes.com/best-lattafa-perfumes/",
+      "title": "5+ Best Lattafa Perfumes We Can't Stop Wearing | V Perfumes Blog",
+      "provider": "web-ddgs",
+      "width": 1170,
+      "height": 585,
+      "score": 58,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=blog.vperfumes.com"
+    },
+    {
+      "image_url": "https://perfumesymarcas.com/wp-content/uploads/2023/06/perfume-asad-de-lattafa_100_ml_edp_hombre-caja.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.HaWcWei9ViOOwTkwj8V1XgHaG9&pid=15.1",
+      "source_url": "https://perfumesymarcas.com/lattafa-perfumes-hombre/",
+      "title": "Lattafa | Perfumes y Marcas",
+      "provider": "web-ddgs",
+      "width": 1195,
+      "height": 1124,
+      "score": 58,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=perfumesymarcas.com"
+    },
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/677d3ea429b52/15317985142-perfume-arabe-feminino-lattafa-fakhar-rose-edp-100ml-1-677d3eac1b691.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.6iSbr5CZTGp0G728CrUvaAHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-feminino-lattafa-fakhar-rose-edp-100ml/",
+      "title": "Perfume Arabe Feminino Lattafa Fakhar Rose EDP 100ml - a partir de R$237,40",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 58,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=brandcollectionatacado.com.br"
+    },
+    {
+      "image_url": "https://perfumesymarcas.com/wp-content/uploads/2023/06/perfume-fackar-lattafa-mujer-100-ml-frasco.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.2dA5ajKTCwbaNShmqfsk7QHaHa&pid=15.1",
+      "source_url": "https://perfumesymarcas.com/lattafa-perfume-mujer/",
+      "title": "Lattafa | Perfumes y Marcas",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 58,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=perfumesymarcas.com"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:51:08.021176+00:00",
+  "group_key": "arabes|bidaya|bidaya combo gris habibi prince 2x100ml",
+  "query": "\"BIDAYA BIDAYA COMBO GRIS+HABIBI PRINCE 2X100ML\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.bidayaparfums.com/wp-content/uploads/2026/02/Habibi-Prince-Bidaya-Parfums-_-Render-Web-3.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.L6qxDOnnmPGHGNaCFuoe5AHaHa&pid=15.1",
+      "source_url": "https://www.bidayaparfums.com/fragrance/gris/",
+      "title": "Discover Gris Men's EDP 100mL - Bidaya Parfums",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1600,
+      "score": 77,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=bidayaparfums.com"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_667577-MLB106722740038_022026-O.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.k8VZm57cqWOrBNrtklBMQwHaHa&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-arabe-habibi-prince-bidaya-100ml-edp-tropical-fresco/up/MLBU3778342217",
+      "title": "Perfume Árabe Habibi Prince Bidaya 100ml Edp Tropical Fresco | Frete grátis",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 76,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume/o.124780.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.ahstB8PAtpYRe883Dkl_mwHaHa&pid=15.1",
+      "source_url": "https://www.fragrantica.co.il/perfumes/Bidaya-Parfums/Habibi-Prince-124780.html",
+      "title": "Habibi Prince Bidaya Parfums קולון - הינו ניחוח חדש 2026 לגברים",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 76,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=fragrantica.co.il"
+    },
+    {
+      "image_url": "https://www.bidayaparfums.com/wp-content/uploads/2026/02/Habibi-King-NEW-Bidaya-Parfums-_-Render-Web-3-1536x1536.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.hTZ3yXOSnFHkZInb2JxxsQHaHa&pid=15.1",
+      "source_url": "https://www.bidayaparfums.com/fragrance/habibi-prince/",
+      "title": "Discover Habibi Prince Men’s EDP 100mL - Bidaya Parfums",
+      "provider": "web-ddgs",
+      "width": 1536,
+      "height": 1536,
+      "score": 68,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=bidayaparfums.com"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-81zul-mkmfnj7ywlq9e6",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.HluPS7n_wtyNEQglAIrI2QHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Bidaya-Habibi-Prince-EDP-100ml-Unissex-i.1195719192.23994834291",
+      "title": "Bidaya Habibi Prince EDP 100ml Unissex | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 68,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=shopee.com.br"
+    }
+  ]
+}

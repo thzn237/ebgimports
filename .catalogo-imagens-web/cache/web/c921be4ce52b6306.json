@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:40:08.916436+00:00",
+  "group_key": "importados|ralph lauren|polo sport edt masc nova embalagem e volumetria",
+  "query": "\"RALPH LAUREN POLO SPORT EDT MASC (NOVA EMBALAGEM E VOLUMETRIA)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.vnda.com.br/dolcevitaperfumes/2022/10/14/17_10_5_532_3360372055402.jpg?v=1665779374",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.WuVtagI55kZjEy8nDduD0QHaHa&pid=15.1",
+      "source_url": "https://www.dolcevitaperfumes.com.br/produto/polo-sport-by-ralph-lauren-perfume-masculino-eau-de-toilette-125ml-9370",
+      "title": "Polo Sport By Ralph Lauren Perfume Masculino Eau de Toilette 125ml ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=3/6; domínio=dolcevitaperfumes.com.br"
+    },
+    {
+      "image_url": "https://www.perfumeriatodo.com.uy/images/virtuemart/product/619478_11.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.mcUz4oaR8U-gyIOQg3o5swHaHa&pid=15.1",
+      "source_url": "https://www.perfumeriatodo.com.uy/productos/fragancias-masculinas/ralph-lauren-polo-sport-fresh-edt-125-ml-detail.html",
+      "title": "Perfumería Todo - Fragancias Masculinas: Ralph Lauren Polo Sport Fresh ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=3/6; domínio=perfumeriatodo.com.uy"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/4637706b-fe43-4089-a93a-5fcdfe3a6a65.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.g_8JMS5VqdXiI7wpBIPFOgHaDC&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Masculino-Fragrância-Aromática-Refrescante-Energizante/dp/B0F67HS3N7",
+      "title": "Ralph Lauren Polo Sport Perfume Masculino, Fragrância Aromática Cítrica ...",
+      "provider": "web-ddgs",
+      "width": 1464,
+      "height": 600,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=3/6; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/I/615GjIDcMqL._AC_SL1500_.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.5kD2S_R9gTJxdf84KzNKxQHaMd&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Masculino-Fragrância-Aromática-Refrescante-Energizante/dp/B0F67HS3N7",
+      "title": "Ralph Lauren Polo Sport Perfume Masculino, Fragrância Aromática Cítrica ...",
+      "provider": "web-ddgs",
+      "width": 823,
+      "height": 1385,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=3/6; domínio=amazon.com.br"
+    }
+  ]
+}

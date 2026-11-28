@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T01:15:20.486474+00:00",
+  "group_key": "arabes|afnan|9am pour femme afnan",
+  "query": "\"AFNAN 9AM POUR FEMME AFNAN\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://i0.wp.com/perfumepalace.pk/wp-content/uploads/320072123_1856394704713230_8516852514707763157_n.jpg?fit=1536,2048&ssl=1",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.Md4GjPjkMZz8AmysMlE85AHaJ4&pid=15.1",
+      "source_url": "https://perfumepalace.pk/product/afnan-9am-pour-femme-100ml/",
+      "title": "Afnan 9AM Pour Femme 100ML - Afnan - Perfume Palace",
+      "provider": "web-ddgs",
+      "width": 1536,
+      "height": 2048,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumepalace.pk"
+    },
+    {
+      "image_url": "https://product.hstatic.net/200000649197/product/nuoc-hoa-dubai-9am-pour-femme_338fe7f3a53c49f9a1d36ba4323b00c5.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.pw63Gr-2-7YDFrOXtsvxsQHaHa&pid=15.1",
+      "source_url": "https://www.wearperfume.vn/products/afnan-9am-pour-femme-edp-100ml",
+      "title": "Afnan 9AM Pour Femme EDP 100ML – wearperfume",
+      "provider": "web-ddgs",
+      "width": 1280,
+      "height": 1280,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=wearperfume.vn"
+    },
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/products/afnan-9am-pour-femme-edp-100ml_48f977bb-581c-41ec-85fd-cd2af341b34d.jpg?crop=center&height=1000&v=1707850007&width=1000",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.wrv2160NzamYHz86xxuh4AHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/afnan-9am-pour-femme-edp-100-ml-afnn1",
+      "title": "Afnan 9am Pour Femme EDP 100ML Afnan – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=silkperfumes.cl"
+    },
+    {
+      "image_url": "https://perfumearabemexico.com/cdn/shop/files/afnan-ladies-9am-femme-edp-spray-34-oz-fragrances-6290171072591.jpg?v=1695875913&width=720",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.dFcPNn3-rbP17ormwsm6NQHaHa&pid=15.1",
+      "source_url": "https://perfumearabemexico.com/",
+      "title": "Perfumes Arabes Mx",
+      "provider": "web-ddgs",
+      "width": 720,
+      "height": 720,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumearabemexico.com"
+    },
+    {
+      "image_url": "https://fragarabic.com/cdn/shop/files/9AM_Pour_Femme_Afnan_Eau_de_Parfum_Para_Mujer.webp?v=1739053609&width=2048",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.clgTQcfoEfhflsKkMjKymAHaHa&pid=15.1",
+      "source_url": "https://fragarabic.com/products/9am-pour-femme-afnan-eau-de-parfum-para-mujer",
+      "title": "9AM Pour Femme Afnan EDP 100ml | Cítrico y afrutado",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 2048,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragarabic.com"
+    }
+  ]
+}

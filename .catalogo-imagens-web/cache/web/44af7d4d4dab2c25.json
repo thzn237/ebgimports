@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:34:00.380099+00:00",
+  "group_key": "importados|givenchy|pi edt masc",
+  "query": "\"GIVENCHY PI EDT MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://carrefourbr.vtexassets.com/arquivos/ids/143237468/cbe0caadd9ae4152a93eb5f060bebdc3.jpg?v=638504386235100000",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP._mQLLoEu3ySIMCCUqp-ofAHaHa&pid=15.1",
+      "source_url": "https://www.carrefour.com.br/perfume-givenchy-pi-edt-masculino-100ml-mp936842390/p",
+      "title": "Perfume Givenchy Pi Edt Masculino 100ml - Carrefour",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=carrefour.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1144493/givenchy_pi_eau_de_toilette_30ml_perfume_masculino_2293_1_4e47d8068c74edd05c2de5cb9086ff29.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.TkfYBox07dBcLeXLkIb_KQHaHa&pid=15.1",
+      "source_url": "https://www.lamsperfumes.com.br/perfumes/perfume-givenchy-pi-eau-de-toilette-masculino",
+      "title": "Perfume Givenchy Pi Eau de Toilette - Masculino | LAMS Perfumes",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=lamsperfumes.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1144493/perfume_givenchy_pi_eau_de_toilette_masculino_2293_3_a151fe33c24e0475bec2acbcbe19fa1c.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.oVH-M8JOBHW-wqy8vhn6HAHaHa&pid=15.1",
+      "source_url": "https://www.lamsperfumes.com.br/perfumes/perfume-givenchy-pi-eau-de-toilette-masculino",
+      "title": "Perfume Givenchy Pi Eau de Toilette - Masculino | LAMS Perfumes",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=lamsperfumes.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/911025/perfume_givenchy_pi_eau_de_toilette_masculino_50_ml_1938471231_1_971a29fef8f808bfe18aab4a50907c43.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.lxop_vj4CL_hiqtKUJB8QwHaHa&pid=15.1",
+      "source_url": "https://www.vernacciperfumes.com.br/perfumes/masculino/perfume-givenchy-pi-eau-de-toilette-masculino-50-ml",
+      "title": "Perfumes",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=vernacciperfumes.com.br"
+    }
+  ]
+}

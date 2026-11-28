@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:34:13.554530+00:00",
+  "group_key": "importados|gucci|gucci guilty parfum masc",
+  "query": "\"GUCCI GUCCI GUILTY PARFUM MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://media.gucci.com/dynamic/b3c8/HnqWWuMSmqYS_4_DqgZvcbbdrrFwpDOFP9chbjaHv1nNccUStaTmHENeUHgw60jkpTAMVsJqGbJbglI__PD_28FpM7NMYFy6c9tjXpoyfmbF_KYHsVZ2ZskvdzgcANIzBgeElifZbz7XvbmNCElHRhFfTbaVZqNOIAxw4ANCJVBj2KWWcoytF7wr5HSwpnhjysB5ZZmxwLTZj01OsXCmQ2jcrtR3nYbr72SRib67uNQtIOkQxr9PmLX6Q7lS80zWDlNJuuWN4LragVRam9xwexHauVxKz53vlk6nvHuhiaD98r_G9bIEZOPt3OzoTOi0KfwFhmjRUz2d1aa97QA8Lpe2fm90awd202mh5C_vymc=/HP_Portrait_Gucci-GiftGiving-Oct24-ASE-240720-0009-1537_001_Default.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.WrOE0bAWHdH7hp-B6fB9JwHaJ4&pid=15.1",
+      "source_url": "https://www.gucci.com/au/en_au/",
+      "title": "GUCCI® AU Official Site | Redefining Luxury Fashion",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1600,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=gucci.com"
+    },
+    {
+      "image_url": "https://media.gucci.com/dynamic/b3c8/nLFh7R9EZoepL5Zs_UYhYLaZVtmb1lPfI7JeTabpjGw7tol3cu8e2qDHP24ABG5iXzj7YaVjqTyixrSpiJ8q2eY0ZoxBXirmAXv9wNUMsaH1ja25cpO_9q8r7KVypKxrrC7TmEGmjIlcv5w8EPle4w_4rJWeYD68uxiYuAGw_ZMEYI8NsM2ABtd+nJ5F5xed4V0dQ8aDLz0jY4+O_oE_ucjbs4iisUjr+W9micaL9iP09jUSSY6UQIlxHivBrK28XABwaLNPSEBT9GZ55zuYRjC3qvgRkOAgLXnw2sQDrPoCrskZqgKdVvjvj1CjoGM3QHlFi_jZluiNAdIC8ROWiIhGTJRhRtBeQTfpeaAN_TE=/HP_Portrait_Gucci-GiftGiving-Nov24-ASE-240720-0033-5573_001_Default.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.8U8w3SlBPHFkFZFXkUdXCwHaJ4&pid=15.1",
+      "source_url": "https://www.gucci.com/ch/en_gb/",
+      "title": "GUCCI® CH Official Site | Redefining Luxury Fashion",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 2000,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=gucci.com"
+    },
+    {
+      "image_url": "https://media.gucci.com/style/DarkGray_Center_0_0_1200x1200/1747323904/853971_FAFFQ_8864_004_100_0000_Light-gucci-giglio-large-tote-bag.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.mPw_i-55fNkiroxchPiuyQHaHa&pid=15.1",
+      "source_url": "https://www.gucci.com/au/en_au/pr/women/handbags/shoulder-bags-for-women/gucci-giglio-large-tote-bag-p-853971FAFFQ8864",
+      "title": "Gucci Giglio large tote bag in blue and white GG denim | GUCCI® AU",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=gucci.com"
+    },
+    {
+      "image_url": "https://media.gucci.com/dynamic/b3c8/DQMDzRacoc5uLqcPW2vxkNZHvuO9cPA2KBhykRXYcMsYspzt4poq1EVQ2y4DpWStKmjxhZ+3sQ6winZVZikcjLyu2wt6L_SjQqidLVDTnv+pbLn40i2QxYcnFFeBaW5HY55CQjWRBT+_SAxBP950pCEmnj_AZCqG+ETzd+I3k7vd98NflX2Fb_MFxPCmLkM3jbLR4aAVIAwEN8CB+Qc3RDdXzFM83MR8IKjkxLh9Ig7jvEwoTn1Mm1KSlXG6jGYT47M+ha9LHV+QkLAXUhs4aA8Hbo77ZQGIVEIVY9ITVfzQs+rKBTcsNucCaGi1+kJa/Gucci_Desktop_Routing_2UP_HP-31Jul23-MenPre-Fall-Lookbook_3x4.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.XJ-dQOnW8bH-ZfEhSUyAJgHaJ4&pid=15.1",
+      "source_url": "https://www.gucci.com/au/en_au/st/capsule/gucci-100-collection?pp=1&epik=dj0yJnU9YllDd1lKa0FHX2J6Y3NMMUI1V0tRS2pmTE5qNnpPSEEmcD0wJm49Wk5GQmpmS0tSR2Y1Z2pHUWgwVEwwUSZ0PUFBQUFBR0YtYW5n",
+      "title": "GUCCI® AU Official Site | Redefining Luxury Fashion",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 2000,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=gucci.com"
+    }
+  ]
+}

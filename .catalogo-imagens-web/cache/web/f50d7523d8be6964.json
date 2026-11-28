@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:31:39.057493+00:00",
+  "group_key": "importados|dolce and gabbana|intenso edp masc",
+  "query": "\"DOLCE & GABBANA INTENSO EDP MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://m.media-amazon.com/images/I/71ZjthiT0qL.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.2ujgVTqsWaOOhZtJL2IXeAHaJ4&pid=15.1",
+      "source_url": "https://www.amazon.in/Heads-Guide-Drawing-Fashion-Riegelman/dp/0970246358",
+      "title": "9 Heads: A Guide to Drawing Fashion by Nancy Riegelman : Riegelman ...",
+      "provider": "web-ddgs",
+      "width": 1224,
+      "height": 1632,
+      "score": -42,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=amazon.in"
+    },
+    {
+      "image_url": "https://media.karousell.com/media/photos/products/2023/8/27/9_heads__fashion_illustration__1693150086_bb382d11_progressive.jpg",
+      "thumbnail_url": "https://ts2.explicit.bing.net/th?id=OIP.yleDCtRY37c-6f2etuQqxAHaJ4&pid=15.1",
+      "source_url": "https://www.carousell.sg/p/9-heads-fashion-illustration-book-by-nancy-riegelman-a-guide-to-drawing-fashion-1251447866/",
+      "title": "9 Heads - fashion illustration book by Nancy Riegelman (A guide to ...",
+      "provider": "web-ddgs",
+      "width": 810,
+      "height": 1080,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=carousell.sg"
+    },
+    {
+      "image_url": "https://media.karousell.com/media/photos/products/2023/8/27/9_heads__fashion_illustration__1693150086_dcdc5428_progressive.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.wmL3ztDQUHlCIHtkwDTYOQHaJ4&pid=15.1",
+      "source_url": "https://www.carousell.sg/p/9-heads-fashion-illustration-book-by-nancy-riegelman-a-guide-to-drawing-fashion-1251447866/",
+      "title": "9 Heads - fashion illustration book by Nancy Riegelman (A guide to ...",
+      "provider": "web-ddgs",
+      "width": 810,
+      "height": 1080,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=carousell.sg"
+    },
+    {
+      "image_url": "https://media.karousell.com/media/photos/products/2023/8/27/9_heads__fashion_illustration__1693150281_dc4d4d57_progressive.jpg",
+      "thumbnail_url": "https://ts3.explicit.bing.net/th?id=OIP.Ex61hyP03_A_O6pby-L60AHaJ4&pid=15.1",
+      "source_url": "https://www.carousell.sg/p/9-heads-fashion-illustration-book-by-nancy-riegelman-a-guide-to-drawing-fashion-1251447866/",
+      "title": "9 Heads - fashion illustration book by Nancy Riegelman (A guide to ...",
+      "provider": "web-ddgs",
+      "width": 810,
+      "height": 1080,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=carousell.sg"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:19:37.996591+00:00",
+  "group_key": "arabes|lattafa|mishlah lattafa",
+  "query": "\"LATTAFA MISHLAH LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.perfumenz.co.nz/cdn/shop/files/lattafa-mishlah_a62c3d16-69b0-4679-91cc-cd5630dab02a_1414x1414.png?v=1775790338",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.MHzMtJz_N-MQmdCZwl6trQHaHa&pid=15.1",
+      "source_url": "https://www.perfumenz.co.nz/products/mishlah-by-lattafa-100ml-edp",
+      "title": "Mishlah by Lattafa 100ml EDP — Perfume NZ",
+      "provider": "web-ddgs",
+      "width": 1414,
+      "height": 1414,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfumenz.co.nz"
+    },
+    {
+      "image_url": "https://casadeperfume.com/cdn/shop/files/Untitled_design_1_4aa6cfaa-1c97-45ce-b97b-97de7e2f41c4.png?v=1773432700&width=1946",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.6Qk-W0MQWzBmoRC28Y0zOwHaHa&pid=15.1",
+      "source_url": "https://casadeperfume.com/products/lattafa-mishlah-eau-de-parfum-3-4fl-oz-100ml",
+      "title": "LATTAFA MISHLAH Eau De Parfum 3.4FL.OZ | 100ML – Casa De Perfume",
+      "provider": "web-ddgs",
+      "width": 1946,
+      "height": 1946,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=casadeperfume.com"
+    },
+    {
+      "image_url": "https://dubaiperfumesa.co.za/cdn/shop/files/Mishlah-Eau-De-Parfum-100ml-Lattafa-south-afric-73.png?v=1782456836",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.YoClY4D5gAWrvl8WcVTlUQHaHa&pid=15.1",
+      "source_url": "https://dubaiperfumesa.co.za/products/mishlah-eau-de-parfum-100ml-lattafa",
+      "title": "Mishlah Eau De Parfum 100ml -Lattafa – Dubai perfumes SA",
+      "provider": "web-ddgs",
+      "width": 1314,
+      "height": 1314,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=dubaiperfumesa.co.za"
+    },
+    {
+      "image_url": "https://perfumeoriental.com/cdn/shop/files/mishlah-edp-100ml-lattafa-perfume-oriental-for-men.webp?v=1770306089&width=1445",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.GaSq3cJLrLZSSiv0uq2s2AHaHa&pid=15.1",
+      "source_url": "https://perfumeoriental.com/products/mishlah-eau-de-parfum-lattafa-perfumes",
+      "title": "MISHLAH Eau de Parfum Lattafa Perfumes | Perfume Oriental",
+      "provider": "web-ddgs",
+      "width": 700,
+      "height": 700,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfumeoriental.com"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:18:46.361216+00:00",
+  "group_key": "arabes|lattafa|lattafa atlas glacial valley",
+  "query": "\"LATTAFA LATTAFA ATLAS GLACIAL VALLEY\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.lattafaperfumes.it/pimages/LATTAFA-ATLAS-GLACIAL-VALLEY-EDP-55ML-big-1558-659.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.IYj0X1aOJhottfpAwy7zMgHaHb&pid=15.1",
+      "source_url": "https://www.lattafaperfumes.it/lattafa-atlas-glacial-valley-edp-55ml/",
+      "title": "LATTAFA ATLAS GLACIAL VALLEY EDP 55ML",
+      "provider": "web-ddgs",
+      "width": 598,
+      "height": 600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=lattafaperfumes.it"
+    },
+    {
+      "image_url": "https://emiratesoud.co.uk/cdn/shop/files/Atlas-Glacier-Perfume-55ml-EDP-Lattafa-195628640.png?v=1786438420",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.GeC7LxKtV-eP5n9jaEDWhQHaHa&pid=15.1",
+      "source_url": "https://emiratesoud.co.uk/products/atlas-glacial-valley-perfume-55ml-edp-lattafa?_pos=1&_sid=eacaee9c5",
+      "title": "Buy Atlas Glacial Valley by Lattafa 55ml: Unisex Aquatic EDP",
+      "provider": "web-ddgs",
+      "width": 2400,
+      "height": 2400,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=emiratesoud.co.uk"
+    },
+    {
+      "image_url": "https://quimicadeperfumes.com/cdn/shop/files/Screenshot-20240814_125740_Chrome_1024x1024.jpg?v=1723654904",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.qunVXf6AOtri-xp6yCKRPgHaH3&pid=15.1",
+      "source_url": "https://quimicadeperfumes.com/products/atlas-de-lattafa",
+      "title": "Atlas de Lattafa – Quimica de Perfumes",
+      "provider": "web-ddgs",
+      "width": 789,
+      "height": 838,
+      "score": 73,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/3; domínio=quimicadeperfumes.com"
+    },
+    {
+      "image_url": "https://legendperfumeria.com.py/wp-content/uploads/2025/10/atlas.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.GQXkYk108Dai5ACJH9gz6QHaHa&pid=15.1",
+      "source_url": "https://legendperfumeria.com.py/product/atlas-lattafa/",
+      "title": "Atlas Lattafa - legendperfumeria.com.py",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 73,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/3; domínio=legendperfumeria.com.py"
+    }
+  ]
+}

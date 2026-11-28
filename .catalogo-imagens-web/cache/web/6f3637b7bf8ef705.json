@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T01:58:21.072647+00:00",
+  "group_key": "arabes|al wataniah|body mist shagaf al ward alwataniah",
+  "query": "\"AL WATANIAH BODY MIST SHAGAF AL WARD ALWATANIAH\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://acdn.mitiendanube.com/stores/001/167/965/products/al-wataniah-shagaf-al-ward-perfume1-a656e805a541c7b85116748684005618-1024-1024.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.xjR6JXRrJJNVCgtKnnH2BgHaHK&pid=15.1",
+      "source_url": "https://www.pequiperfumes.com.br/produtos/al-wataniah-shagaf-al-ward-edp-100ml/",
+      "title": "Al Wataniah Shagaf al Ward EDP 100ml - Pequi Perfumes",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 990,
+      "score": 76,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=pequiperfumes.com.br"
+    },
+    {
+      "image_url": "https://i1.perfumesclub.com/grande/203351-3.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.acpso48rdZgYqCLOHS4WrAHaHa&pid=15.1",
+      "source_url": "https://www.perfumesclub.com/es/al-wataniah/shagaf-al-ward-eau-de-parfum-vaporizador/p_415684/",
+      "title": "SHAGAF AL WARD Al Wataniah - Perfume Original",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 76,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=perfumesclub.com"
+    },
+    {
+      "image_url": "https://cdn11.bigcommerce.com/s-ebkrcrbvze/images/stencil/1280x1280/products/564/1154/aab275845a77c81a250e837666151b9652b45a1b743306380a66cf5dbf4a6286__08295.1738303553.jpg?c=1",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.FBJt08iWpzgqxVpnyZriyQHaMC&pid=15.1",
+      "source_url": "https://easternperfume.com/al-wataniah-shagaf-al-ward-edp-3-4-w/",
+      "title": "AL WATANIAH SHAGAF AL WARD EDP 3.4 W - Eastern Perfume LLC",
+      "provider": "web-ddgs",
+      "width": 787,
+      "height": 1280,
+      "score": 76,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=easternperfume.com"
+    },
+    {
+      "image_url": "https://cdn.dooca.store/181275/products/frasco-al-wataniah-shagaf-al-ward-100ml-edp-perfume-feminino-floral-ambar-perfumes.jpg?v=1771330347",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.rYXHDbu3Qs1wLKbOOozsAgHaHa&pid=15.1",
+      "source_url": "https://www.ambarperfumes.com.br/produtos-shagaf-al-ward-100ml-edp-feminino",
+      "title": "Shagaf Al Ward Al Wataniah EDP 100ml | Fixação que Surpreende | Ambar ...",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1600,
+      "score": 76,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=ambarperfumes.com.br"
+    },
+    {
+      "image_url": "https://cdn.dooca.store/181275/products/mulher-elegante-segurando-frasco-al-wataniah-shagaf-al-ward-perfume-para-encontro-ambar-perfumes_640x640+fill_ffffff.jpg?v=1771330348&webp=0",
+      "thumbnail_url": "https://ts2.explicit.bing.net/th?id=OIP.RexEm73r-CgRvlHIBkPdiAHaHa&pid=15.1",
+      "source_url": "https://www.ambarperfumes.com.br/produtos-shagaf-al-ward-100ml-edp-feminino",
+      "title": "Shagaf Al Ward Al Wataniah EDP 100ml | Fixação que Surpreende | Ambar ...",
+      "provider": "web-ddgs",
+      "width": 640,
+      "height": 640,
+      "score": 76,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=ambarperfumes.com.br"
+    }
+  ]
+}

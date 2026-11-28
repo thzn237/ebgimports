@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:25:26.041585+00:00",
+  "group_key": "arabes|rasasi|hawas reina rasasi",
+  "query": "\"RASASI HAWAS REINA RASASI\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://perfumeria-esencja.pl/wp-content/uploads/2026/07/Rasasi-Hawas-Reina-1024x1024.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.sSGi5l7X4iUI4OduXZow7gHaHa&pid=15.1",
+      "source_url": "https://perfumeria-esencja.pl/onas/",
+      "title": "O nas - perfumeria-esencja.pl",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumeria-esencja.pl"
+    },
+    {
+      "image_url": "https://dxbperfume.co.uk/cdn/shop/files/reina_302482a4-cb0d-488a-b856-ecc3d830d25f.jpg-Photoroom.png?v=1783335374&width=1080",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.d8s6lAhie_RXZx1mV4dv9wHaHa&pid=15.1",
+      "source_url": "https://dxbperfume.co.uk/products/rasasi-hawas-reina",
+      "title": "Rasasi Hawas Reina",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=dxbperfume.co.uk"
+    },
+    {
+      "image_url": "https://perfumeriareinaroja.com/cdn/shop/files/IMG-6878.png?v=1750196440&width=1445",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.ZqkrHA3NHUfMMHS7va9-qwHaLH&pid=15.1",
+      "source_url": "https://perfumeriareinaroja.com/products/hawas-fire-rasasi",
+      "title": "Hawas Fire Rasasi – Reina Roja Perfumería",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1536,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumeriareinaroja.com"
+    },
+    {
+      "image_url": "https://www.myroyalmusk.com/cdn/shop/files/reina1.png?v=1783532776&width=1500",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.MUtuUJB-gn2FFOhvTMHpqAHaHa&pid=15.1",
+      "source_url": "https://www.myroyalmusk.com/products/rasasi-hawas-reina-eau-de-parfum-100ml-spray",
+      "title": "Rasasi Hawas Reina Eau de Parfum 100ml Spray – my royal musk",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=myroyalmusk.com"
+    }
+  ]
+}

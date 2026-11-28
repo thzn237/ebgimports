@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T01:58:26.786701+00:00",
+  "group_key": "arabes|al wataniah|durrat al aroos feminino al wataniah",
+  "query": "\"AL WATANIAH DURRAT AL AROOS FEMININO AL WATANIAH\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://puntotienda.com.py/wp-content/uploads/2024/07/3006.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.0XHohXqAu2KaRhcZhryNuQHaHb&pid=15.1",
+      "source_url": "https://puntotienda.com.py/comprar/al-wataniah-durrat-al-aroos-edp-85ml/",
+      "title": "AL WATANIAH DURRAT AL AROOS EDP 85ML - Punto Tienda",
+      "provider": "web-ddgs",
+      "width": 1125,
+      "height": 1128,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=puntotienda.com.py"
+    },
+    {
+      "image_url": "https://compras.macedonia.com.py/wp-content/uploads/2022/09/Durrat-Al-Aroos-Al-Wataniah-Eau-de-Parfum-03.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP._rcjd5gpK_a7sWSimBwQrQHaHa&pid=15.1",
+      "source_url": "https://compras.macedonia.com.py/producto/al-wataniah-durrat-al-aroos-eau-de-parfum-feminino-85ml/",
+      "title": "AL WATANIAH-DURRAT AL AROOS EAU DE PARFUM FEMININO 85ML – Macedonia",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=compras.macedonia.com.py"
+    },
+    {
+      "image_url": "https://aromedecapelin.cdn.magazord.com.br/img/2023/08/produto/3171/anyconv-com-durrat-al-aroos-al-wataniah-feminino-119-1-c569d78ff4bab1e46c5bc3e1d1f47ad2.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.xtBsS9X7LyP-IuIndrcyxgHaHa&pid=15.1",
+      "source_url": "https://www.aromedecapelin.com.br/al-wataniah-durrat-al-aroos-eau-de-parfum-feminino",
+      "title": "Al Wataniah Durrat Al Aroos Eau de Parfum Feminino",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=aromedecapelin.com.br"
+    },
+    {
+      "image_url": "https://i5.walmartimages.com/seo/Al-Wataniah-Durrat-Al-Aroos-Eau-de-Parfum-85-ml-Spray_6e2242df-98f9-4729-b068-242936235db7.9f66a6b44fd65e1aa7a0bfc171c39d97.jpeg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.dsEhSQFkJduuhXNp6xnI9wHaHb&pid=15.1",
+      "source_url": "https://www.walmart.com/ip/Al-Wataniah-Durrat-Al-Aroos-Eau-de-Parfum-85-ml-Spray/1966655205",
+      "title": "Al Wataniah Durrat Al Aroos Eau de Parfum 85 ml Spray - Walmart.com",
+      "provider": "web-ddgs",
+      "width": 1712,
+      "height": 1716,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=walmart.com"
+    },
+    {
+      "image_url": "https://dcdn.mitiendanube.com/stores/003/191/953/products/c2621fd5b1b87af1b8b38bc063ddeb74-65cb11cb52f9ccfafb17234954935996-1024-1024.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.3kXDfwT902gOP3iygi_TBgHaHa&pid=15.1",
+      "source_url": "https://www.perfumariasalamanca.com.br/produtos/durrat-al-aroos-al-wataniah-perfume-feminino-eau-de-parfum-85ml-arabe/",
+      "title": "Durrat Al Aroos Al Wataniah Perfume Feminino Eau de Parfum 85ml Árabe",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumariasalamanca.com.br"
+    }
+  ]
+}

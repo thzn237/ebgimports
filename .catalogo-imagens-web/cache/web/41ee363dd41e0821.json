@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:06:19.630099+00:00",
+  "group_key": "arabes|french avenue|french avenue tropical kiss",
+  "query": "\"FRENCH AVENUE FRENCH AVENUE TROPICAL KISS\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22FRENCH+AVENUE+FRENCH+AVENUE+TROPICAL+KISS%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:30:34.532560+00:00",
+  "group_key": "importados|carolina herrera|bad boy cobalt absolute edp masc",
+  "query": "\"CAROLINA HERRERA BAD BOY COBALT ABSOLUTE EDP MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://media.istockphoto.com/id/2163807807/vector/the-carolinas-or-carolina-the-u-s-states-north-and-south-carolina-political-map.jpg?s=1024x1024&w=is&k=20&c=9wHU5BNXB1cd9Pc7duVcbLib9TkDh5jdxU3DW322hhI=",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.eVRESYeZ0AvC82CuvFCvpAHaFC&pid=15.1",
+      "source_url": "https://www.istockphoto.com/vector/the-carolinas-or-carolina-the-u-s-states-north-and-south-carolina-political-map-gm2163807807-584132867",
+      "title": "The Carolinas Or Carolina The Us States North And South Carolina ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 697,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/5; domínio=istockphoto.com"
+    },
+    {
+      "image_url": "https://media-cdn.tripadvisor.com/media/photo-c/1280x250/14/10/2f/48/north-carolina.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.bzkGKgE5xfJ0odCx-Le-DwHaE6&pid=15.1",
+      "source_url": "https://www.tripadvisor.com.eg/Tourism-g28954-North_Carolina-Vacations.html",
+      "title": "السياحة في North Carolina: أفضل ما في North Carolina لعام 2026 ...",
+      "provider": "web-ddgs",
+      "width": 1280,
+      "height": 848,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/5; domínio=tripadvisor.com.eg"
+    },
+    {
+      "image_url": "https://thumbs.dreamstime.com/b/comprehensive-panoramic-view-north-south-carolina-exploring-states-rich-geography-borders-breathtaking-map-373430026.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.Fy0sUfWaA1xKvdtaQmjTPgHaE7&pid=15.1",
+      "source_url": "https://www.dreamstime.com/comprehensive-panoramic-view-north-south-carolina-exploring-states-rich-geography-borders-breathtaking-map-image373430026",
+      "title": "A Comprehensive Panoramic View of North and South Carolina Exploring ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 533,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/5; domínio=dreamstime.com"
+    },
+    {
+      "image_url": "https://www.travelandleisure.com/thmb/-y7nRGfgq7N7b_Ke2gbDEa4DySY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/TAL-chimney-rock-PLACESNC0823-a8eb26b946d545529ed8b445056c2c2b.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.ZKefAnX079U0290zNP23ngHaE8&pid=15.1",
+      "source_url": "https://www.travelandleisure.com/best-places-to-visit-in-north-carolina-7724639",
+      "title": "25 Best Places to Visit in North Carolina",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1000,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/5; domínio=travelandleisure.com"
+    }
+  ]
+}

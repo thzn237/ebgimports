@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:50:04.879652+00:00",
+  "group_key": "arabes|aurora scents|aurora scents olibanum",
+  "query": "\"AURORA SCENTS AURORA SCENTS OLIBANUM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume/social.121274.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.Z6rjcxtgIx82ymFcF1sT_wHaD0&pid=15.1",
+      "source_url": "https://www.fragrantica.com/perfume/Aurora-Scents/Olibanum-121274.html",
+      "title": "Olibanum Aurora Scents perfume - a new fragrance for women and men 2025",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 620,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=fragrantica.com"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1198628/promoo_aurora_scents_olibanum_edp_compartilhvel_2_20260225151925_668e8ee4630b.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.uScp4xugHwldIpdyDeTjvAHaHa&pid=15.1",
+      "source_url": "https://www.perfumarweb.com.br/promocao/promocao-aurora-scents-olibanum-edp-compartilhavel-100ml-obs-envio-em-ate-5-dias-uteis",
+      "title": "Aurora Scents Olibanum EDP 100ml - Perfume Compartilhável com Envio Rápido",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1600,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfumarweb.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1198628/promoo_aurora_scents_olibanum_edp_compartilhvel_1_20260225151925_d4e826e2ab54.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.y4wrmn2LJRnjiVyWGUF8IAHaHa&pid=15.1",
+      "source_url": "https://www.perfumarweb.com.br/promocao/promocao-aurora-scents-olibanum-edp-compartilhavel-100ml-obs-envio-em-ate-5-dias-uteis",
+      "title": "Aurora Scents Olibanum EDP 100ml - Perfume Compartilhável com Envio Rápido",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfumarweb.com.br"
+    },
+    {
+      "image_url": "https://leparfum.ae/wp-content/uploads/2026/01/Olibanum2.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.FWGFaAx3XY9Jf4j0t2EFgQHaHa&pid=15.1",
+      "source_url": "https://leparfum.ae/product/olibanum-aurora-scents/",
+      "title": "Olibanum Aurora Scents EDP : A Modern Aromatic Fragrance",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=leparfum.ae"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume/o.121274.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.YNcPS-xwuhYgW6uQP5-YZAAAAA&pid=15.1",
+      "source_url": "https://www.fragrantica.com/perfume/Aurora-Scents/Olibanum-121274.html",
+      "title": "Olibanum Aurora Scents perfume - a new fragrance for women and men 2025",
+      "provider": "web-ddgs",
+      "width": 423,
+      "height": 484,
+      "score": 93,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=fragrantica.com"
+    }
+  ]
+}

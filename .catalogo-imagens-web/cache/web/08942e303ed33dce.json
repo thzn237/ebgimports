@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T02:12:25.807916+00:00",
+  "group_key": "arabes|armaf|armaf club de nuit elite",
+  "query": "\"ARMAF ARMAF CLUB DE NUIT ELITE\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.eliteperfumes.cl/cdn/shop/files/armaf-1238455915.png?v=1778797269&width=1000",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.km039yUp9bxnF2jzudtQSQHaHa&pid=15.1",
+      "source_url": "https://www.eliteperfumes.cl/products/armaf-armaf-club-de-nuit-bling-edp-75-ml-u",
+      "title": "Armaf Club De Nuit Bling EDP 75 ml (U) – Elite Perfumes",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=eliteperfumes.cl"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/secundar/o.137110.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.hv3aghtr2FNhpr_ph45tSQHaHa&pid=15.1",
+      "source_url": "https://www.fragrantica.com/perfume/Armaf/Club-de-Nuit-Woman-Extreme-Edition-112776.html",
+      "title": "Club de Nuit Woman Extreme Edition Armaf perfume - a new fragrance for ...",
+      "provider": "web-ddgs",
+      "width": 2100,
+      "height": 2100,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=fragrantica.com"
+    },
+    {
+      "image_url": "https://www.perfumes.com.ph/cdn/shop/files/armaf-club-de-nuit-edt-for-men-105ml-perfume-philippines-best-price.webp?v=1698320034&width=1024",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.vrXRWRD32otLdRNQkBYxFgHaHa&pid=15.1",
+      "source_url": "https://www.perfumes.com.ph/collections/vendors?q=Armaf",
+      "title": "Armaf",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=perfumes.com.ph"
+    },
+    {
+      "image_url": "https://armaf-perfumes.com/images/armaf-club-de-nuit-woman-edp-100ml.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.qM9S2vkj3MxlL81n4Yi1gQHaHa&pid=15.1",
+      "source_url": "https://armaf-perfumes.com/club-de-nuit",
+      "title": "Club de Nuit | Armaf Perfumes",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=armaf-perfumes.com"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/I/61kxvgKzzrL._AC_SL1500_.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.MC3f3oLC0PRhg01CB5c1bAHaGI&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Armaf-Club-Parfum-Feminino-105ml/dp/B00CLF6K3I",
+      "title": "Armaf – Club De Nuit Eau de Parfum Feminino 105ml | Amazon.com.br",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1243,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=amazon.com.br"
+    }
+  ]
+}

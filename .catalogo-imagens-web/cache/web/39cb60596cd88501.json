@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:40:11.286861+00:00",
+  "group_key": "importados|ralph lauren|ralph s club edp masc",
+  "query": "\"RALPH LAUREN RALPH'S CLUB EDP MASC\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22RALPH+LAUREN+RALPH%27S+CLUB+EDP+MASC%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

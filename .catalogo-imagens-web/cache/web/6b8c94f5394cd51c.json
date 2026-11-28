@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:32:36.121795+00:00",
+  "group_key": "importados|giorgio armani|armani code edt masc",
+  "query": "\"GIORGIO ARMANI ARMANI CODE EDT MASC\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22GIORGIO+ARMANI+ARMANI+CODE+EDT+MASC%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

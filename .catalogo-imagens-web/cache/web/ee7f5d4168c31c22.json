@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:23:58.876006+00:00",
+  "group_key": "arabes|orientica|amber rouge orientica",
+  "query": "\"ORIENTICA AMBER ROUGE ORIENTICA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn-shopkit.com/usercontent/arabiaperfumes/media/images/a2f96f5-201429-orientica-amber-rouge-eau-de-parfum-unissexo___220727.png",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.ovlvWrTkrtGOp5Ymc9ahhgHaHa&pid=15.1",
+      "source_url": "https://www.arabiaperfumes.pt/product/amber-rouge-or-orientica",
+      "title": "Amber Rouge | Orientica | ArábiaPerfumes",
+      "provider": "web-ddgs",
+      "width": 653,
+      "height": 653,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=arabiaperfumes.pt"
+    },
+    {
+      "image_url": "https://cierraperfumes.com/cdn/shop/files/Orientica_AmberRougeEdp100MlU2.webp?v=1762242533&width=1200",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.yTkFsxaCPpYKlGviWj1ztwHaHa&pid=15.1",
+      "source_url": "https://cierraperfumes.com/products/orientica-amber-rouge-edp-100ml-u",
+      "title": "Orientica, Amber Rouge Edp 100Ml U – Cierra Perfumes - Home of Originals",
+      "provider": "web-ddgs",
+      "width": 900,
+      "height": 900,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=cierraperfumes.com"
+    },
+    {
+      "image_url": "https://www.perfumenz.co.nz/cdn/shop/files/orientica-amber-rouge-150ml_1568x1568.png?v=1696812317",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.Ntfplnk7Htl6_I1gN8VuvQHaHa&pid=15.1",
+      "source_url": "https://www.perfumenz.co.nz/products/amber-rouge-by-orientica-150ml-edp",
+      "title": "Amber Rouge by Orientica 150ml EDP — Perfume NZ",
+      "provider": "web-ddgs",
+      "width": 1568,
+      "height": 1568,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumenz.co.nz"
+    },
+    {
+      "image_url": "https://jotasperfume.com/cdn/shop/files/61IRwf1clnL._SL1080.jpg?v=1771780198&width=1200",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.poDUz9yBF4NI96Wv38ZSYAHaHa&pid=15.1",
+      "source_url": "https://jotasperfume.com/products/amber-rouge-orientica-premium",
+      "title": "Amber Rouge Orientica Premium – Jota's Perfume",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=jotasperfume.com"
+    }
+  ]
+}

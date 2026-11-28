@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:25:31.045762+00:00",
+  "group_key": "arabes|rasasi|hawas tropical rasasi",
+  "query": "\"RASASI HAWAS TROPICAL RASASI\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://woman-trend.com/wp-content/uploads/2026/04/summer-crop-top-outfits-2026-16.webp",
+      "thumbnail_url": "https://ts1.explicit.bing.net/th?id=OIP.5iF2XREOZDqXSif7PFDPDgHaJ3&pid=15.1",
+      "source_url": "https://woman-trend.com/fashion-trends/summer-crop-top-outfits-2026-casual-simple/",
+      "title": "Summer Crop Top Outfits 2026 – Casual Simple Looks with Jeans, Trousers ...",
+      "provider": "web-ddgs",
+      "width": 853,
+      "height": 1137,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=woman-trend.com"
+    },
+    {
+      "image_url": "https://www.bellanaijastyle.com/wp-content/uploads/2026/11/SnapInsta-Ai_3319330422741122067-e1795429082597.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIF.NE1uf60ryX3lQbKQGo2bQg&pid=15.1",
+      "source_url": "https://www.bellanaijastyle.com/how-to-wear-jeans-and-a-nice-top-outfit-ideas/",
+      "title": "How to Wear Jeans and a Nice Top: 12 Stylish Outfit Ideas | BN Style",
+      "provider": "web-ddgs",
+      "width": 1076,
+      "height": 1253,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=bellanaijastyle.com"
+    },
+    {
+      "image_url": "https://woman-trend.com/wp-content/uploads/2026/04/summer-crop-top-outfits-2026-11.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.918l3DVcJweopIueOK8rCAHaHa&pid=15.1",
+      "source_url": "https://woman-trend.com/fashion-trends/summer-crop-top-outfits-2026-casual-simple/",
+      "title": "Summer Crop Top Outfits 2026 – Casual Simple Looks with Jeans, Trousers ...",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=woman-trend.com"
+    },
+    {
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/7b60de98-7685-44fb-910a-af4be51505dc.jpeg?crop=1xw:1xh;center,top",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIF.Gqojm0/sWIH5ptES7+8ogw&pid=15.1",
+      "source_url": "https://www.harpersbazaar.com/nl/mode-juwelen/g74506016/witte-jeans-combinatie-winter/",
+      "title": "De mooiste wintercombinaties met een witte jeans",
+      "provider": "web-ddgs",
+      "width": 3386,
+      "height": 5080,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=harpersbazaar.com"
+    }
+  ]
+}

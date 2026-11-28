@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T02:13:02.494463+00:00",
+  "group_key": "arabes|armaf|armaf splash lyna",
+  "query": "\"ARMAF ARMAF SPLASH LYNA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://perfumespremiumperu.com/wp-content/uploads/2024/09/CLUB-DE-NUIT-ICONIC_3-1.jpeg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.-wMU0il2yEmF1snlyczBsAHaHa&pid=15.1",
+      "source_url": "https://perfumespremiumperu.com/product/armaf-odyssey-aqua-eau-de-parfum-for-men-100ml/",
+      "title": "Armaf Odyssey Aqua EDP for Men 100ml - perfumespremiumperu.com",
+      "provider": "web-ddgs",
+      "width": 1125,
+      "height": 1125,
+      "score": 58,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=perfumespremiumperu.com"
+    },
+    {
+      "image_url": "https://brandstore.lk/wp-content/uploads/2025/05/ARMAF-CLUB-DE-NUIT-ICONIC-EDP-105ML.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.K75mBS5mg3RhHSvqYAbLjgHaHa&pid=15.1",
+      "source_url": "https://brandstore.lk/product/armaf-club-de-nuit-iconic-edp-105ml/",
+      "title": "ARMAF CLUB DE NUIT ICONIC EDP 105ML - Perfume Store Online | Luxury ...",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 58,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=brandstore.lk"
+    },
+    {
+      "image_url": "https://perfumegh.com/wp-content/uploads/2023/03/ARMAF_CLUBDENUITINTENSEMAN.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.0aSA27_xWFLFSUNCm_l7qwHaHa&pid=15.1",
+      "source_url": "https://perfumegh.com/product/armaf-club-de-nuit-intense-man-edt-105ml/",
+      "title": "Armaf Club de Nuit Intense Man EDT – 105ML – The Perfume HQ, Accra",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 58,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=perfumegh.com"
+    },
+    {
+      "image_url": "https://maisonduperfume.com/v1/wp-content/uploads/2023/06/maison-du-perfume-armaf-club-de-nuit-sillage-02.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.25nq9_ejt3RheC9EK-iDLwHaHa&pid=15.1",
+      "source_url": "https://maisonduperfume.com/producto/odyssey-mandarin-sky-elixir-armaf/",
+      "title": "Odyssey Mandarin Sky Elixir Armaf",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 58,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=maisonduperfume.com"
+    },
+    {
+      "image_url": "https://cdn.notinoimg.com/detail_main_hq/armaf/6294015180367_02-o/club-de-nuit-man-intense-limited-edition-ii___240926.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.GQ9L--JYKju8xhrXNNV8vAHaHx&pid=15.1",
+      "source_url": "https://www.notino.es/armaf/club-de-nuit-man-intense-limited-edition-ii-eau-de-parfum-para-hombre/",
+      "title": "Armaf Club de Nuit Man Intense Limited Edition II. Eau de Parfum para ...",
+      "provider": "web-ddgs",
+      "width": 952,
+      "height": 1000,
+      "score": 58,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/2; domínio=notino.es"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:36:08.201188+00:00",
+  "group_key": "importados|lancome|la vie est belle body lotion",
+  "query": "\"LANCÔME LA VIE EST BELLE BODY LOTION\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1144493/kit_coffre_la_vie_est_belle_lancome_edp_100ml_bod_1_20260425122603_e20b8c834bea.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.Pfj3LLVRx6ra4m8mw0Wa8AHaHa&pid=15.1",
+      "source_url": "https://www.lamsperfumes.com.br/perfumes/kits/kit-coffre-la-vie-est-belle-lancome-edp-100ml-body-lotion-50ml-miniatura-4ml",
+      "title": "Kit Coffret La Vie est Belle Lancôme EDP 100ml + Loção Corporal 50ml ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=6/6; domínio=lamsperfumes.com.br"
+    },
+    {
+      "image_url": "https://cdn.vuahanghieu.com/unsafe/0x0/left/top/smart/filters:quality(90)/https://admin.vuahanghieu.com/upload/news/content/2021/10/lancome-la-vie-est-belle-edp__2__c41e48bbdcd4426885e0c7a2f08ae42b_master-jpg-1635498769-29102021161249.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.B6xUNddASbxBnuawFiTtRgHaHa&pid=15.1",
+      "source_url": "https://niperfume.com/set-lancome-la-vie-est-belle-edp-50ml-body-lotion-50ml",
+      "title": "Set Lancôme La Vie Est Belle EDP 50ml + Body Lotion 50ml | NIPERFUME",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=6/6; domínio=niperfume.com"
+    },
+    {
+      "image_url": "https://franmakes.com.br/wp-content/uploads/2025/12/3ce88e3117158d2525432914c94f67f7.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.O5j4rcEMNUtZm0mU5hReLwHaHa&pid=15.1",
+      "source_url": "https://franmakes.com.br/lancome-la-vie-est-belle-eau-de-parfum-perfume-feminino-100ml-body-lotion-50ml-miniatura-4ml/",
+      "title": "Lancome La Vie Est Belle Eau de Parfum - Perfume Feminino 100ml + Body ...",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=6/6; domínio=franmakes.com.br"
+    },
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/459610/lancome-la-vie-est-belle-kit-coffret-natal-2021-perfume-feminino-body-lotion-genifique--5-.jpg?v=637708741072930000",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.rgXMAXtlCd3Vtfkmz0WkHQHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/lancome-la-vie-est-belle-kit-coffret-natal-2021-perfume-feminino-body-lotion-genifique/p",
+      "title": "Lancôme La Vie Est Belle Kit – Perfume Feminino + Body Lotion + Mini ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=6/6; domínio=epocacosmeticos.com.br"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:37:06.225159+00:00",
+  "group_key": "importados|mont blanc|legend elixir parfum masc",
+  "query": "\"MONT BLANC LEGEND ELIXIR PARFUM MASC\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22MONT+BLANC+LEGEND+ELIXIR+PARFUM+MASC%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

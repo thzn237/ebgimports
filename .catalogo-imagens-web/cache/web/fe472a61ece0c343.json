@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:39:47.719956+00:00",
+  "group_key": "importados|rabanne|pure xs edp fem",
+  "query": "\"RABANNE PURE XS EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://m.media-amazon.com/images/I/71fzj8V8hGL.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.t7WM6XGa6FuorvGvDXEUIgHaHa&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Perfume-Pure-Her-Parfum-50ml/dp/B07H6J9754",
+      "title": "Perfume Feminino Pure Xs, Paco Rabanne : Amazon.com.br: Beleza",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://fraguru.com/photogram/p1200/mu/pt/ETH1yriaHIgvQs7Z.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.0THzGDGKw7TbyuRhNwYALQHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Rabanne/Pure-XS-For-Her-51424.html",
+      "title": "Pure XS For Her Rabanne perfume - a fragrância Feminino 2018",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://fraguru.com/photogram/p1200/8k/pi/bPU6k1sXFnFy5oOs.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.8HgceAinv6RVbmcJN1LzFgHaHa&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Rabanne/Pure-XS-For-Her-51424.html",
+      "title": "Pure XS For Her Rabanne perfume - a fragrância Feminino 2018",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://dw0jruhdg6fis.cloudfront.net/producao/24893916/original",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.O5outTFgicxySrVoL9fWGgHaHa&pid=15.1",
+      "source_url": "https://www.ladygriffeoficial.com.br/perfume-feminino-pure-xs-for-her-paco-rabanne-eau-de-parfum/prod-7519101/",
+      "title": "Lady Griffe - Beleza & Estilo - Perfume Feminino Pure XS For Her Paco ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=ladygriffeoficial.com.br"
+    }
+  ]
+}

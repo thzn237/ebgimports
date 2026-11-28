@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:39:23.732403+00:00",
+  "group_key": "importados|rabanne|olympea elixir edp fem",
+  "query": "\"RABANNE OLYMPEA ELIXIR EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://m.media-amazon.com/images/I/71hr+esU6DL._AC_.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.hhuHDQIHGpZLLFu031r78QHaOF&pid=15.1",
+      "source_url": "https://www.amazon.com/YUMIONB-Hammer-2-Stroke-Demolition-Concrete/dp/B0DGTG6V7X",
+      "title": "YUMIONB Jack Hammer, 1900W 52CC 2-Stroke Demolition Jack Hammer Gas ...",
+      "provider": "web-ddgs",
+      "width": 1302,
+      "height": 2477,
+      "score": -42,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=amazon.com"
+    },
+    {
+      "image_url": "https://www.evansclarke.com.au/uploaded/1650243_1.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.abuW10PMqZJzbRrWLO2vKAHaFj&pid=15.1",
+      "source_url": "https://storage.googleapis.com/doghttgjprtoje/chisel-install.html",
+      "title": "Chisel Install at Claire Grissom blog",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 768,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=storage.googleapis.com"
+    },
+    {
+      "image_url": "https://lzd-img-global.slatic.net/g/p/3d3f81cec8f979e7bc22c2fdc1a5d181.png_720x720q80.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.-PGPs4UBSP3dJzU71fwjUQHaHa&pid=15.1",
+      "source_url": "https://www.lazada.com.ph/products/original-bosch-demolition-hammer-gsh-500-hex-shank-chisel-bit-in-hard-case-power-tool-chipping-gun-for-concrete-masonry-tile-mini-breaker-jack-drill-flat-pointed-gsh500-gsh5-5-bcrdtl-makita-i191068053.html",
+      "title": "ORIGINAL BOSCH Demolition Hammer GSH 500 Hex Shank Chisel Bit in Hard ...",
+      "provider": "web-ddgs",
+      "width": 720,
+      "height": 720,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=lazada.com.ph"
+    },
+    {
+      "image_url": "https://www.oakgroverental.net/itemimages/6018.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.08x33eC7TYOQFPvZGix1XgHaNv&pid=15.1",
+      "source_url": "https://www.oakgroverental.net/equipment.asp?action=category&category=37&key=HAMLGJACK",
+      "title": "Jack hammer large elect bosch rentals Oak Grove MO | Where to rent jack ...",
+      "provider": "web-ddgs",
+      "width": 640,
+      "height": 1188,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=oakgroverental.net"
+    }
+  ]
+}

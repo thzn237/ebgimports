@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T01:58:43.433295+00:00",
+  "group_key": "arabes|al wataniah|oud mistery intense al wataniah",
+  "query": "\"AL WATANIAH OUD MISTERY INTENSE AL WATANIAH\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://brandss.com.py/index/wp-content/uploads/2025/09/A-733.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.VYb_G6rmeLC28w-IBATr5wHaHa&pid=15.1",
+      "source_url": "https://brandss.com.py/index/producto/perfume-masculino-al-wataniah-oud-mystery-intense-edp-100ml/",
+      "title": "PERFUME MASCULINO AL WATANIAH OUD MYSTERY INTENSE EDP 100ML – Brands",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=brandss.com.py"
+    },
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/664356a129c3a/perfume-arabe-al-wataniah-oud-mystery-intense-edp-100ml-unissex-2-691895255f5c1.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.dAUyhnZHvtTu28OLWErsyQHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-al-wataniah-oud-mystery-intense-edp-100ml-masculino/",
+      "title": "Perfume Arabe Al Wataniah Oud Mystery Intense EDP 100ml Unissex",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=brandcollectionatacado.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1435230/oud_mystery_al_wataniah_intense_eau_de_parfum_100m_1_20251202152348_b20110edfe15.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.mJZChvPDmcxE8YJ6u4-hUgHaHa&pid=15.1",
+      "source_url": "https://www.mubeperfumesimportados.com.br/perfumes-arabes/oud-mystery-al-wataniah-intense-eau-de-parfum-100ml",
+      "title": "Oud Mystery Al Wataniah Intense Eau de Parfum 100ml - Loja de Perfumes ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=mubeperfumesimportados.com.br"
+    },
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/664356a129c3a/perfume-arabe-al-wataniah-oud-mystery-intense-edp-100ml-unissex-4-6918952559e6f.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.a7Sjda8-btgL-p_tuCTMyQHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-al-wataniah-oud-mystery-intense-edp-100ml-masculino/",
+      "title": "Perfume Arabe Al Wataniah Oud Mystery Intense EDP 100ml Unissex",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=brandcollectionatacado.com.br"
+    },
+    {
+      "image_url": "https://cdn.dooca.store/181275/products/frasco-oud-mystery-intense-al-wataniah-100ml-edp-perfume-unissex-amadeirado-ambar-perfumes.jpg?v=1771182221",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.6JzPBk-vFwh19CBI703G5QHaHa&pid=15.1",
+      "source_url": "https://www.ambarperfumes.com.br/produtos-oud-mystery-intense-100ml-edp-unissex",
+      "title": "Oud Mystery Intense - Al Wataniah EDP 100ml Original | Ambar Perfumes",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1600,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=ambarperfumes.com.br"
+    }
+  ]
+}

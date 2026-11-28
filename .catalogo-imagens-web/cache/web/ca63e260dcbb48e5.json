@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:33:08.484103+00:00",
+  "group_key": "importados|giorgio armani|si edp fem validade ate 11 2027",
+  "query": "\"GIORGIO ARMANI SI EDP FEM (VALIDADE ATÉ 11/2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://m.media-amazon.com/images/I/71o8GE+ZCpL._AC_SL1500_.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.vmk8yJVhX8Z59e-LYcf2pQHaUW&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Perfume-Feminino-Giorgio-Armani-Parfum/dp/B00DAV0Z88",
+      "title": "Giorgio Armani Si Woman Edp 100Ml : Amazon.com.br: Beleza",
+      "provider": "web-ddgs",
+      "width": 546,
+      "height": 1500,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1048527/essencia_perfume_fem_si_1001630_1_3713254bc36dd4a20e010570a5e8be6c.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.NxMlS8Nt1KIOAQVwpei-bAHaHa&pid=15.1",
+      "source_url": "https://www.aromaidealstore.com.br/si-giorgio-armani-essencia-perfume",
+      "title": "Essência Perfume Fem. Si",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=aromaidealstore.com.br"
+    },
+    {
+      "image_url": "https://product-data.raiadrogasil.io/images/17029261.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.tGSRaCx1UsU3TAd1WsWsLwHaHa&pid=15.1",
+      "source_url": "https://www.drogasil.com.br/perfume-feminino-si-giorgio-armani-100-ml-eau-de-parfum-1394537.html",
+      "title": "Perfume Feminino Si Giorgio Armani 100 Ml Eau de Parfum 1394537 | Drogasil",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=drogasil.com.br"
+    },
+    {
+      "image_url": "https://50029.cdn.simplo7.net/static/50029/sku/feminino-si-perfume-feminino-eau-de-parfum-giorgio-armani-disponivel-30-ml-50-ml-100-ml--p-1777038731210.jpeg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.ETTD33tOHVYSa_PloRPHiQHaHT&pid=15.1",
+      "source_url": "https://www.vidabellaperfumaria.com.br/feminino/si-perfume-feminino-eau-de-parfum-giorgio-armani-disponivel-30-ml-50-ml-100-ml--p",
+      "title": "Si Perfume Feminino Giorgio Armani",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1066,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=vidabellaperfumaria.com.br"
+    }
+  ]
+}

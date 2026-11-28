@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:31:59.244746+00:00",
+  "group_key": "importados|giorgio armani|acqua di gio edp masc",
+  "query": "\"GIORGIO ARMANI ACQUA DI GIO EDP MASC\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22GIORGIO+ARMANI+ACQUA+DI+GIO+EDP+MASC%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

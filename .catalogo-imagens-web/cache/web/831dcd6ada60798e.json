@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:51:20.879045+00:00",
+  "group_key": "arabes|bidaya|maktub la vie unissex bidaya",
+  "query": "\"BIDAYA MAKTUB LA VIE UNISSEX - BIDAYA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_754324-MLB99034362956_112025-E-perfume-maktub-la-vie-bidaya-eau-de-parfum-100ml-unisex.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.oTpyW6OQsX0dVmIOTn-FwAHaHa&pid=15.1",
+      "source_url": "https://lista.mercadolivre.com.br/bidaya",
+      "title": "Bidaya | Mercado Livre",
+      "provider": "web-ddgs",
+      "width": 560,
+      "height": 560,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=lista.mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume-thumbs/375x500.120498.2x.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.wEZUI3oQ1j2Qql8GXAJfmwHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Bidaya-Parfums/Maktub-La-Vie-120498.html",
+      "title": "Maktub La Vie Bidaya Parfums perfume - a novo fragrância Compartilhável ...",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_618524-MLA96399379007_102025-O.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.DTHFgwq8aWFjGhevMxYIFgHaHa&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/maktub-la-vie-bidaya-eau-de-parfum-100ml-unisex/up/MLBU3860646601",
+      "title": "Maktub La Vie Bidaya Eau De Parfum 100ml Unisex | MercadoLivre",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/secundar/o.145860.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.S1rmDYh37Shq1echyW_X6AHaHa&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Bidaya-Parfums/Maktub-La-Vie-120498.html",
+      "title": "Maktub La Vie Bidaya Parfums perfume - a novo fragrância Compartilhável ...",
+      "provider": "web-ddgs",
+      "width": 1920,
+      "height": 1920,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://cdn.atacadoconnect.com/produtos/1330106/perfume-bidaya-maktub-la-vie-eau-de-parfum-unissex-100ml-1330106-54998.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.H2SY8FYwkzNAl8QReAmeIgHaHa&pid=15.1",
+      "source_url": "https://atacadoconnect.com/produto/perfumes/perfume-bidaya-maktub-la-vie-eau-de-parfum-unissex-100ml/1330106",
+      "title": "Perfume Bidaya Maktub La Vie Eau de Parfum Unissex 100ml",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=atacadoconnect.com"
+    }
+  ]
+}

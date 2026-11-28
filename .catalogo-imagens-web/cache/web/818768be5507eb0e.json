@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:32:43.787313+00:00",
+  "group_key": "importados|giorgio armani|coffret acqua di gio edt kit masc gel douche",
+  "query": "\"GIORGIO ARMANI COFFRET ACQUA DI GIO EDT KIT MASC + GEL DOUCHE\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22GIORGIO+ARMANI+COFFRET+ACQUA+DI+GIO+EDT+KIT+MASC+%2B+GEL+DOUCHE%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-11-28T16:41:33.118642+00:00",
+  "group_key": "importados|yves saint laurent|libre intense edp fem",
+  "query": "\"YVES SAINT LAURENT LIBRE INTENSE EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://i.pinimg.com/736x/03/0f/ee/030fee935994e1f5fbd4bc0d31a63f8a.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.XUXp4KQjVaueB6octCe6awHaHa&pid=15.1",
+      "source_url": "https://www.pinterest.com/pin/354517801920184565/",
+      "title": "Behlen Country 3 ft. x 8 ft. Galvanized Fence Panel 4 in. x 4 in ...",
+      "provider": "web-ddgs",
+      "width": 736,
+      "height": 736,
+      "score": -85,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=pinterest.com"
+    }
+  ]
+}

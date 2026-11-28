@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:21:10.247806+00:00",
+  "group_key": "arabes|maison al hambra|athena maison alhambra",
+  "query": "\"MAISON AL HAMBRA ATHENA MAISON ALHAMBRA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdnx.jumpseller.com/perfumes-mp/image/67936249/resize/1200/1200?1758916470",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.Qhg2guKwW89Iv9rErSnu9gHaHa&pid=15.1",
+      "source_url": "https://perfumesmp.cl/maison-alhambra-athena-100ml-edp",
+      "title": "MAISON ALHAMBRA ATHENA 100ML EDP",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumesmp.cl"
+    },
+    {
+      "image_url": "https://www.duneperfumes.com.au/cdn/shop/files/athena-100ml-edp-maison-alhambramaison-alhambra-166700.jpg?v=1724248694&width=1100",
+      "thumbnail_url": "https://ts4.explicit.bing.net/th?id=OIP.YV2ZDTN4c5IsXq1Hakz7GwHaHa&pid=15.1",
+      "source_url": "https://www.duneperfumes.com.au/products/athena-100ml-edp-maison-alhambra",
+      "title": "Athena 100ml EDP - Maison Alhambra – Dune Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=duneperfumes.com.au"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/I/71bfSRhUohL._AC_SL1500_.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.CdGSlqPNPLcIA___Im8o_wHaJG&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Perfume-Importado-Parfum-Maison-Alhambra/dp/B0D92VWCZ1",
+      "title": "Perfume Athena Eau de Parfum Maison Alhambra 100ml | Amazon.com.br",
+      "provider": "web-ddgs",
+      "width": 1221,
+      "height": 1500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://acdn-us.mitiendanube.com/stores/001/073/145/products/athena_goddess-7b030950f514ad199c17322516958857-1024-1024.png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP._A6aUxzRnDsYqcKDtAZgJwHaHa&pid=15.1",
+      "source_url": "https://www.casadosperfumesimportados.com.br/produtos/perfume-athena-maison-alhambra-feminino-100ml-lancamento/",
+      "title": "Perfume Athena - Maison Alhambra - Feminino - 100ml (Lançamento)",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=casadosperfumesimportados.com.br"
+    }
+  ]
+}

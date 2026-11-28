@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:20:06.160654+00:00",
+  "group_key": "arabes|lattafa|preto qaed al fursan lattafa",
+  "query": "\"LATTAFA (PRETO) QAED AL FURSAN LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/510/510568/produto/357597750/img_20240414_135006-qwr3vyowa7.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.Mp8p5WO-lJQqcBaWiXU2JwHaHF&pid=15.1",
+      "source_url": "https://www.mantonshop.com.br/perfume-lattafa-qaed-al-fursan-preto-eau-de-parfum-90ml",
+      "title": "Perfume Lattafa Qaed Al Fursan Preto Eau De Parfum 90ml - MANTON SHOP",
+      "provider": "web-ddgs",
+      "width": 2500,
+      "height": 2392,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=mantonshop.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/510/510568/produto/357597750/img_20240414_134913-wkd9ufnu8l.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.l4ThZJMA-RUS9IkyAy9fJgHaF0&pid=15.1",
+      "source_url": "https://www.mantonshop.com.br/perfume-lattafa-qaed-al-fursan-preto-eau-de-parfum-90ml",
+      "title": "Perfume Lattafa Qaed Al Fursan Preto Eau De Parfum 90ml - MANTON SHOP",
+      "provider": "web-ddgs",
+      "width": 2499,
+      "height": 1966,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=mantonshop.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/510/510568/produto/357597750/img_20240414_135000-dz1cmokcc2.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.FIQGsh61SKBwUqCZsrtiMgHaGt&pid=15.1",
+      "source_url": "https://www.mantonshop.com.br/perfume-lattafa-qaed-al-fursan-preto-eau-de-parfum-90ml",
+      "title": "Perfume Lattafa Qaed Al Fursan Preto Eau De Parfum 90ml - MANTON SHOP",
+      "provider": "web-ddgs",
+      "width": 2499,
+      "height": 2266,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=mantonshop.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/510/510568/produto/357597750/img_20240414_134950-zynse77g5l.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.jIohMrfC9Io1InV8BdHkdQHaGx&pid=15.1",
+      "source_url": "https://www.mantonshop.com.br/perfume-lattafa-qaed-al-fursan-preto-eau-de-parfum-90ml",
+      "title": "Perfume Lattafa Qaed Al Fursan Preto Eau De Parfum 90ml - MANTON SHOP",
+      "provider": "web-ddgs",
+      "width": 2499,
+      "height": 2286,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=mantonshop.com.br"
+    }
+  ]
+}

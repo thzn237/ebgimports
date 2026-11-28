@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:26:58.899848+00:00",
+  "group_key": "importados|al haramain|bon cherie extrait de parfum",
+  "query": "\"AL HARAMAIN BON CHÉRIE EXTRAIT DE PARFUM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1429065/al_haramain_bon_cherie_extrait_de_parfum_285_2_c25a17d146d9644de8bec3e8f510cfbe.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.wloX0UbZZE3ovsPo9RDPvgHaHa&pid=15.1",
+      "source_url": "https://www.dumaperfumes.com.br/al-haramain/al-haramain-bon-cherie-extrait-de-parfum",
+      "title": "AL HARAMAIN BON' CHERIE EXTRAIT DE PARFUM - Duma Perfumes",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 125,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=dumaperfumes.com.br"
+    },
+    {
+      "image_url": "https://justperfume.com.au/cdn/shop/files/al-haramain-bon-cherie-perfume-by-al-haramain-extrait-de-parfum-spray-1878633.jpg?v=1775272265&width=2400",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.DfdFbYTEeeVmk_BpGFGILwHaHa&pid=15.1",
+      "source_url": "https://justperfume.com.au/products/al-haramain-bon-cherie-perfume-by-al-haramain-extrait-de-parfum-spray",
+      "title": "Al Haramain Bon Cherie Extrait De Parfum Spray – Just Perfume",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 750,
+      "score": 125,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=justperfume.com.au"
+    },
+    {
+      "image_url": "https://i5.walmartimages.cl/asr/b01a9a60-6a21-4dd7-b823-fcd9480e5bf7.4d45c36c0c6cbd913d87db3ef9aba5f4.jpeg?odnHeight=2000&odnWidth=2000&odnBg=ffffff",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.Fn-0CZT_Z-Vw2JTRkImc_gHaHa&pid=15.1",
+      "source_url": "https://www.lider.cl/ip/perfumes-y-fragancias/perfume-al-haramain-bon-cherie-extrait-de-parfum-100ml/00629110681373",
+      "title": "Perfume Al Haramain Bon Cherie Extrait de Parfum 100ml | Lider",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=lider.cl"
+    },
+    {
+      "image_url": "https://priceritemart.com.au/cdn/shop/files/Al_Haramain_Bon_Cherie_Extrait_de_Parfum_100ml_L_SP_2000x.jpg?v=1779153644",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.I8pNsEOqWrDEwU3am72-RgHaHa&pid=15.1",
+      "source_url": "https://priceritemart.com.au/products/al-haramain-bon-cherie-extrait-de-parfum-100ml-l-sp",
+      "title": "Al Haramain Bon Cherie Extrait de Parfum 100ml (L) SP - PriceRiteMart",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 801,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=priceritemart.com.au"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:31:22.663294+00:00",
+  "group_key": "importados|chloe|chloe intense edp fem",
+  "query": "\"CHLOÉ CHLOÉ INTENSE EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://media.philstar.com/photos/2022/11/19/ji-chang-wook_2022-11-19_15-24-28.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.s-wyNzWtmqJvi-ZuNdi7TAHaE7&pid=15.1",
+      "source_url": "https://naviresnouvellefrance.com/ji-chang-wook-series-top-ji-chang-wook/",
+      "title": "Ji Chang Wook Séries : TOP Ji Chang Wook – NHAJR",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 533,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=naviresnouvellefrance.com"
+    },
+    {
+      "image_url": "https://images.mubicdn.net/images/cast_member/367806/cache-874944-1683181698/image-w856.jpg?size=800x",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.fMNwVrI66fMVY2PR-ahdZwHaIy&pid=15.1",
+      "source_url": "https://mubi.com/pt/cast/ji-chang-wook",
+      "title": "Ji Chang-Wook – Filmes, Biografia e Listas na MUBI",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 950,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=mubi.com"
+    },
+    {
+      "image_url": "https://i.pinimg.com/736x/cc/55/e6/cc55e6a689895905d98bc9e3669f1197.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.qQgXbydwIl8WtyhaEa5bTwHaN6&pid=15.1",
+      "source_url": "https://uk.pinterest.com/pin/ji-chang-wook--72831718972277203/",
+      "title": "Ji chan wok | Kdrama male actors, Korean actors men kdrama, Ji chang ...",
+      "provider": "web-ddgs",
+      "width": 736,
+      "height": 1382,
+      "score": -85,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=uk.pinterest.com"
+    },
+    {
+      "image_url": "https://i.pinimg.com/736x/ea/d4/8a/ead48a242840709e39913051140d2e03.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.V4NQHA205qXtYIFG3XlHWAHaQA&pid=15.1",
+      "source_url": "https://jp.pinterest.com/pin/ji-chang-wook--2674081019781902/",
+      "title": "ボード「Ji Chang Wook」のピン",
+      "provider": "web-ddgs",
+      "width": 555,
+      "height": 1200,
+      "score": -85,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=jp.pinterest.com"
+    }
+  ]
+}

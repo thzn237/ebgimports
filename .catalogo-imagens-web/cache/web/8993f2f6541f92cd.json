@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:35:59.674671+00:00",
+  "group_key": "importados|lancome|idole body lotion pop up",
+  "query": "\"LANCÔME IDOLE BODY LOTION POP UP\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22LANC%C3%94ME+IDOLE+BODY+LOTION+POP+UP%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

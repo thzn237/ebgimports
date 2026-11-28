@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:39:55.756099+00:00",
+  "group_key": "importados|ralph lauren|polo black edt masc validade ate 05 2027",
+  "query": "\"RALPH LAUREN POLO BLACK EDT MASC (VALIDADE ATÉ 05/2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://static.vecteezy.com/system/resources/thumbnails/039/586/383/small_2x/ai-generated-fluffy-samoyed-puppy-sitting-in-snowy-forest-looking-at-camera-generated-by-ai-photo.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.oECJiOlcJAU3L9B6V-hEzwHaEO&pid=15.1",
+      "source_url": "https://www.vecteezy.com/free-photos/snow-animals",
+      "title": "Snow Animals Stock Photos, Images and Backgrounds for Free Download",
+      "provider": "web-ddgs",
+      "width": 1225,
+      "height": 700,
+      "score": -41,
+      "token_coverage": 0.2,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/5; domínio=vecteezy.com"
+    },
+    {
+      "image_url": "https://www.hdwallpapers.in/download/arctic_fox_is_sitting_on_snow_hd_animals-HD.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.6IC2s5fsgiDIQ6QXoanThQHaEK&pid=15.1",
+      "source_url": "https://www.hdwallpapers.in/arctic_fox_is_sitting_on_snow_hd_animals-wallpapers.html",
+      "title": "Arctic Fox Is Sitting On Snow HD Animals Wallpapers | HD Wallpapers ...",
+      "provider": "web-ddgs",
+      "width": 2560,
+      "height": 1440,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/5; domínio=hdwallpapers.in"
+    },
+    {
+      "image_url": "https://wallpapers.com/images/featured/winter-animal-ha1o7x15g6863r55.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.-5zSTBOzST9uKV4TLRgbaQHaEK&pid=15.1",
+      "source_url": "https://wallpapers.com/winter-animal",
+      "title": "[100+] Winter Animal Wallpapers | Wallpapers.com",
+      "provider": "web-ddgs",
+      "width": 1920,
+      "height": 1080,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/5; domínio=wallpapers.com"
+    },
+    {
+      "image_url": "https://wallpaperaccess.com/full/213794.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.ml4AKedinRE7rmHE-ZslEQHaE7&pid=15.1",
+      "source_url": "https://wallpaperaccess.com/animal-snow",
+      "title": "Animal Snow Wallpapers - Top Free Animal Snow Backgrounds - WallpaperAccess",
+      "provider": "web-ddgs",
+      "width": 4928,
+      "height": 3280,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/5; domínio=wallpaperaccess.com"
+    }
+  ]
+}

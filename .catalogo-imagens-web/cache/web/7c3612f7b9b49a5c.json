@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:24:40.072916+00:00",
+  "group_key": "arabes|orientica|royal dynasty luxury unissex orientica",
+  "query": "\"ORIENTICA ROYAL DYNASTY LUXURY UNISSEX ORIENTICA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cazanovaonline.mx/cdn/shop/files/Disenosintitulo_93_3227d732-87e2-446c-b64f-96fea5e6a178.jpg?v=1711152606&width=1445",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.YfaPBcWJz_J1ysjktiOP3AHaHa&pid=15.1",
+      "source_url": "https://cazanovaonline.mx/products/gift-set-perfume-unisex-orientica-luxury-collection-royal-amber-30ml-edp",
+      "title": "GIFT SET Perfume Unisex ORIENTICA Luxury collection ROYAL AMBER 30ml E ...",
+      "provider": "web-ddgs",
+      "width": 1445,
+      "height": 1445,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=cazanovaonline.mx"
+    },
+    {
+      "image_url": "https://kassioperfumaria.vtexassets.com/arquivos/ids/256042/02.jpg.jpg?v=638664256907530000",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.z_P9X8JmtPglH99ZG74-EAHaHa&pid=15.1",
+      "source_url": "https://www.kassioperfumaria.com.br/kit-orientica-royal-amber-luxury-eau-de-parfum-perfume-unissex-30ml-travel-size-7-5ml-9922995/p",
+      "title": "Kit Orientica Royal Amber Luxury Eau de Parfum - Perfume Unissex 30ml ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=kassioperfumaria.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/sg-11134201-8227p-mhgddu266rra62",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.TTjgIyVQlHdEA6xnGut8bQHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Orientica-Luxury-Collection-Royal-Amber-EDP-80ml-Unissex-Original-i.1659642999.58250950704",
+      "title": "Perfume Orientica Luxury Collection Royal Amber EDP 80ml Unissex ...",
+      "provider": "web-ddgs",
+      "width": 804,
+      "height": 804,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://resource.megaeletronicos.com/uploads/Product/new/1/6/3/3/8/3/163383/6a281864ce6f0.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.4DE1r91mPeZX0mwUXVPaCgHaHa&pid=15.1",
+      "source_url": "https://www.megaeletronicos.com/producto/1633832/perfume-unissex-orientica-luxury-collection-royal-bleu-edp-80ml",
+      "title": "Perfume Unissex Orientica Luxury Collection Royal Bleu - Mega...",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=megaeletronicos.com"
+    }
+  ]
+}

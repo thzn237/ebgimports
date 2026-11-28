@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:27:13.114749+00:00",
+  "group_key": "importados|al haramain|l aventure femme",
+  "query": "\"AL HARAMAIN L'AVENTURE FEMME\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://ybrands.co.il/wp-content/uploads/2024/07/Al-Haramain-LAventure-Femme-EDP-100ML.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.MoSTbx3ArEKkH9mLBs2kSQHaHa&pid=15.1",
+      "source_url": "https://ybrands.co.il/product/al-haramain-laventure-femme/",
+      "title": "בושם לאישה Al Haramain L'Aventure Femme 100ml EDP | YBrands",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 125,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=ybrands.co.il"
+    },
+    {
+      "image_url": "https://cazanovaonline.mx/cdn/shop/files/Disenosintitulo_7_376cf364-a511-4f1d-b121-76ded3d5fe21.jpg?v=1699124013&width=1445",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.ZBhWwz2dge-KofCZpNZu1AHaHa&pid=15.1",
+      "source_url": "https://cazanovaonline.mx/products/perfume-para-mujer-al-haramain-laventure-femme-100ml-edp",
+      "title": "Perfume Al Haramain L'Aventure Femme 100ml EDP | CAZANOVA – Cazanovaonline",
+      "provider": "web-ddgs",
+      "width": 1445,
+      "height": 1445,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=cazanovaonline.mx"
+    },
+    {
+      "image_url": "https://perfumartevip.com/wp-content/uploads/2022/06/Al-Haramain-Laventure-Femme-100ml-scaled.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.p837rgG2xZ_TQueeosBgWgHaJQ&pid=15.1",
+      "source_url": "https://paraisoarabe.com/products/al-haramain-l-aventure-femme-woman-eau-de-parfum-100-ml-original",
+      "title": "Al Haramain L´Aventure Femme Woman Eau De Parfum 100 Ml Original ...",
+      "provider": "web-ddgs",
+      "width": 2047,
+      "height": 2560,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=paraisoarabe.com"
+    },
+    {
+      "image_url": "https://vypstore.cl/wp-content/uploads/2023/12/db8de4b3-d099-4105-9026-6e6fb85bf367-l-aventure-de-al-haramain-pour-femme-edp-100-ml.jpeg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.-QXrqZDUrLajaAWQ3KOpIwHaGL&pid=15.1",
+      "source_url": "https://vypstore.cl/producto/al-haramain-l-aventure-femme-edp-mujer-100-ml/",
+      "title": "AL HARAMAIN - \"L Aventure Femme\" EDP Mujer 100 ml - VyP Perfumería",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1000,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=vypstore.cl"
+    }
+  ]
+}

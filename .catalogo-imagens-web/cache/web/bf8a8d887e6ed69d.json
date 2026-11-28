@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:36:16.320069+00:00",
+  "group_key": "importados|lancome|la vie est belle elixir edp fem",
+  "query": "\"LANCÔME LA VIE EST BELLE ELIXIR EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://wallpaperaccess.com/full/1361121.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.atapSokixHhriMNwkWQa1QHaFj&pid=15.1",
+      "source_url": "https://wallpaperaccess.com/live-fish",
+      "title": "Live Fish Wallpapers - Top Free Live Fish Backgrounds - WallpaperAccess",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1200,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/6; domínio=wallpaperaccess.com"
+    },
+    {
+      "image_url": "https://wallpaperaccess.com/full/1361276.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.2T7xGkS5kwsPJ1p0g2_DmgHaEK&pid=15.1",
+      "source_url": "https://wallpaperaccess.com/live-fish",
+      "title": "Live Fish Wallpapers - Top Free Live Fish Backgrounds - WallpaperAccess",
+      "provider": "web-ddgs",
+      "width": 1920,
+      "height": 1080,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/6; domínio=wallpaperaccess.com"
+    },
+    {
+      "image_url": "https://i.ytimg.com/vi/n1mofWIry2M/maxresdefault.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.lH_mpZK0ddDaBDipqISybwHaEK&pid=15.1",
+      "source_url": "https://aquanaturepassion.blogspot.com/2023/12/economiseur-decran-aquarium.html",
+      "title": "Economiseur d'écran aquarium",
+      "provider": "web-ddgs",
+      "width": 1280,
+      "height": 720,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/6; domínio=aquanaturepassion.blogspot.com"
+    },
+    {
+      "image_url": "https://cdn.wallpapersafari.com/53/6/d06yOC.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.Cm_ZZGVtaa9wrornQzZ0RwHaEo&pid=15.1",
+      "source_url": "https://wallpapersafari.com/w/d06yOC",
+      "title": "🔥 Free Download Live Fish Aquarium Screensaver by @joconnell ...",
+      "provider": "web-ddgs",
+      "width": 1680,
+      "height": 1050,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/6; domínio=wallpapersafari.com"
+    }
+  ]
+}

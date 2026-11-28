@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T16:06:22.584844+00:00",
+  "group_key": "arabes|french avenue|french avenue veneno bianco",
+  "query": "\"FRENCH AVENUE FRENCH AVENUE VENENO BIANCO\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://perfumesarabes.pe/wp-content/uploads/2025/06/French-Avenue-Veneno-Bianco-Perfumes-Arabes-Peru.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.-JLNhJqE-o147CPdBAIJRQHaJQ&pid=15.1",
+      "source_url": "https://perfumesarabes.pe/french-avenue/french-avenue-veneno-bianco/",
+      "title": "French Avenue VENENO Bianco | Disponible en Perfumes Arabes ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1500,
+      "score": 125,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumesarabes.pe"
+    },
+    {
+      "image_url": "https://lyko.com/globalassets/product-images/french-avenue-veneno-bianco-edp-u-100-ml-4122-130-0100_2.jpg?ref=A27DC7A634&w=960&h=960&mode=max&quality=75&format=jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.fzWzJtzW6JW3JyK4ppHlHwHaIx&pid=15.1",
+      "source_url": "https://lyko.com/en/french-avenue/french-avenue-veneno-bianco-edp-u-100-ml",
+      "title": "French Avenue Veneno Bianco Eau de Parfum 100 ml | lyko.com",
+      "provider": "web-ddgs",
+      "width": 810,
+      "height": 960,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=lyko.com"
+    },
+    {
+      "image_url": "https://www.myperfumeshop.bh/cdn/shop/files/french-avenue-unisex-veneno-bianco-edp-spray-338-oz-fragrances-6290360377919.jpg?v=1755186549&width=1600",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.1udBpX_wLeKPXoRdU7ottwHaHa&pid=15.1",
+      "source_url": "https://www.myperfumeshop.bh/products/french-avenue-veneno-bianco-edp",
+      "title": "Shop French Avenue Veneno Bianco EDP 100ml | My Perfume Shop Bahrain",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=myperfumeshop.bh"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/I/61ZVhVWWF-L._AC_SL1254_.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.S2GtFwxd5lhnHGu81t_CgAHaIy&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Perfume-Veneno-Bianco-Parfum-French/dp/B0F1TWC579",
+      "title": "Perfume Veneno Bianco Eau de Parfum French Avenue 100ml | Amazon.com.br",
+      "provider": "web-ddgs",
+      "width": 1010,
+      "height": 1198,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mhj7x2hz6nlt69",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.C1BW_2Dt2wDrqkgfNfQImQHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Árabe-French-Avenue-Veneno-Bianco-EDP100-ml-i.412235088.58201076760",
+      "title": "Perfume Árabe French Avenue Veneno Bianco EDP100 ml | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=shopee.com.br"
+    }
+  ]
+}

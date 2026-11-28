@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:27:15.866557+00:00",
+  "group_key": "importados|al haramain|l aventure grapefruit edp",
+  "query": "\"AL HARAMAIN L'AVENTURE GRAPEFRUIT EDP\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22AL+HARAMAIN+L%27AVENTURE+GRAPEFRUIT+EDP%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

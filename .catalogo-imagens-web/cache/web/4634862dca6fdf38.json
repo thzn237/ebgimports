@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:34:45.879571+00:00",
+  "group_key": "importados|jean paul gaultier|divine couture edp fem",
+  "query": "\"JEAN PAUL GAULTIER DIVINE COUTURE EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://img.lojasrenner.com.br/item/931436689/original/2.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.3jCZjOdMkEvU1egyj-m96QHaIl&pid=15.1",
+      "source_url": "https://www.lojasrenner.com.br/p/jean-paul-gaultier-divine-couture-eau-de-parfum/-/A-931436671-br.lr",
+      "title": "Jean Paul Gaultier Divine Couture Eau de Parfum 30ml",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1855,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=lojasrenner.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-820lg-mnflsdthjklgf5",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.hHvPVAICGs3MVvhvms5dfAHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Divine-Jean-Paul-Gaultier-EDP-Feminino-100ml-cl-i.1642359679.58259486026",
+      "title": "Perfume Divine Jean Paul Gaultier EDP Feminino 100ml -cl | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1255763/kit_jean_paul_gaultier_divine_perfume_feminino_edp_50ml_creme_75ml_10157_4_15369ae62959c9d1980d7930f51b760d.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.FTaa5ilZydGYDXkw9Rt2DQHaHa&pid=15.1",
+      "source_url": "https://www.aumaperfumaria.com.br/perfumes/perfumes-femininos/kit-jean-paul-gaultier-divine-perfume-feminino-edp-50ml-creme-75ml",
+      "title": "Jean Paul Gaultier Kit Divine Edp 50ml Perfume Feminino + Creme 75ml ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=aumaperfumaria.com.br"
+    },
+    {
+      "image_url": "https://f.fcdn.app/imgs/8722bd/www.sanroque.com.uy/sanruy/3f94/original/catalogo/140611_140611_1/1500-1500/perfume-jean-paul-gaultier-divine-couture-edp-50ml-perfume-jean-paul-gaultier-divine-couture-edp-50ml.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.BORZQaCRqsZHxNGEjWcn0gHaHa&pid=15.1",
+      "source_url": "https://www.sanroque.com.uy/catalogo/perfume-jean-paul-gaultier-divine-couture-edp-50ml_140611_140611",
+      "title": "Perfume Jean Paul Gaultier Divine Couture EDP 50ml — San Roque",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=sanroque.com.uy"
+    }
+  ]
+}

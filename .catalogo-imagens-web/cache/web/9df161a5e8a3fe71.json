@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:40:46.085590+00:00",
+  "group_key": "importados|valentino|donna intense edp fem validade ate 09 2027",
+  "query": "\"VALENTINO DONNA INTENSE EDP FEM (VALIDADE ATÉ 09/2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.jatechnomarinepr.com/cdn/shop/files/1A4B373F-8487-4446-9E81-3CE587E6B436.jpg?v=1738365174&width=1445",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.REioIcIee56qZry0h53mxwHaFv&pid=15.1",
+      "source_url": "https://www.jatechnomarinepr.com/products/copia-valentino-donna-yellow-dream-3-4oz",
+      "title": "VALENTINO DONNA INTENSE 1.7 OZ – J & A Technomarine y Accesorios",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 775,
+      "score": 77,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=jatechnomarinepr.com"
+    },
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/807040-800-800/perfume-valentino-born-in-roma-donna-intense-feminino-eau-de-parfum--5-.jpg.jpg?v=638778353969870000",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.DzCDqHjYTR7SiKxUMg2n3QHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/perfume-valentino-born-in-roma-donna-intense-feminino-eau-de-parfum/p",
+      "title": "Perfume Donna Intense Valentino Born In Roma Eau de Parfum Feminino ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 77,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=epocacosmeticos.com.br"
+    },
+    {
+      "image_url": "https://cdn.shopify.com/s/files/1/1442/8846/files/valentino-women-s-perfume-valentino-donna-born-in-roma-intense-eau-de-parfum-women-s-perfume-spray-30ml-50ml-100ml-30ml-35043876274335.png?v=1683195964",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.h0RQoJAUoVdcObNskyqQWgHaHa&pid=15.1",
+      "source_url": "https://www.perfumedirect.com/products/valentino-donna-born-in-roma-intense-eau-de-parfum-womens-perfume-spray-30ml-50ml-100ml",
+      "title": "Valentino Donna Intense Women's EDP Perfume Spray 30ml, 50ml, 100ml ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 76,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=perfumedirect.com"
+    },
+    {
+      "image_url": "https://cdn.shopify.com/s/files/1/1442/8846/files/valentino-women-s-perfume-valentino-donna-born-in-roma-intense-eau-de-parfum-women-s-perfume-spray-30ml-50ml-100ml-35043867361439.png?v=1683195972",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.tPX2rJBL4KTxzZm9NAB_gQHaHa&pid=15.1",
+      "source_url": "https://www.perfumedirect.com/products/valentino-donna-born-in-roma-intense-eau-de-parfum-womens-perfume-spray-30ml-50ml-100ml",
+      "title": "Valentino Donna Intense Women's EDP Perfume Spray 30ml, 50ml, 100ml ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 76,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=perfumedirect.com"
+    }
+  ]
+}

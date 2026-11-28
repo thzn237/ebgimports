@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:39:10.646011+00:00",
+  "group_key": "importados|rabanne|million gold edp intense masc",
+  "query": "\"RABANNE MILLION GOLD EDP INTENSE MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_ce5d173b-c42d-44a1-9b1b-5910e5302c5d.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.FEX998F9U1uO-lqxSKvcWwHaHa&pid=15.1",
+      "source_url": "https://www.instacart.com/products/20324666-happy-farms-deli-sliced-gouda-cheese-7-oz?retailerSlug=aldi",
+      "title": "ALDI Emporium Selection Deli Sliced Gouda Cheese Same-Day Delivery or ...",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/4; domínio=instacart.com"
+    },
+    {
+      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/2ed4f004-899a-4479-86f5-ed9fba80135f/Dutch+Gouda+Cheese+16+Slices",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.VxshPqmXvOAcPeaaqmkydgHaHa&pid=15.1",
+      "source_url": "https://www.aldi.co.uk/product/emporium-dutch-gouda-cheese-16-slices-000000000423385002",
+      "title": "Dutch Gouda Cheese 16 Slices | ALDI UK",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/4; domínio=aldi.co.uk"
+    },
+    {
+      "image_url": "https://d2lnr5mha7bycj.cloudfront.net/product-image/file/large_57b5ddcc-ca81-4fad-b8a8-52f33687e722.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.eA0XZz8uVsdwYJL-Ll4B8gHaHa&pid=15.1",
+      "source_url": "https://www.aldi.us/store/aldi/products/32610993-emporium-selection-smoked-gouda-slice-cheese-8-oz",
+      "title": "Emporium Selection Smoked Gouda Slice Cheese Same-Day Delivery or ...",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/4; domínio=aldi.us"
+    },
+    {
+      "image_url": "https://images.arla.com/recordid/71B03297-0D1A-4FAB-9D4737F414C40066/5000246727537_C1N1.png?width=750&height=750&format=webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.saViM-e_v_siPjbXh1f2-wHaHa&pid=15.1",
+      "source_url": "https://loveliveforgive.org/gouda-10g-ew-pro-scheibe-gouda-jung-in-scheiben-aldi/",
+      "title": "Gouda 10G Ew Pro Scheibe : Gouda jung, in Scheiben, Aldi – BYAMJ",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 750,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/4; domínio=loveliveforgive.org"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:22:12.314185+00:00",
+  "group_key": "arabes|maison al hambra|maison alhambra coral blush",
+  "query": "\"MAISON AL HAMBRA MAISON ALHAMBRA CORAL BLUSH\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/maison-alhambra-coral-blush-edp-80ml-Silk-Perfumes.png?v=1747429034&width=1214",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.Cw0xv4HLAQjNaXSWepel3QHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/maison-alhambra-coral-blush-edp-80-ml",
+      "title": "Maison Alhambra Coral Blush EDP 80 ml – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=silkperfumes.cl"
+    },
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/y0/zv/Kqh2ZrvmtJsQT8KI.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.qfDqHL81LXXqPe22aGEo1QHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Maison-Alhambra/Coral-Blush-100486.html",
+      "title": "Coral Blush Maison Alhambra perfume - a novo fragrância Compartilhável 2024",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 2000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://cdnx.jumpseller.com/ventasdknperfumes/image/62295225/CoralBlushMaisonALhambraEdp80MlUnisex_1.png?1744124838",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.AN6XapReaRqyECTzOv54tAHaHa&pid=15.1",
+      "source_url": "https://dknperfumes.cl/coral-blush-maison-alhambra-edp-80ml-unisex-maison-alhambra",
+      "title": "Coral Blush Maison ALhambra Edp 80Ml Unisex MAISON ALHAMBRA",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=dknperfumes.cl"
+    },
+    {
+      "image_url": "https://dxbperfume.co.uk/cdn/shop/files/coralblush2.jpg?v=1725027143&width=2000",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.pYyWNkaQciNHozi5DaswswHaHa&pid=15.1",
+      "source_url": "https://dxbperfume.co.uk/products/maison-alhambra-coral-blush",
+      "title": "Maison Alhambra Coral Blush",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=dxbperfume.co.uk"
+    }
+  ]
+}

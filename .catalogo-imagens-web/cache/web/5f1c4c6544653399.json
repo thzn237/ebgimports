@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T01:58:06.727329+00:00",
+  "group_key": "arabes|al wataniah|al wataniah elixir attar al wesal",
+  "query": "\"AL WATANIAH AL WATANIAH ELIXIR ATTAR AL WESAL\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.notinoimg.com/detail_main_hq/al_wataniah/5055810059583_02-o/attar-al-wesal-elixir___260825.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.FFov4KEJST4izABTKVzCfgHaH_&pid=15.1",
+      "source_url": "https://www.notino.fr/al-wataniah/attar-al-wesal-elixir-eau-de-parfum-mixte/",
+      "title": "Al Wataniah Attar Al Wesal Elixir Eau de Parfum mixte | notino.fr",
+      "provider": "web-ddgs",
+      "width": 926,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=notino.fr"
+    },
+    {
+      "image_url": "https://shoparomatix.com/cdn/shop/files/shoparomatix-100_60eafbcc-2014-4a7c-a62c-a029a477bec5.jpg?v=1781101575&width=1946",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.a7alYyUZo7hEWZHixif2MAHaHa&pid=15.1",
+      "source_url": "https://shoparomatix.com/products/attar-al-wesal-elixir-by-al-wataniah-perfume-100ml",
+      "title": "Attar Al Wesal Elixir by Al Wataniah Perfume 100ml – Shop Aromatix",
+      "provider": "web-ddgs",
+      "width": 1946,
+      "height": 1946,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=shoparomatix.com"
+    },
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/al-wataniah-attar-al-wesal-edp-100-ml-silk-perfumes.png?v=1762197377&width=1214",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.NyhQX4BXPuO9HeXzBvWC2QHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/al-wataniah-attar-al-wesal-edp-100-ml",
+      "title": "Al Wataniah Attar Al Wesal EDP 100 ml – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=silkperfumes.cl"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/I/81w8a1bY65L._AC_SL1500_.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.rU1VqNlehNmEPq9GW7YMXwHaHO&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Al-Wataniah-Attar-Wesal-100Ml/dp/B093ZMF9JP",
+      "title": "Al Wataniah Attar Al Wesal Edp 100Ml, Al Wataniah : Amazon.com.br: Beleza",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1465,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_893921-MLA94136406412_102025-O.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.XJ7a0LTAF_p_ToD9UtAy5wHaJ4&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-masculino-al-wataniah-attar-al-wesal-100ml-original/up/MLBU3007881509?pdp_filters=deal:MLB779362-1",
+      "title": "Perfume Masculino Al Wataniah Attar Al Wesal 100ml Original | Frete grátis",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=mercadolivre.com.br"
+    }
+  ]
+}

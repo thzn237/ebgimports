@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:36:24.686446+00:00",
+  "group_key": "importados|lancome|la vie est belle iris absolu edp fem validade ate 11 2027",
+  "query": "\"LANCÔME LA VIE EST BELLE IRIS ABSOLU EDP FEM (VALIDADE ATÉ 11/2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1144493/perfume_la_vie_est_belle_iris_absolu_l_eau_de_parfum_lancome_30ml_feminino_6526_1_f1c2011988466df285c746139ac050d6.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.8cIBGYhGbfKFx0YTmsBQ1gHaHa&pid=15.1",
+      "source_url": "https://www.lamsperfumes.com.br/perfumes/perfume-la-vie-est-belle-iris-absolu-l-eau-de-parfum-lancome-30ml-feminino",
+      "title": "Perfume La Vie Est Belle Iris Absolu 30ml Lancôme Feminino - Fragrância ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 93,
+      "token_coverage": 0.778,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=7/9; domínio=lamsperfumes.com.br"
+    },
+    {
+      "image_url": "https://belleperfumes.com.br/wp-content/uploads/2024/01/irisabsolu1.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.D_6IUl43_v0BmjjevN1WwgHaHa&pid=15.1",
+      "source_url": "https://belleperfumes.com.br/produto/la-vie-est-belle-iris-absolu-edp-30ml-perfume-feminino",
+      "title": "La Vie Est Belle Iris Absolu Lancôme - Perfume Feminino 30ml Belle Perfumes",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 93,
+      "token_coverage": 0.778,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=7/9; domínio=belleperfumes.com.br"
+    },
+    {
+      "image_url": "https://cdn.vnda.com.br/dolcevitaperfumes/2023/07/07/08_53_40_146_8_7_6_692_3614273922968202.jpg?v=1688730830",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.AHzlpOTgelhKdImvB020mQHaHa&pid=15.1",
+      "source_url": "https://www.dolcevitaperfumes.com.br/produto/la-vie-est-belle-iris-absolu-lancome-perfume-feminino-eau-de-parfum-50ml-10554",
+      "title": "La Vie Est Belle Iris Absolu Lancôme Perfume Feminino Eau de Parfum ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 93,
+      "token_coverage": 0.778,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=7/9; domínio=dolcevitaperfumes.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/800x800/1851/1851229/produto/239814452/whatsapp-image-2023-11-03-at-18-52-37--2--fxvgxoca06.jpeg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.pQE4-LFT1mEr-DQh7PbW_gHaHa&pid=15.1",
+      "source_url": "https://www.champsstore.com.br/perfume-lancome-la-vie-est-belle-iris-absolu-feminino-eau-de-parfum",
+      "title": "PERFUME LANCÔME LA VIE EST BELLE IRIS ABSOLU FEMININO EAU DE PARFUM ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 85,
+      "token_coverage": 0.778,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=7/9; domínio=champsstore.com.br"
+    }
+  ]
+}

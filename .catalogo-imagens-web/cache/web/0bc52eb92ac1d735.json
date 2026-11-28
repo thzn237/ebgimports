@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T16:06:54.213292+00:00",
+  "group_key": "arabes|lattafa|al noble ameer preto lattafa",
+  "query": "\"LATTAFA AL NOBLE AMEER (PRETO) LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1144493/perfume_al_noble_ameer_lattafa_eau_de_parfum_100ml_unissex_6960_2_9bcd380ba91a6d3c4532194c26c9cc9b.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.m804C6kabTxFMhlMJsnMmwHaHa&pid=15.1",
+      "source_url": "https://www.lamsperfumes.com.br/perfumes/perfume-al-nobel-ameer-lattafa-eau-de-parfum-100ml-unissex",
+      "title": "Perfume Al Noble Ameer Lattafa Eau de Parfum 100ml Unissex Fragrância ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 91,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=lamsperfumes.com.br"
+    },
+    {
+      "image_url": "https://perfumebytay.co.za/cdn/shop/files/Al-Noble-Ameer-de-Lattafa-100ml-scaled.webp?v=1710925355&width=533",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.kX5H-W80K5WJnsYRCZOJywHaJR&pid=15.1",
+      "source_url": "https://perfumebytay.co.za/collections/all",
+      "title": "Products – Perfume By Tay",
+      "provider": "web-ddgs",
+      "width": 533,
+      "height": 667,
+      "score": 91,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=perfumebytay.co.za"
+    },
+    {
+      "image_url": "https://www.duneperfumes.com.au/cdn/shop/files/al-noble-ameer-100ml-edp-lattafa-714087.jpg?v=1723519090&width=1946",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.LVewmaF-UpzejrKQuKUfLQHaHa&pid=15.1",
+      "source_url": "https://www.duneperfumes.com.au/products/al-noble-ameer-100ml-edp-lattafa",
+      "title": "Al Noble Ameer 100ml EDP - Lattafa – Dune Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 91,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=duneperfumes.com.au"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m5232uvdc3oy93",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.RbeO_RXjVudJQC-9cvKltQHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Unissex-Árabe-Al-Noble-Ameer-de-Lattafa-Eau-De-Parfum-100ml-(Black)-i.1402755681.23298144182",
+      "title": "Perfume Unissex Árabe Al Noble Ameer de Lattafa Eau De Parfum 100ml ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 83,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://cdn-shopkit.com/usercontent/teste-charmoux/media/images/4709732-204819-ameer-box.png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.RwlzJUjSdFi2WpyNjx14lgHaHa&pid=15.1",
+      "source_url": "https://www.charmoux.pt/product/perfume-lattafa-al-noble-ameer",
+      "title": "Perfume Lattafa Al Noble Ameer | Perfumaria Árabe e Nicho | Charmoux",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 83,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=charmoux.pt"
+    }
+  ]
+}

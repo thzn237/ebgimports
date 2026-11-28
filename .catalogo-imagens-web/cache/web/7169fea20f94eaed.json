@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:22:28.497331+00:00",
+  "group_key": "arabes|maison al hambra|sceptre amazonite unissex maison",
+  "query": "\"MAISON AL HAMBRA SCEPTRE AMAZONITE UNISSEX MAISON\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.eliteperfumes.cl/cdn/shop/files/maison-alhambra-maison-alhambra-sceptre-amazonite-unisex-edp-100-ml-u-31722526277668.jpg?v=1698679150&width=1500",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.jPTk8q7JT3pxqd2MWQgfDgHaHa&pid=15.1",
+      "source_url": "https://www.eliteperfumes.cl/products/maison-alhambra-sceptre-amazonite-unisex-edp-100-ml-u",
+      "title": "Maison Alhambra Sceptre Amazonite Unisex EDP 100 ML (U) – Elite Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=eliteperfumes.cl"
+    },
+    {
+      "image_url": "https://perfumeonline.ca/cdn/shop/files/Alhambra-Sceptre-Amazonite_1024x1024.png?v=1695741785",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.OEAm19BNozh9rWO3wh07qQHaHa&pid=15.1",
+      "source_url": "https://perfumeonline.ca/products/al-hambra-sceptre-amazonite",
+      "title": "Al Hambra Sceptre Amazonite For Men and Women By Maison Alhambra In ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumeonline.ca"
+    },
+    {
+      "image_url": "https://www.myperfumeshop.ae/cdn/shop/files/maison-alhambra-sceptre-amazonite-edp-perfume-cologne-961913.jpg?v=1719451202&width=1622",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.Sms_dBWwNYw2tX-c54aIPAHaHa&pid=15.1",
+      "source_url": "https://www.myperfumeshop.ae/products/maison-alhambra-sceptre-amazonite-edp",
+      "title": "Shop Maison Alhambra Sceptre Amazonite EDP 100ml | My Perfume Shop ...",
+      "provider": "web-ddgs",
+      "width": 1622,
+      "height": 1622,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=myperfumeshop.ae"
+    },
+    {
+      "image_url": "https://www.myperfumeshop.bh/cdn/shop/files/maison-alhambra-sceptre-amazonite-edp-perfume-cologne-465572.webp?v=1719451202&width=1600",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.k_ax1uYFCx5Wm6SoLHQosgHaHa&pid=15.1",
+      "source_url": "https://www.myperfumeshop.bh/products/maison-alhambra-sceptre-amazonite-edp",
+      "title": "Shop Maison Alhambra Sceptre Amazonite EDP 100ml | My Perfume Shop Bahrain",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=myperfumeshop.bh"
+    }
+  ]
+}

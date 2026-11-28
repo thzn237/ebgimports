@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:30:26.492504+00:00",
+  "group_key": "importados|carolina herrera|212 vip edt masc",
+  "query": "\"CAROLINA HERRERA 212 VIP EDT MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.alboradainfo.com/image/cache/produto/6370/d465272db51c0817cfad0e4de040c6f4.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.sIsCM7rVKppf7VgzKVt6BgHaIq&pid=15.1",
+      "source_url": "https://www.alboradainfo.com/produto/carolina-herrera-212-vip-edt-masculino-100-ml-466835.html",
+      "title": "Carolina Herrera 212 Vip EDT Masculino 100 ML - Carolina Herrera",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1170,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=alboradainfo.com"
+    },
+    {
+      "image_url": "https://www.perfumeriatodo.com.uy/images/virtuemart/product/841106172376-2.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.BH4p0tuIZnnT1ILPkr3CpgHaE8&pid=15.1",
+      "source_url": "https://www.perfumeriatodo.com.uy/productos/fragancias-masculinas/carolina-herrera-212-vip-men-edt-100-ml-detail.html",
+      "title": "Perfumería Todo - Fragancias Masculinas: Carolina Herrera 212 Vip Men ...",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 1335,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumeriatodo.com.uy"
+    },
+    {
+      "image_url": "https://photos.enjoei.com.br/frasco-vazio-perfume-212-vip-black-carolina-herrera-108916290/828xN/czM6Ly9waG90b3MuZW5qb2VpLmNvbS5ici9wcm9kdWN0cy8zODQ1NzU1MC9jMWU2ZDRiYzU2ZWM5NDFiMjllNTAwZWU2YzJjMmM5Yi5qcGc",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.getiiTkVNUAhgcnlFkgVwAHaJ4&pid=15.1",
+      "source_url": "https://www.enjoei.com.br/p/frasco-vazio-perfume-212-vip-black-carolina-herrera-108916290",
+      "title": "Frasco Vazio Perfume 212 Vip Black Carolina Herrera | Perfume Masculino ...",
+      "provider": "web-ddgs",
+      "width": 828,
+      "height": 1104,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=enjoei.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2639/2639447/produto/243487705/212-vip-black-caixa-h5gytxmxsj.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.cqY0cCeCEjyMKQm54yWujwHaHa&pid=15.1",
+      "source_url": "https://www.legendparfum.com.br/perfume-212-vip-black-carolina-herrera-masculino-eau-de-parfum",
+      "title": "Perfume 212 Vip Black Carolina Herrera Masculino Eau de Parfum ...",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=legendparfum.com.br"
+    }
+  ]
+}

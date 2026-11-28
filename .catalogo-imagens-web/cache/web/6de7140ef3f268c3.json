@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:26:37.464858+00:00",
+  "group_key": "importados|al haramain|amber oud bleu edp",
+  "query": "\"AL HARAMAIN AMBER OUD BLEU EDP\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://photos.enjoei.com.br/brinquedo-zoom-zoom-vai-e-vem-da-angelica-glasslite-raridade/1200xN/czM6Ly9waG90b3MuZW5qb2VpLmNvbS5ici9wcm9kdWN0cy8xNjcxNDU3Ni9mYTlmZjQwMDNmMTY3YmIwYTFkN2ZiZWVmZDljNjdhMy5qcGc",
+      "thumbnail_url": "https://ts3.explicit.bing.net/th?id=OIP.C1lBH6rsctIcXp0PFGRQbQHaHa&pid=15.1",
+      "source_url": "https://www.enjoei.com.br/p/brinquedo-zoom-zoom-vai-e-vem-da-angelica-glasslite-raridade-75688366",
+      "title": "Brinquedo Zoom Zoom - Vai e Vem da Angélica (glasslite) - *raridade ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=enjoei.com.br"
+    },
+    {
+      "image_url": "https://photos.enjoei.com.br/angelica-rugrats-viacom-1998/1200xN/czM6Ly9waG90b3MuZW5qb2VpLmNvbS5ici9wcm9kdWN0cy8zMDgxNzQ1MS9mNmRiMDRkZjg3M2I5MTVhMGY1NzY1ZTYxZDVlODMzMC5qcGc",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.QO8aOE5dcseCe_CMxSR8XQHaHa&pid=15.1",
+      "source_url": "https://www.enjoei.com.br/p/angelica-rugrats-viacom-1998-120307931",
+      "title": "Angelica Rugrats Viacom 1998 | Brinquedo Viacom Usado 120307931 | enjoei",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=enjoei.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mebmsxzwpurnda",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.bpfBumD3unVS8HOSjwEicQHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Vai-e-Vem-Zoom-Zoom-da-Angélica-Glasslite-i.1505798371.21198282791",
+      "title": "Vai e Vem Zoom Zoom da Angélica - Glasslite | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://photos.enjoei.com.br/miniatura-angelica-rugrats-os-anjinhos/1200xN/czM6Ly9waG90b3MuZW5qb2VpLmNvbS5ici9wcm9kdWN0cy8xOTk3OTAwMy9jNmU1ZmZjMmU1NGZmMjc3NmVhZjZhMzM5MjljZDAxMy5qcGc",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.xmfH6r41Ss-jiKgQZXiqFwHaHa&pid=15.1",
+      "source_url": "https://www.enjoei.com.br/p/miniatura-angelica-rugrats-os-anjinhos-73887646",
+      "title": "Miniatura Angélica Rugrats(os Anjinhos) | Brinquedo para Bebês Mattel ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=enjoei.com.br"
+    }
+  ]
+}

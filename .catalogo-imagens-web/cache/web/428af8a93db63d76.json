@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:27:34.643892+00:00",
+  "group_key": "importados|azzaro|azzaro chrome edt masc",
+  "query": "\"AZZARO AZZARO CHROME EDT MASC\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22AZZARO+AZZARO+CHROME+EDT+MASC%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

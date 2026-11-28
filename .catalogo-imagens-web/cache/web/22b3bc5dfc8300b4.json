@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T02:12:33.813116+00:00",
+  "group_key": "arabes|armaf|armaf elixir odyssey mandarin sky",
+  "query": "\"ARMAF ARMAF ELIXIR ODYSSEY MANDARIN SKY\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/mandarin-sky-elixir-limited-edition-edp-60ml-silk-perfumes-1.png?v=1773332629&width=1214",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.90ksLc9e7j4R01cVWgu9fgHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/mandarin-sky-elixir-limited-edition-edp-60-ml",
+      "title": "Armaf Odyssey Mandarin Sky Elixir Limited Edition EDP 60 ml – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=silkperfumes.cl"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/secundar/o.132875.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.v_6BXJtD86IfAbWMkTJdEQHaJ1&pid=15.1",
+      "source_url": "https://www.fragrantica.com/perfume/Armaf/Odyssey-Mandarin-Sky-Elixir-106709.html",
+      "title": "Odyssey Mandarin Sky Elixir Armaf perfume - a new fragrance for women ...",
+      "provider": "web-ddgs",
+      "width": 1856,
+      "height": 2464,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=fragrantica.com"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/secundar/o.132878.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.oj_epUG8x-O8RIDcVUEwrwHaHa&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Armaf/Odyssey-Mandarin-Sky-Elixir-106709.html",
+      "title": "Odyssey Mandarin Sky Elixir Armaf perfume - a novo fragrância ...",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/secundar/o.132873.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.fzdmvO6FZXo_wL3ECYzeFgHaHZ&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Armaf/Odyssey-Mandarin-Sky-Elixir-106709.html",
+      "title": "Odyssey Mandarin Sky Elixir Armaf perfume - a novo fragrância ...",
+      "provider": "web-ddgs",
+      "width": 3450,
+      "height": 3448,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://priveperfumes.com/cdn/shop/files/perfume-armaf-odyssey-mandarin-sky-elixir-edp-m-100-ml-1-prive-perfumes.jpg?v=1778855812&width=1100",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.i3uv9Xe7arXD-zmIhHEB3AHaHa&pid=15.1",
+      "source_url": "https://priveperfumes.com/products/perfume-armaf-odyssey-mandarin-sky-elixir-edp-m-100-ml",
+      "title": "Armaf Odyssey Mandarin Sky Elixir EDP (M) / 100 ml",
+      "provider": "web-ddgs",
+      "width": 1100,
+      "height": 1100,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=priveperfumes.com"
+    }
+  ]
+}

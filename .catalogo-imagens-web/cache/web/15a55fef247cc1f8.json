@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:24:06.936037+00:00",
+  "group_key": "arabes|orientica|gift bleu royal amb amber 3x30ml orientica",
+  "query": "\"ORIENTICA GIFT BLEU+ROYAL AMB+AMBER 3X30ML ORIENTICA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://prefeitura.rio/wp-content/uploads/2023/02/52682123591_5cffd5287c_o-scaled.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.s52HyyO2my3Dztk3VDlThwHaE7&pid=15.1",
+      "source_url": "https://riodejaneirodigital.com/com-453-desfiles-de-blocos-riotur-apresenta-esquema-operacional-para-carnaval-de-rua-2024-prefeitura-da-cidade-do-rio-de-janeiro/",
+      "title": "Com 453 desfiles de blocos, Riotur apresenta esquema operacional para ...",
+      "provider": "web-ddgs",
+      "width": 2560,
+      "height": 1706,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/6; domínio=riodejaneirodigital.com"
+    },
+    {
+      "image_url": "https://www.lacentral.com.br/wp-content/uploads/2024/01/carnaval-sp-3.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.KWOPKBHO9kjB2Zt5ksHjlgHaHa&pid=15.1",
+      "source_url": "https://www.lacentral.com.br/carnaval/blocos-de-carnaval-de-rua-na-zona-leste-2024/",
+      "title": "Blocos de Carnaval de Rua na Zona Leste 2024 - La Central",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/6; domínio=lacentral.com.br"
+    },
+    {
+      "image_url": "https://vejasp.abril.com.br/wp-content/uploads/2025/02/bloco-de-carnaval-sp.jpeg?quality=70&strip=info&w=1280&h=720&crop=1",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.VwziRvTaB4cZ-7hbPVAgLwHaEK&pid=15.1",
+      "source_url": "https://vejasp.abril.com.br/cultura-lazer/prefeitura-de-sp-abre-fomento-de-r-25-milhoes-para-o-carnaval-de-rua-2026/",
+      "title": "Prefeitura de SP abre fomento de R$ 2,5 milhões para o Carnaval de Rua ...",
+      "provider": "web-ddgs",
+      "width": 1280,
+      "height": 720,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/6; domínio=vejasp.abril.com.br"
+    },
+    {
+      "image_url": "https://www.tupi.fm/wp-content/uploads/carnaval-de-rua-1-scaled.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.a32Eoc_yaStWAPq9lWjRDgHaE6&pid=15.1",
+      "source_url": "https://www.tupi.fm/sentinelas/cidade-do-rio-tem-mais-de-600-blocos-inscritos-para-o-carnaval-de-rua-2023/",
+      "title": "Cidade do Rio tem mais de 600 blocos inscritos para o Carnaval de Rua ...",
+      "provider": "web-ddgs",
+      "width": 2560,
+      "height": 1700,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/6; domínio=tupi.fm"
+    }
+  ]
+}

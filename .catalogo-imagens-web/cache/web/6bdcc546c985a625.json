@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:34:05.651001+00:00",
+  "group_key": "importados|gucci|gucci flora jasmine edp fem",
+  "query": "\"GUCCI GUCCI FLORA JASMINE EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://prod.sfcc.sephora.com.br/dw/image/v2/BFJC_PRD/on/demandware.static/-/Sites-masterCatalog_Sephora/pt_BR/dw1958a907/images/hi-res-BR/GUF_FLO_JASM_22_EDP_Pack_100ml.tif-JPG-web-72dpi_1000px.jpg?sw=556&sh=680&sm=fit",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.K_wKXgxz0lT4kZhbaFIBAwHaHa&pid=15.1",
+      "source_url": "https://prod.sfcc.sephora.com.br/perfume-gucci-flora-gorgeous-jasmine-feminino-eau-de-parfum-9090617045-9090617045.html",
+      "title": "Perfume Gucci Flora Gorgeous Jasmine Feminino edp | Sephora",
+      "provider": "web-ddgs",
+      "width": 556,
+      "height": 556,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=prod.sfcc.sephora.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1255763/gucci_flora_gourgeous_jasmine_edp_perfume_feminino_100ml_6407_2_94bcda5fc853d2ac3838735dee89ff27.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.lLzaX8hT0qw4OHNd7on_JwHaHa&pid=15.1",
+      "source_url": "https://www.aumaperfumaria.com.br/perfumes/perfumes-femininos/gucci-flora-gourgeous-jasmine-edp-perfume-feminino-100ml",
+      "title": "Gucci Flora Gourgeous Jasmine Edp - Perfume Feminino 100ml - Auma ...",
+      "provider": "web-ddgs",
+      "width": 1100,
+      "height": 1100,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=aumaperfumaria.com.br"
+    },
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/602335-800-800/3616304957093-foto-2.jpg?v=638481830559930000",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.jHhTOzXDGUjBCu4RB83qKwHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/gucci-flora-gorgeous-jasmine-kit-coffret-perfume-feminino-edp-travel-size/p",
+      "title": "Gucci Flora Gorgeous Jasmine Coffret - Perfume feminino EDP + Travel ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=epocacosmeticos.com.br"
+    },
+    {
+      "image_url": "https://www.perfumesecompanhia.pt/dw/image/v2/BGXV_PRD/on/demandware.static/-/Sites-master-catalog-pc/default/dw72ca4e60/images/hi-res/P01/403775_318703.jpg?sw=1080&sh=1080&sm=fit",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.n297rB-P8hXMQ0bDbXe8PQHaHa&pid=15.1",
+      "source_url": "https://www.perfumesecompanhia.pt/pt/gucci-gucci-flora-gorgeous-jasmine-eau-de-parfum/403775.html",
+      "title": "Gucci Flora Gorgeous Jasmine - Eau de Parfum - GUCCI | Perfumes e Companhia",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=perfumesecompanhia.pt"
+    }
+  ]
+}

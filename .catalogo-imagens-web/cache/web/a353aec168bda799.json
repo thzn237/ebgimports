@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:40:16.583277+00:00",
+  "group_key": "importados|revlon|uniq all in one hair",
+  "query": "\"REVLON UNIQ ALL IN ONE HAIR\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://m.media-amazon.com/images/I/81+f930qjTL._AC_SL1500_.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.fQ1mRwKM0V2HEayIaiV4_AHaKL&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Revlon-Professional-Máscara-Enxágue-150ml/dp/B00M9B66BU",
+      "title": "Revlon Professional Uniq One all in one hair treatment 150ml Leave-in ...",
+      "provider": "web-ddgs",
+      "width": 1091,
+      "height": 1500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://product-data.raiadrogasil.io/images/13064636.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.NfWzUE8SYIwDiV_hax-kPAHaHa&pid=15.1",
+      "source_url": "https://www.drogaraia.com.br/kit-2-uniq-one-all-in-one-hair-treatment-150ml-cada-revlon-1216498.html",
+      "title": "KIT 2 UNIQ ONE ALL IN ONE HAIR TREATMENT 150ML CADA - REVLON 1216498 ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=drogaraia.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lrmpe07mebkd48",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.6Bza7Pp3n5ckVoq0YBLfvgHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Revlon-Professional-Uniq-One-All-In-One-Hair-Treatment-Leave-in-150ml-i.1184214314.22897332928",
+      "title": "Revlon Professional Uniq One All In One Hair Treatment - Leave-in ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/1336/1336280/produto/179206169/revlon---uniq-one-all-in-one-hair-treatment-leav-in-150ml-rf-importados-cwb-3c941b757b.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.FKPzk9G9Dz6EMYpuQIL4XQHaHa&pid=15.1",
+      "source_url": "https://www.rfimportados.com.br/produto/revlon-uniq-one-all-in-one-hair-treatment-leav-in-150ml.html",
+      "title": "Revlon - Uniq One All In One Hair Treatment Leav-In 150ml - RF ...",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=rfimportados.com.br"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-11-28T16:05:42.774370+00:00",
+  "group_key": "arabes|french avenue|french avenue della",
+  "query": "\"FRENCH AVENUE FRENCH AVENUE DELLA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.trucoswindows.com/upload/trucos/787/real/cambiar-sonidos-sistema.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.rkhKfViYxKFaUpcw-QjvvgHaHN&pid=15.1",
+      "source_url": "https://www.trucoswindows.com/truco/cambiar-sonidos-del-sistema-en-windows-11",
+      "title": "Cambiar sonidos del sistema en Windows 11 | Trucos Windows",
+      "provider": "web-ddgs",
+      "width": 842,
+      "height": 819,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/1; domínio=trucoswindows.com"
+    }
+  ]
+}

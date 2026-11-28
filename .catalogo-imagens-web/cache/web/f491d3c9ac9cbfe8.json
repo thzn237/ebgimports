@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:32:33.300286+00:00",
+  "group_key": "importados|giorgio armani|armani code edp masc validade ate 02 2027",
+  "query": "\"GIORGIO ARMANI ARMANI CODE EDP MASC (VALIDADE ATÉ 02/2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.lax-international-airport.com/images/lax-terminal-b.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.VxTCtl-ZucHTQIaS5oyrwQHaMI&pid=15.1",
+      "source_url": "https://www.lax-international-airport.com/lax-map",
+      "title": "LAX Terminal Maps & Guide 2026 – Official Layouts & Navigation",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1639,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/4; domínio=lax-international-airport.com"
+    },
+    {
+      "image_url": "https://static.mozio.com/media/lax-tom-bradley-international-afbqxaC-xl.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.SvSrbRNhLjHFYoEjMfZppAHaFv&pid=15.1",
+      "source_url": "https://storage.googleapis.com/dfgnwsklzmulce/terminal-b-lax-number.html",
+      "title": "Terminal B Lax Number at Ronda Guzman blog",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 1552,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/4; domínio=storage.googleapis.com"
+    },
+    {
+      "image_url": "https://travelwidget.com/terminal-maps/LAX/LAX_overview_map.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.aZOFrW0I0fGO_uGoRnYqjwHaFE&pid=15.1",
+      "source_url": "http://afp-cv.blogspot.com/2017/04/lax-airport-terminal-map.html",
+      "title": "Lax Airport Terminal Map ~ AFP CV",
+      "provider": "web-ddgs",
+      "width": 1400,
+      "height": 958,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/4; domínio=afp-cv.blogspot.com"
+    },
+    {
+      "image_url": "https://i.pinimg.com/originals/ac/8a/45/ac8a450a199b896456e6ffdeb74b5e76.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.YnaXz5UefeYrzc-UjCicFgHaH9&pid=15.1",
+      "source_url": "https://storage.googleapis.com/dllrrzbcsntsee/lax-terminal-b-arrivals-directions.html",
+      "title": "Lax Terminal B Arrivals Directions at Ester Gordan blog",
+      "provider": "web-ddgs",
+      "width": 524,
+      "height": 563,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/4; domínio=storage.googleapis.com"
+    }
+  ]
+}

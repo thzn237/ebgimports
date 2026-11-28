@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:22:34.075796+00:00",
+  "group_key": "arabes|maison al hambra|so glam rouge intense alhambra",
+  "query": "\"MAISON AL HAMBRA SO GLAM ROUGE INTENSE ALHAMBRA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.pulseperfumery.com/wp-content/uploads/2026/05/Maison-Alhambra-So-Glam-Rouge-Intense.png",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.3pa-KBSM12kwMQVMDqHPDgHaJQ&pid=15.1",
+      "source_url": "https://www.pulseperfumery.com/product/maison-alhambra-so-glam-rouge-intense-eau-de-parfum-100ml-dubai-perfume-south-africa/",
+      "title": "Buy Maison Alhambra So Glam Rouge Intense 100ml in South Africa | Pulse ...",
+      "provider": "web-ddgs",
+      "width": 1350,
+      "height": 1688,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=pulseperfumery.com"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_742165-MLA74937841909_032024-O.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.x4mc6Zu0ogm4KFaI_z6oZQHaJ4&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-lintense-rouge-addiction-maison-alhambra-edp-100ml/p/MLB26613799",
+      "title": "Perfume L'intense Rouge Addiction Maison Alhambra Edp - 100ml ...",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 94,
+      "token_coverage": 0.8,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/5; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://cdn.notinoimg.com/detail_main_lq/maison_alhambra/6298043160308_02-o/so-glam-rouge-intense___260504.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.QEPjiSA-kb90FNLIpOhBjwAAAA&pid=15.1",
+      "source_url": "https://www.notino.es/maison-alhambra/so-glam-rouge-intense-eau-de-parfum-para-mujer/",
+      "title": "Maison Alhambra So Glam Rouge Intense Eau de Parfum para mujer | notino.es",
+      "provider": "web-ddgs",
+      "width": 411,
+      "height": 450,
+      "score": 93,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=notino.es"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lzc9p4ydzx5ha1",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP._FZjkBbm0ys_9hgMaHcdCwHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Maison-Alhambra-L'INTENSE-ROUGE-ADDICTION-100ml-i.1339237997.20697787176",
+      "title": "Perfume Maison Alhambra - L'INTENSE ROUGE ADDICTION 100ml | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 86,
+      "token_coverage": 0.8,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/5; domínio=shopee.com.br"
+    }
+  ]
+}

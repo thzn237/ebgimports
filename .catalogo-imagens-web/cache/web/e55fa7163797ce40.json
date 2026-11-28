@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T02:12:23.267907+00:00",
+  "group_key": "arabes|al wataniah|watani pink al wataniah",
+  "query": "\"AL WATANIAH WATANI PINK AL WATANIAH\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22AL+WATANIAH+WATANI+PINK+AL+WATANIAH%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

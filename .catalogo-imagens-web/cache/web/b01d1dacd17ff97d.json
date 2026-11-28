@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:18:05.772423+00:00",
+  "group_key": "arabes|lattafa|khamrah dukhan lattafa masculino",
+  "query": "\"LATTAFA KHAMRAH DUKHAN LATTAFA MASCULINO\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2667/2667788/produto/371374353/aa455daf066dcd22014b66d55735784c-53buujs9hz.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.bmRBDt3BrAx5lA0JTPYABQHaHa&pid=15.1",
+      "source_url": "https://www.perfumebrandcollection.com.br/perfume-arabe-lattafa-khamrah-dukhan-edp-100ml-masculino",
+      "title": "Perfume Arabe Lattafa Khamrah Dukhan EDP 100ml Masculino - Brand Collection",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumebrandcollection.com.br"
+    },
+    {
+      "image_url": "https://cdn.dooca.store/149443/products/9a168549b7bea9476c2c407091163e55_640x640+fill_ffffff.jpg?v=1753968744&webp=0",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.VR_YGG4tGjXlyWq91t_GdAHaHa&pid=15.1",
+      "source_url": "https://www.tavaresperfumesimportados.com.br/perfume-khamrah-dukhan-lattafa-eau-de-parfum-masculino-100ml",
+      "title": "Perfume Khamrah Dukhan - Lattafa - Eau de Parfum Masculino - 100ml ...",
+      "provider": "web-ddgs",
+      "width": 640,
+      "height": 640,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=tavaresperfumesimportados.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2667/2667788/produto/371374353/94d6e541f26e0026c78b44645b47bd76-sfuohqw774.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.Z05dV1f586Zwp6pm44NsvgHaHa&pid=15.1",
+      "source_url": "https://www.perfumebrandcollection.com.br/perfume-arabe-lattafa-khamrah-dukhan-edp-100ml-masculino",
+      "title": "Perfume Arabe Lattafa Khamrah Dukhan EDP 100ml Masculino - Brand Collection",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumebrandcollection.com.br"
+    },
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/68c853bacc17d/15376198583-perfume-arabe-lattafa-khamrah-dukhan-edp-100ml-masculino-1-68c853eb6bdae.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.9gtlDXCy8b5j5G8jb2iO2AHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-lattafa-khamrah-dukhan-edp-100ml-masculino/",
+      "title": "Comprar Perfume Arabe Lattafa Khamrah Dukhan EDP 100ml Masculino - a ...",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=brandcollectionatacado.com.br"
+    }
+  ]
+}

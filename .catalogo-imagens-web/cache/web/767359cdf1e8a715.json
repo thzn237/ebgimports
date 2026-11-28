@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:34:23.894698+00:00",
+  "group_key": "importados|hugo boss|boss the scent for her edp fem",
+  "query": "\"HUGO BOSS BOSS THE SCENT FOR HER EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/25/25674/produto/37601268/870d8e9838.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.o6fcur_u-TAsGYMKx8Wb7wHaFw&pid=15.1",
+      "source_url": "https://www.faneshop.com.br/the-scent-for-her-eau-de-parfum-hugo-boss-perfume-feminino",
+      "title": "The Scent For Her Eau de Parfum Hugo Boss - Perfume Feminino - Perfume ...",
+      "provider": "web-ddgs",
+      "width": 900,
+      "height": 700,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=faneshop.com.br"
+    },
+    {
+      "image_url": "https://casa-americana.b-cdn.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNUwzQWc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--86e96d148ad6929e41e7c76e1f4b64bc8bf306a3/132063.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.MgZW6KD00JJAGc6vmEHe_gHaHa&pid=15.1",
+      "source_url": "https://www.casaamericana.com.py/producto/perfume-femenino-hugo-boss-the-scent-for-her-edp-100ml-132063",
+      "title": "PERFUME FEMININO HUGO BOSS THE SCENT FOR HER EDP 100ML | Casa Americana",
+      "provider": "web-ddgs",
+      "width": 866,
+      "height": 866,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=casaamericana.com.py"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/25/25674/produto/37601268/f87d490d0e.jpg",
+      "thumbnail_url": "https://ts2.explicit.bing.net/th?id=OIP.Nup2ySXGk0k0wbb0_pIx4AHaGk&pid=15.1",
+      "source_url": "https://www.faneshop.com.br/the-scent-for-her-eau-de-parfum-hugo-boss-perfume-feminino",
+      "title": "The Scent For Her Eau de Parfum Hugo Boss - Perfume Feminino - Perfume ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1064,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=faneshop.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/764/764220/produto/53765223/8daebb60c7.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.4WDSAoLIQgYJ_YlEfcZcpgHaHa&pid=15.1",
+      "source_url": "https://www.dermadoctor.com.br/hugo-boss-the-scent-for-her-edp-perfume-feminino-50ml",
+      "title": "Hugo Boss The Scent For Her Edp Perfume Feminino 50ml - Cosméticos ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=dermadoctor.com.br"
+    }
+  ]
+}

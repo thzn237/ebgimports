@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:33:47.372803+00:00",
+  "group_key": "importados|givenchy|irresistible body lotion",
+  "query": "\"GIVENCHY IRRESISTIBLE BODY LOTION\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://wwd.com/wp-content/uploads/2025/03/givenchy-fall-25-r-ho-023.jpeg?resize=200",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.6cGkSfjFdmjq9NT3TH0_QAHaLH&pid=15.1",
+      "source_url": "https://wwd.com/footwear-news/shoe-trends/charlize-theron-givenchy-boots-apex-movie-netflix-upfront-1237732666/",
+      "title": "Charlize Theron's Givenchy Boots Disguised Toe Injury at 'Apex' Event",
+      "provider": "web-ddgs",
+      "width": 1365,
+      "height": 2048,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=wwd.com"
+    },
+    {
+      "image_url": "https://assets-global.website-files.com/5cc60ba2b2ea2ebc993540be/6495a0f06408bc79e2a5e459_GIV_242_DH_RTW_FRONT_06.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.BDAPx55HY4V09Hs0GBODIgHaNK&pid=15.1",
+      "source_url": "https://www.reeditionmagazine.com/fashion/givenchy-spring-summer-2024-mens-ready-to-wear-collection",
+      "title": "Givenchy Spring - Summer 2024 Men's Ready-to-wear Collection",
+      "provider": "web-ddgs",
+      "width": 991,
+      "height": 1762,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=reeditionmagazine.com"
+    },
+    {
+      "image_url": "https://runwaymagazines.com/wp-content/uploads/2023/03/Givenchy-Fall-Winter-2023-2024-Paris-Runway-Magazine-11-768x1152.jpg",
+      "thumbnail_url": "https://ts4.explicit.bing.net/th?id=OIP.KgGeLZBNedLxeSrbtfwDOgHaLH&pid=15.1",
+      "source_url": "https://runwaymagazines.com/givenchy-fall-winter-2023-2024-ready-to-wear/",
+      "title": "Givenchy Fall Winter 2023-2024 - RUNWAY MAGAZINE ® Official",
+      "provider": "web-ddgs",
+      "width": 768,
+      "height": 1152,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=runwaymagazines.com"
+    },
+    {
+      "image_url": "https://wwd.com/wp-content/uploads/2023/06/GIVENCHY_SP24_WOMEN_LOOK_15.jpg",
+      "thumbnail_url": "https://ts2.explicit.bing.net/th?id=OIP.m1et3CRkK9Hmw34YPUXIHAHaLH&pid=15.1",
+      "source_url": "https://wwd.com/fashion-news/shows-reviews/gallery/givenchy-resort-1235671418/",
+      "title": "Givenchy Resort 2024 [PHOTOS]",
+      "provider": "web-ddgs",
+      "width": 1364,
+      "height": 2048,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=wwd.com"
+    }
+  ]
+}

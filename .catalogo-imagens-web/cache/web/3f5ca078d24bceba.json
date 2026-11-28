@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:26:45.570631+00:00",
+  "group_key": "importados|al haramain|amber oud gold edp",
+  "query": "\"AL HARAMAIN AMBER OUD GOLD EDP\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22AL+HARAMAIN+AMBER+OUD+GOLD+EDP%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

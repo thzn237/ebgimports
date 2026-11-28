@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:41:24.952675+00:00",
+  "group_key": "importados|yves saint laurent|libre berry crush edp fem",
+  "query": "\"YVES SAINT LAURENT LIBRE BERRY CRUSH EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://filmartgallery.com/cdn/shop/files/All-About-Eve-Vintage-Movie-Poster-Original_a878c01a.jpg?v=1751425406",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.iPMuh00dqJUaQVEhAPzVmAHaK8&pid=15.1",
+      "source_url": "https://filmartgallery.com/products/all-about-eve",
+      "title": "All About Eve Movie Poster 1950 1 Sheet (27x41)",
+      "provider": "web-ddgs",
+      "width": 3227,
+      "height": 4767,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/4; domínio=filmartgallery.com"
+    },
+    {
+      "image_url": "https://filmartgallery.com/cdn/shop/files/All-About-Eve-Vintage-Movie-Poster-Original_4c83d09b_5000x.jpg?v=1771985163",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.30-6_VYtlFFH__AN5o0O3QHaR_&pid=15.1",
+      "source_url": "https://filmartgallery.com/products/all-about-eve-12",
+      "title": "All About Eve",
+      "provider": "web-ddgs",
+      "width": 2168,
+      "height": 5265,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/4; domínio=filmartgallery.com"
+    },
+    {
+      "image_url": "https://filmartgallery.com/cdn/shop/files/All-About-Eve-Vintage-Movie-Poster-Original_651c9eb9.jpg?v=1757998638",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.WXqf_oTKwowC4ObJ0xM2-wHaNh&pid=15.1",
+      "source_url": "https://filmartgallery.com/products/all-about-eve-10",
+      "title": "All About Eve Movie Poster 1950 1 Sheet (27x41)",
+      "provider": "web-ddgs",
+      "width": 2910,
+      "height": 5312,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/4; domínio=filmartgallery.com"
+    },
+    {
+      "image_url": "https://image.tmdb.org/t/p/original/iA9PY4wM8PnsqsoOPd3eUk0cXft.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.IVTywZLAbG78Drfz4yrWbgHaLH&pid=15.1",
+      "source_url": "https://www.themoviedb.org/movie/705-all-about-eve/images/posters",
+      "title": "All About Eve (1950) - Posters — The Movie Database (TMDB)",
+      "provider": "web-ddgs",
+      "width": 1275,
+      "height": 1913,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/4; domínio=themoviedb.org"
+    }
+  ]
+}

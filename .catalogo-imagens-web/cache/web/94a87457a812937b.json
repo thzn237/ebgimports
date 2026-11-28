@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T01:58:15.079779+00:00",
+  "group_key": "arabes|al wataniah|ameerati unissex al wataniah",
+  "query": "\"AL WATANIAH AMEERATI UNISSEX AL WATANIAH\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://m.media-amazon.com/images/I/812CUI9sQSL.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.iB971s8MfXNQvpjNfisXeAHaJH&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Al-Wataniah-Perfumes-unissex-Ameerati/dp/B093ZML45R",
+      "title": "Al Wataniah Perfumes unissex, Ameerati : Amazon.com.br: Beleza",
+      "provider": "web-ddgs",
+      "width": 2078,
+      "height": 2560,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "http://acdn-us.mitiendanube.com/stores/002/954/202/products/8-5b00a9e00f845bf59917022824636085-640-0.png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.7SBbqWmPSgaJteMluBjptwHaHa&pid=15.1",
+      "source_url": "https://clauperfumes.com.br/produtos/ameerati-de-al-wataniah-100-ml-eau-parfum/",
+      "title": "Ameerati de Al Wataniah - 100 ml eau parfum",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=clauperfumes.com.br"
+    },
+    {
+      "image_url": "https://cdn.dooca.store/181275/products/frasco-ameerati-al-wataniah-100ml-edp-perfume-unissex-fresco-limpo-ambar-perfumes_620x620+fill_ffffff.jpg?v=1771188591&webp=0",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.riV3y1MXvwyPPddcAJZr5gHaHa&pid=15.1",
+      "source_url": "https://www.ambarperfumes.com.br/produtos-ameerati-100ml-edp-unissex",
+      "title": "Ameerati Al Wataniah 100ml Original | Perfume Árabe -10% OFF | Ambar ...",
+      "provider": "web-ddgs",
+      "width": 620,
+      "height": 620,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=ambarperfumes.com.br"
+    },
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/66d9c5c52ffca/perfume-arabe-al-wataniah-ameerati-edp-100ml-unissex-3-69060e5389151.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.nG8usBVhp_FjHkQvHgwrhgHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-al-wataniah-ameerati-edp-100ml-unissex/",
+      "title": "Perfume Arabe Al Wataniah Ameerati EDP 100ml Unissex - a partir de R$151,90",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=brandcollectionatacado.com.br"
+    },
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/66d9c5c52ffca/perfume-arabe-al-wataniah-ameerati-edp-100ml-unissex-4-69060e53a44cf_mini.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.ztoctMKzoEHY9i8mHFlZhAHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-al-wataniah-ameerati-edp-100ml-unissex/",
+      "title": "Perfume Arabe Al Wataniah Ameerati EDP 100ml Unissex - a partir de R$151,90",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=brandcollectionatacado.com.br"
+    }
+  ]
+}

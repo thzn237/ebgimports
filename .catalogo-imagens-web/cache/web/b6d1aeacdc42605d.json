@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:17:05.746818+00:00",
+  "group_key": "arabes|lattafa|body mist teriaq lattafa",
+  "query": "\"LATTAFA BODY MIST TERIAQ LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://emofly.b-cdn.net/hbd_exvhac6ayb3ZKT/width:1080/plain/https://storage.googleapis.com/takeapp/media/cmkpsj7nd000004jo6uzf7rrl.png",
+      "thumbnail_url": "https://ts4.explicit.bing.net/th?id=OIP.gtZA-ljlcdNn76ePMmUTLwHaHa&pid=15.1",
+      "source_url": "https://take.app/perfumepalacekenya/c/cmkps8mau000104jr2rc17bbs",
+      "title": "LATTAFA BODY MIST - Perfume Palace Kenya",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=take.app"
+    },
+    {
+      "image_url": "https://lattafa.com/wp-content/uploads/2025/11/Teriaq-Inside-copy-scaled.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.wmdWm8Q8boXSsv6SGmLrPwHaN3&pid=15.1",
+      "source_url": "https://lattafa.com/product/lattafa-gift-set-teriaq-100ml-12ml-hairmist/",
+      "title": "Lattafa Gift Set – Teriaq 100Ml – 12ml – Hairmist | Best Lattafa ...",
+      "provider": "web-ddgs",
+      "width": 1368,
+      "height": 2560,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=lattafa.com"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume-thumbs/375x500.122876.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.-W0W35QI7IskY-FIk7wFKAAAAA&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Lattafa-Perfumes/Teriaq-Lattafa-Mist-122876.html",
+      "title": "Teriaq Lattafa Mist Lattafa Perfumes perfume - a novo fragrância ...",
+      "provider": "web-ddgs",
+      "width": 375,
+      "height": 500,
+      "score": 78,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://www.perfumenz.co.nz/cdn/shop/files/lattafa-teriaq_1589x1589.png?v=1717720786",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP._H7sPqqUyzaIr76r4UQeNAHaHa&pid=15.1",
+      "source_url": "https://www.perfumenz.co.nz/products/teriaq-by-lattafa-100ml-edp",
+      "title": "Teriaq by Lattafa 100ml EDP — Perfume NZ",
+      "provider": "web-ddgs",
+      "width": 1589,
+      "height": 1589,
+      "score": 73,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/3; domínio=perfumenz.co.nz"
+    }
+  ]
+}

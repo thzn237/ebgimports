@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:32:01.954825+00:00",
+  "group_key": "importados|giorgio armani|acqua di gio edt masc",
+  "query": "\"GIORGIO ARMANI ACQUA DI GIO EDT MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/577154-800-800/coffret-kit-acqua-di-gio-giorgio-armani-perfume-masculino-edt-travel-size-acqua-di-gio-parfum--6-.jpg?v=638344568668000000",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.JA3xEbuonq8PX34AWufMuwHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/coffret-kit-acqua-di-gio-giorgio-armani-perfume-masculino-edt-travel-size-acqua-di-gio-parfum/p",
+      "title": "Coffret Giorgio Armani Acqua di Gio Kit - Perfume Masculino EDT ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=epocacosmeticos.com.br"
+    },
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/619691-800-800/giorgio-armani-acqua-di-gio-kit-perfume-masculino-edt-desodorante--1-.jpg?v=638575241496300000",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.8Au2x8IXSI58ilhX5PGdSgHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/giorgio-armani-acqua-di-gio-kit-perfume-masculino-edt-desodorante/p",
+      "title": "Giorgio Armani Acqua Di Gio Kit Perfume Masculino EDT Desodorante ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=epocacosmeticos.com.br"
+    },
+    {
+      "image_url": "https://images-americanas.b2w.io/produtos/3788942844/imagens/kit-acqua-di-gio-giorgio-armani-eau-de-toilette-masculino/3788942844_1_xlarge.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.ik9tX9e2gKufwIwFvxkaagHaHa&pid=15.1",
+      "source_url": "https://www.americanas.com.br/produto/3788942844/kit-acqua-di-gio-giorgio-armani-eau-de-toilette-masculino",
+      "title": "Kit Acqua Di Gio Giorgio Armani Eau de Toilette Masculino em Promoção ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=americanas.com.br"
+    },
+    {
+      "image_url": "https://a-static.mlcdn.com.br/undefinedxundefined/kit-giorgio-armani-acqua-di-gio-perfume-masculino-edt-100ml-shower-gel-75ml/kutiz/2146354656/5d4ba248be6423e08cbe98fc5cafa770.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.TGYei8wr_zjsX-FmOhtrmgHaHH&pid=15.1",
+      "source_url": "https://www.magazineluiza.com.br/kit-giorgio-armani-acqua-di-gio-perfume-masculino-edt-100ml-shower-gel-75ml/p/cahaef60jc/pf/pfkp/",
+      "title": "Kit Giorgio Armani Acqua Di Gio Perfume Masculino EDT 100ml + Shower ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 769,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=magazineluiza.com.br"
+    }
+  ]
+}

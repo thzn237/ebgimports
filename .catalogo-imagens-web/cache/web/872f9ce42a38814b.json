@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:18:08.903559+00:00",
+  "group_key": "arabes|lattafa|khamrah qahwa lattafa unissex",
+  "query": "\"LATTAFA KHAMRAH QAHWA LATTAFA UNISSEX\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://brandss.com.py/index/wp-content/uploads/2025/02/A-2282.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.KIyTWi3brIDhFNR7WeKWtgHaHa&pid=15.1",
+      "source_url": "https://brandss.com.py/index/producto/perfume-unisex-lattafa-khamram-edp-100ml/",
+      "title": "PERFUME UNISEX LATTAFA KHAMRAH QAHWA EDP 100ML – Brands",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=brandss.com.py"
+    },
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/68c858bd6344f/15376207300-perfume-arabe-lattafa-khamrah-qahwa-edp-100ml-masculino-68c858ddbed7b.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.9fimtV8SzZOHUS1XJhoIvAHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-lattafa-khamrah-qahwa-edp-100ml-masculino/",
+      "title": "Comprar Perfume Arabe Lattafa Khamrah Qahwa EDP 100ml Unissex - a ...",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=brandcollectionatacado.com.br"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/I/619+SsoQqbL._AC_SL1200_.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.qcbmyaGMiA4BB_S4t6aWvgHaGe&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Perfume-Lattafa-Khamrah-Qahwa-100ml/dp/B0CN9PWGGL",
+      "title": "Perfume Lattafa Khamrah Qahwa 100ml EDP | Amazon.com.br",
+      "provider": "web-ddgs",
+      "width": 1096,
+      "height": 958,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/I/81y6H45SnXL._AC_SX679_.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.dqhU-CkMvpr5kQKE_qmAAgHaLc&pid=15.1",
+      "source_url": "https://www.amazon.ae/Lattafa-Khamrah-Qahwa-Parfum-Unisex100/dp/B0CN9PWGGL",
+      "title": "Lattafa Khamrah Qahwa Eau de Parfum for Unisex100 ml : Amazon.ae: Beauty",
+      "provider": "web-ddgs",
+      "width": 679,
+      "height": 1049,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=amazon.ae"
+    }
+  ]
+}

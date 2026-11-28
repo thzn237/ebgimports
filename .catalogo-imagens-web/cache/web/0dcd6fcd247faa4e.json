@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:17:30.447865+00:00",
+  "group_key": "arabes|lattafa|eclaire pistache lattafa",
+  "query": "\"LATTAFA ECLAIRE PISTACHE LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://nuestrasfragancias.com/wp-content/uploads/2025/09/Historia-para-Instagram-Nuevo-Sabor-Bubble-Tea-Fotografico-Blanco-2025-09-18T131501.239-e1758223444443.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.hz_pDAfoHnUjrTBBMbQClQHaHs&pid=15.1",
+      "source_url": "https://nuestrasfragancias.com/tienda/perfumes/lattafa/eclaire-pistache-lattafa-100ml-edp/",
+      "title": "Eclaire Pistache - Lattafa - 100ml EDP - Nuestras Fragancias",
+      "provider": "web-ddgs",
+      "width": 1078,
+      "height": 1120,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=nuestrasfragancias.com"
+    },
+    {
+      "image_url": "https://perfumeheaven.co.uk/cdn/shop/files/Eclaire-Pistache-100ml-EDP-by-Lattafa-Lattafa-191225744.jpg?v=1761394655&width=900",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.w8hVQoSXdeFV2p5dFYW8HAHaHa&pid=15.1",
+      "source_url": "https://perfumeheaven.co.uk/products/eclaire-pistache-100ml",
+      "title": "Eclaire Pistache 100ml EDP by Lattafa | Perfume Heaven",
+      "provider": "web-ddgs",
+      "width": 900,
+      "height": 900,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumeheaven.co.uk"
+    },
+    {
+      "image_url": "https://www.duneperfumes.com.au/cdn/shop/files/31_b00254ae-cc7c-4ab5-b654-7121936272c4.png?v=1760857335&width=1445",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.__4DKpSmDoXy1VYqkdRFZgHaHa&pid=15.1",
+      "source_url": "https://www.duneperfumes.com.au/products/eclaire-pistache-100ml-edp-lattafa",
+      "title": "Eclaire Pistache 100ml EDP - Lattafa – Dune Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=duneperfumes.com.au"
+    },
+    {
+      "image_url": "https://lattafaperfumes.cl/wp-content/uploads/2025/10/01LATECLAPISTEPWUN100-2.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.Tw4hz8UPiU5zI6Xabz2ILwHaHa&pid=15.1",
+      "source_url": "https://lattafaperfumes.cl/producto/lattafa-eclaire-pistache-edp-100-ml/",
+      "title": "Lattafa Eclaire Pistache EDP 100 ML - LATTAFA PERFUMES",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=lattafaperfumes.cl"
+    }
+  ]
+}

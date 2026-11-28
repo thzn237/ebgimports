@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:41:14.653007+00:00",
+  "group_key": "importados|versace|versace eros flame edp masc",
+  "query": "\"VERSACE VERSACE EROS FLAME EDP MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://fraguru.com/photogram/p1200/yb/yj/DyvzwIEwGkVEumxK.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.YmtTzmzDBfRlOUDXvZcGKQHaF7&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Versace/Eros-Flame-52180.html",
+      "title": "Eros Flame Versace Colônia - a fragrância Masculino 2018",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 960,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://cdnx.jumpseller.com/ventasdknperfumes/image/60906401/6cb86b23-eb60-4f8c-b8a1-b0c757a32fa5.jpg?1742580940",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.eDqNO3F_ktmTossxRSX2eAHaHa&pid=15.1",
+      "source_url": "https://dknperfumes.cl/versace-eros-flame-100ml-edp-hombre",
+      "title": "VERSACE EROS FLAME 100ML EDP HOMBRE",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=dknperfumes.cl"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/I/81M4EzGFXZS._AC_SL1500_.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.NTTzwuXU-iOdrqkQwH6KjQHaFj&pid=15.1",
+      "source_url": "https://www.amazon.eg/-/en/Versace-Eros-Flame-Parfum-Gift/dp/B096TL2MT6",
+      "title": "Versace Eros Flame Eau De Parfum, 100 ml Gift Set: Buy Online at Best ...",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1125,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=amazon.eg"
+    },
+    {
+      "image_url": "https://www.myperfumeshop.ae/cdn/shop/files/versace-eros-flame-edp-perfume-cologne-170853.jpg?v=1729365394&width=1280",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.CHJUHXYnFc8OxIODRUL0hwHaHa&pid=15.1",
+      "source_url": "https://www.myperfumeshop.ae/products/versace-eros-flame-edp",
+      "title": "Shop Versace Eros Flame EDP 30ml, 50ml & 100ml | My Perfume Shop Middle ...",
+      "provider": "web-ddgs",
+      "width": 1280,
+      "height": 1280,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=myperfumeshop.ae"
+    }
+  ]
+}

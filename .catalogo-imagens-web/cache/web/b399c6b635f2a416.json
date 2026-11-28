@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:35:09.516896+00:00",
+  "group_key": "importados|jean paul gaultier|le male elixir absolu masc",
+  "query": "\"JEAN PAUL GAULTIER LE MALE ELIXIR ABSOLU MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://rlv.zcache.com/elegant_faux_gold_ramadan_kareem_mubarak_classic_round_sticker-r76d888cc30f34c8f80a9da0d36404994_zg2qos_644.webp?rlvnet=1",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.Z3jrrkTo9QYPSt5WzgxSiAHaHa&pid=15.1",
+      "source_url": "https://www.zazzle.com/elegant_faux_gold_ramadan_kareem_mubarak_classic_round_sticker-256849388697982210",
+      "title": "Elegant Faux Gold Ramadan Kareem Mubarak Classic Round Sticker | Zazzle",
+      "provider": "web-ddgs",
+      "width": 644,
+      "height": 644,
+      "score": -41,
+      "token_coverage": 0.2,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/5; domínio=zazzle.com"
+    },
+    {
+      "image_url": "https://rlv.zcache.com/elegant_watercolor_gold_ramadan_kareem_mubarak_classic_round_sticker-r95df4a4d31104dac9ed7c5871c614172_zg2qos_644.webp?rlvnet=1",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.foB9reMFoW_GvtanErNW4gHaHa&pid=15.1",
+      "source_url": "https://www.zazzle.com/elegant_watercolor_gold_ramadan_kareem_mubarak_classic_round_sticker-256601054160219774",
+      "title": "Elegant watercolor Gold Ramadan Kareem Mubarak Classic Round Sticker ...",
+      "provider": "web-ddgs",
+      "width": 644,
+      "height": 644,
+      "score": -41,
+      "token_coverage": 0.2,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/5; domínio=zazzle.com"
+    },
+    {
+      "image_url": "https://i.etsystatic.com/20332678/r/il/efa374/3652782744/il_1080xN.3652782744_i47o.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.vE3itMl_Daw_uH56jqEwewHaE8&pid=15.1",
+      "source_url": "https://www.etsy.com/listing/1160823696/24x-luxury-real-foiled-gold-ramadan",
+      "title": "24x Luxury Real Foiled Gold Ramadan Kareem Stickers | Eid Mubarak ...",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 720,
+      "score": -41,
+      "token_coverage": 0.2,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/5; domínio=etsy.com"
+    },
+    {
+      "image_url": "https://img.magnific.com/premium-vector/islamic-ramadan-kareem-sticker-set-muslim-characters-religious-lifestyle-decals_32582-2461.jpg?w=1480",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIF.i8CCn1ZU4fVmaGImYK8S4A&pid=15.1",
+      "source_url": "https://www.magnific.com/premium-vector/islamic-ramadan-kareem-sticker-set-muslim-characters-religious-lifestyle-decals_424659005.htm",
+      "title": "Islamic ramadan kareem sticker set muslim characters and religious ...",
+      "provider": "web-ddgs",
+      "width": 1480,
+      "height": 925,
+      "score": -41,
+      "token_coverage": 0.2,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/5; domínio=magnific.com"
+    }
+  ]
+}

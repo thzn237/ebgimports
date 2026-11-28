@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T02:12:09.590657+00:00",
+  "group_key": "arabes|al wataniah|tester attar al wesal",
+  "query": "\"AL WATANIAH TESTER ATTAR AL WESAL\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_939394-MLA82822329339_032025-O.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.wJ6rLn_-69Oe7Ze6z-hGPQHaNJ&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-masculino-al-wataniah-attar-al-wesal-100ml-original/up/MLBU3007881509?pdp_filters=deal:MLB779362-1",
+      "title": "Perfume Masculino Al Wataniah Attar Al Wesal 100ml Original | Frete grátis",
+      "provider": "web-ddgs",
+      "width": 563,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/al-wataniah-attar-al-wesal-edp-100-ml-silk-perfumes.png?v=1762197377&width=1214",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.NyhQX4BXPuO9HeXzBvWC2QHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/al-wataniah-attar-al-wesal-edp-100-ml",
+      "title": "Al Wataniah Attar Al Wesal EDP 100 ml – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=silkperfumes.cl"
+    },
+    {
+      "image_url": "https://compraperfumesoriginales.com/product-images/attar-al-wesal-5055810014933-9085.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.LqGuFwuSeAdBuP6IjKQx6wHaHa&pid=15.1",
+      "source_url": "https://compraperfumesoriginales.com/producto/attar-al-wesal-5055810014933",
+      "title": "Attar Al Wesal | Al Wataniah | Eau Perfume | Compr...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=compraperfumesoriginales.com"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_893921-MLA94136406412_102025-O.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.XJ7a0LTAF_p_ToD9UtAy5wHaJ4&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-masculino-al-wataniah-attar-al-wesal-100ml-original/up/MLBU3007881509?pdp_filters=deal:MLB779362-1",
+      "title": "Perfume Masculino Al Wataniah Attar Al Wesal 100ml Original | Frete grátis",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_784645-MLA88162626333_072025-O.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.lAtlh5bdW5u6D6P_dBZ7tAHaJ4&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-masculino-al-wataniah-attar-al-wesal-100ml-original/up/MLBU3007881509?pdp_filters=deal:MLB779362-1",
+      "title": "Perfume Masculino Al Wataniah Attar Al Wesal 100ml Original | Frete grátis",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mercadolivre.com.br"
+    }
+  ]
+}

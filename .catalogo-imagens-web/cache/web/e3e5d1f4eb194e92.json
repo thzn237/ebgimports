@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-11-28T15:50:56.506733+00:00",
+  "group_key": "arabes|bidaya|aisha queen feminino bidaya",
+  "query": "\"BIDAYA AISHA QUEEN FEMININO - BIDAYA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://thumbs.dreamstime.com/z/uterus-ovaries-organs-female-reproductive-system-uterus-ovaries-organs-female-reproductive-system-132086112.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.cc4W05WrTyamCk4NT_jeiQHaH0&pid=15.1",
+      "source_url": "https://fdp.aau.edu.et/ipa/colo-do-utero-anatomia.html",
+      "title": "Colo Do Utero Anatomia - FDPLEARN",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1690,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=fdp.aau.edu.et"
+    }
+  ]
+}

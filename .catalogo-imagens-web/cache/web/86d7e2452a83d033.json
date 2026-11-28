@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:28:23.261401+00:00",
+  "group_key": "importados|banderas|king of seduction absolute edt masc",
+  "query": "\"BANDERAS KING OF SEDUCTION ABSOLUTE EDT MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://m.media-amazon.com/images/I/71LG-Fd0nuL.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.RFXohPGnHaqihYSZrig2rgHaHa&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Perfume-Seduction-Absolute-Masculino-Toilette/dp/B01KUWWNBQ",
+      "title": "Antonio Banderas King Of Seduction Absolute Edt 200Ml, Antonio Banderas ...",
+      "provider": "web-ddgs",
+      "width": 2560,
+      "height": 2560,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://static.dafiti.com.br/p/Banderas-Perfume-100ml-King-of-Seduction-Absolute-Eau-de-Toilette-Antonio-Banderas-Masculino-6978-50911811-2-zoom.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.iSP6QDSovhcmc9OS4T4iIAHaKu&pid=15.1",
+      "source_url": "https://www.dafiti.com.br/Perfume-100ml-King-of-Seduction-Absolute-Eau-de-Toilette-Antonio-Banderas-Masculino-11811905.html",
+      "title": "Perfume 100ml King of Seduction Absolute Eau de Toilette Antonio ...",
+      "provider": "web-ddgs",
+      "width": 1104,
+      "height": 1600,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=dafiti.com.br"
+    },
+    {
+      "image_url": "https://uploads.consultaremedios.com.br/product_variation_images/full/d2654f4dd295b5ee7bf7ab420bbbdc414d7706d4.jpg?1635186256",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.a2hftLLSJRT0RSo4UmuOcQHaHa&pid=15.1",
+      "source_url": "https://consultaremedios.com.br/kit-masculino-antonio-banderas-king-of-seduction-absolute/perfume-eau-de-toilette-com-100ml-pos-barba-com-75ml/p",
+      "title": "Ofertas de Kit Masculino Antonio Banderas King of Seduction Absolute ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=consultaremedios.com.br"
+    },
+    {
+      "image_url": "https://static.riachuelo.com.br/RCHLO/13876767001/portrait/752a8ae41a061164439a33c5752300bce08303bc.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.YBj8xI8J_t_0QWbxDL9diQHaJP&pid=15.1",
+      "source_url": "https://www.riachuelo.com.br/kit-perfume-king-of-seduction-absolute-antonio-banderas-masculino-eau-de-toilette-100ml-desodorante-spray-150ml-13876767001_sku",
+      "title": "Riachuelo | Kit Perfume King of Seduction Absolute Antonio Banderas ...",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1996,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=riachuelo.com.br"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:22:45.233522+00:00",
+  "group_key": "arabes|maison al hambra|unk no identity maison alhambra",
+  "query": "\"MAISON AL HAMBRA UNK. NO IDENTITY MAISON ALHAMBRA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume-thumbs/375x500.96239.2x.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.hxEhJm8ojs4ZXneuKu0XBgHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Maison-Alhambra/Signatures-No-I-96239.html",
+      "title": "Signatures No I Maison Alhambra perfume - a fragrância Compartilhável 2022",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/maison-alhambra-signatures-no-i-edp-50-ml-Silk-Perfumes-2.png?crop=center&height=1000&v=1747498424&width=1000",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.m5EXna-2sQRrynxuJUJ-kQHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/products/maison-alhambra-signatures-no-i-edp-50-ml",
+      "title": "Maison Alhambra Signatures No I EDP 50 ml – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=silkperfumes.cl"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/secundar/o.117963.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.wbbffRsQMcjIMIqw580MXgHaFS&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Maison-Alhambra/Signatures-No-II-94071.html",
+      "title": "Signatures No II Maison Alhambra perfume - a fragrância Compartilhável 2022",
+      "provider": "web-ddgs",
+      "width": 1179,
+      "height": 843,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://silkperfumes.cl/cdn/shop/files/maison-alhambra-the-artist-no-1-edp-100ml-Silk-Perfumes-2.png?v=1747672315&width=1000",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.FqfGBqLYJHE6zGbCf3Tq5AHaHa&pid=15.1",
+      "source_url": "https://silkperfumes.cl/collections/maison-alhambra?page=5",
+      "title": "Maison Alhambra – Página 5 – Silk Perfumes",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=silkperfumes.cl"
+    }
+  ]
+}

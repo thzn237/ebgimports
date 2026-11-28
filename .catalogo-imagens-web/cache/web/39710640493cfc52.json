@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:38:05.400379+00:00",
+  "group_key": "importados|prada|la femme edp fem",
+  "query": "\"PRADA LA FEMME EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.perfumesmarket.co.mz/cdn/shop/files/PradaLaFemmeEDP_1024x1024.webp?v=1774538689",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.r7MTnjk3ChKUrYHOq8QFQQHaHE&pid=15.1",
+      "source_url": "https://www.perfumesmarket.co.mz/products/prada-la-femme-edp-femenino-100ml",
+      "title": "Prada La Femme EDP Femenino 100ml – Perfumes Market",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 977,
+      "score": 125,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=perfumesmarket.co.mz"
+    },
+    {
+      "image_url": "https://privalia.vtexassets.com/arquivos/ids/85654447/17128925530476.jpg?v=638525086036530000",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.zLhp97YkTtZoqsVN5lcxBwHaHa&pid=15.1",
+      "source_url": "https://brandsplace.privalia.com/prada-la-femme-edp-perfume-feminino-50ml-156436/p",
+      "title": "Prada La Femme Eau de Parfum Feminino 50ml Dourado - Privalia",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=brandsplace.privalia.com"
+    },
+    {
+      "image_url": "https://perfumeunlimited.com/media/catalog/product/cache/426571a213995d0f26cf05297c4bc27d/p/r/prada_la_femme_l_eau_w_edt_100ml_edt_35ml_travel_set.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.fJrYAhXpC8yHYq-iQ4bxNgHaHa&pid=15.1",
+      "source_url": "https://perfumeunlimited.com/prada-la-femme-l-eau-w-edt-100ml-edt-35ml-travel-set.html",
+      "title": "PRADA LA FEMME L'EAU (W) EDT 100ML + EDT 35ML TRAVEL SET",
+      "provider": "web-ddgs",
+      "width": 700,
+      "height": 700,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=perfumeunlimited.com"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume-thumbs/375x500.46399.2x.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.W_AP7ela2QRxCG_o4UwMhgHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Prada/Prada-La-Femme-L-Eau-46399.html",
+      "title": "Prada La Femme L'Eau Prada perfume - a fragrância Feminino 2017",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=fragrantica.com.br"
+    }
+  ]
+}

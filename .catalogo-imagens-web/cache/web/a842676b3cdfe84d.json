@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:37:49.399951+00:00",
+  "group_key": "importados|mugler|angel stellar edp fem",
+  "query": "\"MUGLER ANGEL STELLAR EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/4b/a3/vzF505aq2BaALUx0.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.gHghC0JH7lf6M_rmpFi3XwHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Mugler/Angel-Stellar-102584.html",
+      "title": "Angel Stellar Mugler perfume - a novo fragrância Feminino 2025",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://cdn.notinoimg.com/detail_main_hq/mugler/3614274292237_02-o/angel-stellar___250113.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.kX1ajEmUzk8yAPpe-xEETQHaGu&pid=15.1",
+      "source_url": "https://www.notino.es/mugler/angel-stellar-eau-de-parfum-para-mujer/",
+      "title": "Mugler Angel Stellar Eau de Parfum para mujer | notino.es",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 908,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=notino.es"
+    },
+    {
+      "image_url": "https://miniperfumes.cl/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-08-at-4.13.49-PM-2.jpeg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.ZnFYTVzz_CW-JR232Zz2QQHaHa&pid=15.1",
+      "source_url": "https://miniperfumes.cl/product/angel-stellar-mugler/",
+      "title": "Angel Stellar – Mugler",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1600,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=miniperfumes.cl"
+    },
+    {
+      "image_url": "https://perfumeriafiorella.com.ar/wp-content/uploads/2025/09/D_721719-MLA91286929763_082025-F.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.-fTYwNkMj4u_3pRy_CVS7QHaHa&pid=15.1",
+      "source_url": "https://perfumeriafiorella.com.ar/producto/perfume-mujer-angel-stellar-edp-100-ml/",
+      "title": "Perfume Mugler Angel Stellar Edp Mujer 100 Ml Ambarado Gourmand ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=perfumeriafiorella.com.ar"
+    }
+  ]
+}

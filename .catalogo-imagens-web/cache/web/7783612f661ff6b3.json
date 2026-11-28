@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:23:45.149785+00:00",
+  "group_key": "arabes|maison asrar|throne eclipse asrar",
+  "query": "\"MAISON ASRAR THRONE ECLIPSE ASRAR\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/nv/pj/EoDK6dkHvQ9KDIMN.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.HvC-iaUN9wSXEO6CdzCz8QHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/MAISON-ASRAR/Throne-Eclipse-118324.html",
+      "title": "Throne Eclipse MAISON ASRAR perfume - a novo fragrância Compartilhável 2025",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 2000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://media.parfumo.com/user_imagery/7b/7b_8c27041358c112c1b39693a6997160b30f15253c_1200.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.-QTDFdjLQBWWwhxfniP-twHaJ4&pid=15.1",
+      "source_url": "https://www.parfumo.com/Perfumes/maison-asrar/throne-eclipse",
+      "title": "Throne Eclipse by Maison Asrar » Reviews & Perfume Facts",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=parfumo.com"
+    },
+    {
+      "image_url": "https://perfumeoriental.com/cdn/shop/files/bottle-throne-eclipse-mison-asrar-edp-100ml-perfume-oriental.webp?v=1769459603&width=1946",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.thdf0wF9fOXT6mQ7szcLZgHaHa&pid=15.1",
+      "source_url": "https://perfumeoriental.com/products/throne-eclipse-maison-asrar-eau-de-parfum",
+      "title": "Throne Eclipse – Maison Asrar | Perfume Oriental Arabe Unisex",
+      "provider": "web-ddgs",
+      "width": 700,
+      "height": 700,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumeoriental.com"
+    },
+    {
+      "image_url": "https://emiratesoud.co.uk/cdn/shop/files/Throne-Eclipse-Perfume-100ml-EDP-Maison-Asrar-181698840.png?v=1766167884",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.SPF1ehkMwLfItPv2UPWrNgHaHa&pid=15.1",
+      "source_url": "https://emiratesoud.co.uk/products/throne-eclipse-maison-asrar",
+      "title": "Throne Eclipse Perfume 100ml EDP Maison Asrar",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 2048,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=emiratesoud.co.uk"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:31:17.949148+00:00",
+  "group_key": "importados|carolina herrera|la bomba intensa edp fem",
+  "query": "\"CAROLINA HERRERA LA BOMBA INTENSA EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.travelandleisure.com/thmb/-y7nRGfgq7N7b_Ke2gbDEa4DySY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/TAL-chimney-rock-PLACESNC0823-a8eb26b946d545529ed8b445056c2c2b.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.ZKefAnX079U0290zNP23ngHaE8&pid=15.1",
+      "source_url": "https://www.travelandleisure.com/best-places-to-visit-in-north-carolina-7724639",
+      "title": "25 Best Places to Visit in North Carolina",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1000,
+      "score": -39,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/4; domínio=travelandleisure.com"
+    },
+    {
+      "image_url": "https://c8.alamy.com/comp/2XMC5GD/the-carolinas-or-simply-carolina-us-states-north-and-south-carolina-gray-political-map-with-borders-and-capitals-raleigh-and-columbia-2XMC5GD.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.7Y8rPgofim5LDlN5QS9CKwHaFj&pid=15.1",
+      "source_url": "https://www.alamy.com/the-carolinas-or-simply-carolina-us-states-north-and-south-carolina-gray-political-map-with-borders-and-capitals-raleigh-and-columbia-image614923805.html",
+      "title": "The Carolinas or simply Carolina, U.S. states North and South Carolina ...",
+      "provider": "web-ddgs",
+      "width": 1300,
+      "height": 975,
+      "score": -39,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/4; domínio=alamy.com"
+    },
+    {
+      "image_url": "https://thelocalpalate.com/wp-content/uploads/2023/02/South-Carolina-Lowcountry-Featured.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.SQC6cVRJ7Dhwv0zwa_TtbwHaDg&pid=15.1",
+      "source_url": "https://thelocalpalate.com/articles/discover-south-carolina-lowcountry/",
+      "title": "Discover the South Carolina Lowcountry - The Local Palate",
+      "provider": "web-ddgs",
+      "width": 1350,
+      "height": 640,
+      "score": -39,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/4; domínio=thelocalpalate.com"
+    },
+    {
+      "image_url": "https://www.southernliving.com/thmb/yXajK3e5tuZho6D9355sKRa4duU=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/ViewofbeachfromOakIslandPieratsunset_OakIslandNCBrunswickIslands-2b1a9047a3d440ad86e9c87e79218bc4.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.tIf5yEXi7Hk7GATeCxB5IwHaE8&pid=15.1",
+      "source_url": "https://www.southernliving.com/most-beautiful-places-on-north-carolina-coast-11739731",
+      "title": "The 8 Most Beautiful Places On The North Carolina Coast",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1000,
+      "score": -39,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/4; domínio=southernliving.com"
+    }
+  ]
+}

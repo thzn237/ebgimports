@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:40:29.185166+00:00",
+  "group_key": "importados|tommy hilfiger|tommy girl edt fem",
+  "query": "\"TOMMY HILFIGER TOMMY GIRL EDT FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://amobeleza.vtexassets.com/arquivos/ids/337792-800-auto?v=639118798723770000&width=800&height=auto&aspect=true",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.OXIW3SUki5Ey-BHUQ6BUzQHaHa&pid=15.1",
+      "source_url": "https://www.amobeleza.com.br/perfume-tommy-hilfiger-girl-feminino-eau-de-toilette-100ml/p",
+      "title": "Perfume Tommy Hilfiger Girl Feminino EDT 100ml | Amobeleza",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=amobeleza.com.br"
+    },
+    {
+      "image_url": "https://www.blessimport.com.py/image/cache/catalog/perfumeecosmeticos/perfumes/viktorerolf/tommygirl-2048x2048.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.Y06nylT7G8RpKQhws_UfqQHaHa&pid=15.1",
+      "source_url": "https://www.blessimport.com.py/perfume-tommy-hilfiger-tommy-girl-edt-100ml-femenino",
+      "title": "PERFUME TOMMY HILFIGER TOMMY GIRL EDT - 100ML - FEMININO",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 2048,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=blessimport.com.py"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_932566-MLA74780232373_022024-O.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.lVc4BO61wI1Hy0frssaoQwAAAA&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-tommy-girl-edt-feminino-100ml-tommy-hilfiger/p/MLB6180046",
+      "title": "Perfume Tommy Girl Edt Feminino 100ml Tommy Hilfiger | Frete grátis",
+      "provider": "web-ddgs",
+      "width": 210,
+      "height": 500,
+      "score": 93,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://www.perfumesecompanhia.pt/dw/image/v2/BGXV_PRD/on/demandware.static/-/Sites-master-catalog-pc/default/dwdcbc4a47/images/hi-res/P14/431867_337171.jpg?sw=1080&sh=1080&sm=fit",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.aRIqnWAvHsLh7FmA8i46zAHaHa&pid=15.1",
+      "source_url": "https://www.perfumesecompanhia.pt/pt/tommy-hilfiger-tommy-girl-eau-de-toilette-coffret/74720M.html",
+      "title": "TOMMY GIRL - Eau de Toilette Coffret - Tommy Hilfiger | Perfumes e ...",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=perfumesecompanhia.pt"
+    }
+  ]
+}

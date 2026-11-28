@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:50:29.123163+00:00",
+  "group_key": "arabes|aurora scents|habanera white aurora",
+  "query": "\"AURORA SCENTS HABANERA WHITE AURORA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://m.media-amazon.com/images/I/51j70s5pFTL._AC_.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.NzG4sxtv0f7UbOaw6L44qgHaKa&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Aurora-Scents-Perfume-Habanera-Parfum/dp/B0GPL3R8P1",
+      "title": "Aurora Scents Perfume Habanera White Eau de Parfum 80ml | Amazon.com.br",
+      "provider": "web-ddgs",
+      "width": 524,
+      "height": 737,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://www.huniperfumes.com/cdn/shop/files/Screenshot_315.jpg?v=1772217060&width=3840",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.A9hY_ysA6asAHx9qvJKmnQHaGl&pid=15.1",
+      "source_url": "https://www.huniperfumes.com/products/aurora-scents-habanera-white",
+      "title": "Aurora scents habanera white – Huni Perfumes",
+      "provider": "web-ddgs",
+      "width": 637,
+      "height": 567,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=huniperfumes.com"
+    },
+    {
+      "image_url": "https://beboldperfumes.com/cdn/shop/files/Aurora_Scents_Habanera_White_Eau_De_Parfum_For_Women_80ml-Bottle.webp?v=1740683611&width=1100",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.Qb5Jc1V6EFbOcI6m5ap97wHaHa&pid=15.1",
+      "source_url": "https://beboldperfumes.com/collections/best-aurora-perfume",
+      "title": "Buy Aurora Perfume Online in the USA - BeBold Perfumes",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=beboldperfumes.com"
+    },
+    {
+      "image_url": "https://media.parfumo.com/perfume_social/4c/4cebdc_habanera-white-aurora-scents_1200.jpg?format=jpg&quality=90",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.ZQ5dt1Bb3UQQ4YRvHC5mKgHaD4&pid=15.1",
+      "source_url": "https://www.parfumo.com/Perfumes/aurora-scents/habanera-white",
+      "title": "Habanera White by Aurora Scents » Reviews & Perfume Facts",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 630,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=parfumo.com"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-81ztc-mjr4lo2wupdvd2",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.NXL-2F3Sr3_I68uZeH9tWwHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Aurora-Scents-Habanera-White-80-ml-i.1268610617.58253740801",
+      "title": "Perfume Aurora Scents - Habanera White 80 ml | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=shopee.com.br"
+    }
+  ]
+}

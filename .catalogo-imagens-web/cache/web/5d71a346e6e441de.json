@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:35:07.113809+00:00",
+  "group_key": "importados|jean paul gaultier|le male edt masc",
+  "query": "\"JEAN PAUL GAULTIER LE MALE EDT MASC\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22JEAN+PAUL+GAULTIER+LE+MALE+EDT+MASC%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

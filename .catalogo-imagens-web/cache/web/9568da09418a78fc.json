@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:39:00.380163+00:00",
+  "group_key": "importados|rabanne|invictus victory absolu edp masc",
+  "query": "\"RABANNE INVICTUS VICTORY ABSOLU EDP MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://acdn-us.mitiendanube.com/stores/001/073/145/products/invictus-parfum-100ml-07b1e27532f5af500017156152693104-1024-1024.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.fLzqn--oePR8PWjOW3hUugHaHa&pid=15.1",
+      "source_url": "https://www.casadosperfumesimportados.com.br/produtos/invictus-victory-absolu-paco-rabanne-perfume-masculino-parfum-intense/",
+      "title": "Invictus Victory Absolu: Perfume Masculino Intenso",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=casadosperfumesimportados.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2380/2380440/produto/368110286/miniatura-perfume-invictus-victory-absolu-paco-rabanne-5ml--4--5h3n945jyv.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.NLRUSZiHlOefG8ZOy-pI-AHaHa&pid=15.1",
+      "source_url": "https://www.kaory.com.br/miniatura-invictus-victory-absolu-paco-rabanne-eau-de-parfum-intense-perfume-masculino-5ml-original",
+      "title": "Miniatura Invictus Victory Absolu - Paco Rabanne - Eau de Parfum ...",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 2048,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=kaory.com.br"
+    },
+    {
+      "image_url": "https://cdn.myikas.com/images/e620bc04-4e46-40d2-9b98-1d557a8e7063/c4d60eb2-5df5-429a-9dc6-d2a0536685af/1080/paco-rabanne-invictus-victory-absolu-intense-parfum-m-50ml.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.teDfSVSpOv5UxgZxqY_KlQHaHa&pid=15.1",
+      "source_url": "https://kanerbrandhouse.com/invictus-victory-absolu-parfum-edp-50ml",
+      "title": "Invictus Victory Absolu Parfum EDP 50ml",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 91,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=kanerbrandhouse.com"
+    },
+    {
+      "image_url": "https://valenciaperfumes.com/cdn/shop/files/IMG-6408.png?v=1775237659",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.9qzCPFaNXRNisPPJhTv7vAHaHa&pid=15.1",
+      "source_url": "https://valenciaperfumes.com/products/invictus-victory-absolu-by-rabanne",
+      "title": "Invictus Victory Absolu by Rabanne – Valencia",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1600,
+      "score": 91,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=valenciaperfumes.com"
+    }
+  ]
+}

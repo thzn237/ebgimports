@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T02:12:59.774164+00:00",
+  "group_key": "arabes|armaf|armaf splash legacy",
+  "query": "\"ARMAF ARMAF SPLASH LEGACY\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://precosnoparaguai.s3.amazonaws.com/product_images/a2ed0532-4feb-4f80-bb69-364795df1eec.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.YoQ4Q0PdoDpIQa0Yhf6JaAHaHa&pid=15.1",
+      "source_url": "https://precosnoparaguai.com.br/produto/armaf-body-splash-i-am-legacy-250ml-69ce78b72f1ac",
+      "title": "ARMAF BODY SPLASH I AM LEGACY 250ML na loja Toku Importados no Paraguai ...",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=precosnoparaguai.com.br"
+    },
+    {
+      "image_url": "https://www.giraofertas.com.br/wp-content/uploads/2026/05/Body-Splash-Armaf-I-Am-Legacy-250ml.png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.UyMX3BU8gu5jMTyWdMNmjAHaHa&pid=15.1",
+      "source_url": "https://www.giraofertas.com.br/produto/armaf-i-am-legacy-eau-de-toilette-feminino/",
+      "title": "Armaf I Am Legacy Eau de Toilette Feminino - GiraOfertas",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=giraofertas.com.br"
+    },
+    {
+      "image_url": "https://perfumeonline.ca/cdn/shop/products/81pdKQeuiuS._SL1500_1024x1024.jpg?v=1643741946",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.GFWPMklAoHN0YZg75zRQqgHaHa&pid=15.1",
+      "source_url": "https://perfumeonline.ca/products/armaf-legacy?variant=12430691795041",
+      "title": "Armaf Legacy Perfume for Women Online in Canada – Perfumeonline.ca",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=perfumeonline.ca"
+    },
+    {
+      "image_url": "https://buyperfume.pk/wp-content/uploads/2020/08/legasi-femme--1000x1000.jpg",
+      "thumbnail_url": "https://ts3.explicit.bing.net/th?id=OIP.Mgk8tW9UP6I51DxKb1_g4gHaHa&pid=15.1",
+      "source_url": "https://buyperfume.pk/shop/armaf-legacy-for-women-100-ml/",
+      "title": "Armaf Legacy For Women 100 Ml - Buy Perfume",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=buyperfume.pk"
+    },
+    {
+      "image_url": "https://www.dubaiperfumesusa.com/wp-content/uploads/2025/12/Armaf-Legacy-For-Women_png.png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.bcXREPfqBUQ3vZfGkedciQHaHa&pid=15.1",
+      "source_url": "https://www.dubaiperfumesusa.com/marca/armaf-perfumes-mayor-miami/page/2/",
+      "title": "Armaf archivos - Página 2 de 15 - Dubai Perfumes USA",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/2; domínio=dubaiperfumesusa.com"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:32:24.569116+00:00",
+  "group_key": "importados|giorgio armani|acqua di gioia intense edp fem",
+  "query": "\"GIORGIO ARMANI ACQUA DI GIOIA INTENSE EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://f.fcdn.app/imgs/5321f1/tienda.soysantander.com.uy/comp/63d2/original/catalogo/FRARADO_3614274091885_2/2000-2000/fragancia-femenina-giorgio-armani-acqua-di-gioia-edp-intense-100-ml.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.pL_WrkHUZKbjPTVUia6PggHaHa&pid=15.1",
+      "source_url": "https://tienda.soysantander.com.uy/catalogo/fragancia-femenina-giorgio-armani-acqua-di-gioia-edp-intense-100-ml_FRARADO_3614274091885",
+      "title": "Fragancia Femenina Giorgio Armani Acqua di Gioia EDP Intense - 100 ml ...",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=tienda.soysantander.com.uy"
+    },
+    {
+      "image_url": "https://kassioperfumaria.vtexassets.com/arquivos/ids/265041-800-auto?v=638820714920000000&width=800&height=auto&aspect=true",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.BtoI965jTrSyjo80ka1M_QHaHa&pid=15.1",
+      "source_url": "https://www.kassioperfumaria.com.br/giorgio-armani-acqua-di-gioia-eau-de-parfum-intense-perfume-feminino-50ml-9924468/p",
+      "title": "Giorgio Armani Acqua Di Gioia EDP Intense - Feminino 50ml - Kassio ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=kassioperfumaria.com.br"
+    },
+    {
+      "image_url": "https://res.cloudinary.com/beleza-na-web/image/upload/w_1500,f_auto,fl_progressive,q_auto:eco,w_1800,c_limit/e_trim/v1/imagens/product/20071190/548e0357-ccb9-4dbc-84c8-cebde50549f4-20071190-giorgio-armani-acq-di-gioia-edp-int-50ml.png",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.7Y5vnOTPwnTahtj_aaQxdQHaHa&pid=15.1",
+      "source_url": "https://www.belezanaweb.com.br/acqua-di-gioia-intense-giorgio-armani-eau-de-parfum-perfume-feminino-50ml/",
+      "title": "Acqua di Gioia Intense Giorgio Armani EDP 50ml | Beleza na Web",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=belezanaweb.com.br"
+    },
+    {
+      "image_url": "https://dmvfarma.vtexassets.com/arquivos/ids/309182/Giorgio-Armani-Acqua-Di-Gioia-Eau-de-Parfum-Intense---Perfume-Feminino-100ml.jpg?v=638980485763400000",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.i2ZQbyvq9lfYP8MdPED6tQHaJ3&pid=15.1",
+      "source_url": "https://www.drogasmil.com.br/giorgio-armani-acqua-di-gioia-eau-de-parfum-intense-perfume-feminino-100ml-1c7r45h970902782/p",
+      "title": "Giorgio Armani Acqua Di Gioia Eau de Parfum Intense - Perfume Feminino ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1333,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=drogasmil.com.br"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:26:10.904156+00:00",
+  "group_key": "arabes|rayhaan|rayhaan obsidian",
+  "query": "\"RAYHAAN RAYHAAN OBSIDIAN\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.perfume-valley.com/cdn/shop/files/Untitleddesign_8_82b9e2d8-9347-4e9b-9f75-92ac51af9ecb.png?v=1772712908&width=1946",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.e4eFsIQzbbWl5N5ZqPGpRgHaHa&pid=15.1",
+      "source_url": "https://www.perfume-valley.com/products/rayhaan-obsidian-by-rayhaan-unisex",
+      "title": "Rayhaan Obsidian by Rayhaan, Eau de Parfum, 100ml (3.4oz), Unisex Frag ...",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfume-valley.com"
+    },
+    {
+      "image_url": "https://dxbperfume.co.uk/cdn/shop/files/rayhaanblack3_2814fa65-9cc5-4c2a-92a4-064191970b50.jpg?v=1762354296&width=2000",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.XLWD_pxogDkkSe_DjmaLfwHaHa&pid=15.1",
+      "source_url": "https://dxbperfume.co.uk/products/rayhaan-obsidian",
+      "title": "Rayhaan Obsidian",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=dxbperfume.co.uk"
+    },
+    {
+      "image_url": "https://perfumepalace.pk/wp-content/uploads/1000502941.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.CiuXs5bOE21fT-rSJFaVDQHaJ9&pid=15.1",
+      "source_url": "https://perfumepalace.pk/product/rayhaan-obsidian-edp-100ml/",
+      "title": "Rayhaan Obsidian EDP 100ML - Rayhaan - Perfume Palace",
+      "provider": "web-ddgs",
+      "width": 1256,
+      "height": 1688,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=perfumepalace.pk"
+    },
+    {
+      "image_url": "https://www.prideperfumes.lk/cdn/shop/files/Obsidian.jpg?v=1763561223",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIF.PFhtzWV5AetXeYvmD824yQ&pid=15.1",
+      "source_url": "https://www.prideperfumes.lk/products/rayhaan-obsidian-perfume-decants-online-sri-lanka-pride-perfumes",
+      "title": "Rayhaan Obsidian 100ml Price in Sri Lanka | Pride Perfumes",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=prideperfumes.lk"
+    }
+  ]
+}

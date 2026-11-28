@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:21:38.162738+00:00",
+  "group_key": "arabes|maison al hambra|glacier flora maison alhambra",
+  "query": "\"MAISON AL HAMBRA GLACIER FLORA MAISON ALHAMBRA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.maisonsbatifrance.fr/images/maison/thumb3/15-wonder-modele-maisons-bati-france.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.s5pKv3Qj_U6cilsfs7wqoAHaEc&pid=15.1",
+      "source_url": "https://www.maisonsbatifrance.fr/modeles-maison/maison-etage.php",
+      "title": "Plans et modèles de maison étage - Maisons Bati-France constructeur ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 615,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=maisonsbatifrance.fr"
+    },
+    {
+      "image_url": "https://www.demeuresdoccitanie.fr/images/maison/modele-maison-charme-3d.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.MYTBtJFysJx8XD4ttiBNlgHaES&pid=15.1",
+      "source_url": "https://lab.cycleture.de/maison-dao-maison-immobilien-berlin/",
+      "title": "Maison Dao | Maison Immobilien Berlin – WMPVD",
+      "provider": "web-ddgs",
+      "width": 2560,
+      "height": 1484,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=lab.cycleture.de"
+    },
+    {
+      "image_url": "https://maisons-moyse.fr/wp-content/uploads/2024/03/constructeur-maison-sur-mesure.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.LWUIvHQi2Oe-8O7rRcKWxAHaFj&pid=15.1",
+      "source_url": "https://maisons-moyse.fr/maison-126m2-4-pieces-orchamps-vennes/",
+      "title": "Votre terrain ou votre future maison - Maison à Orchamps Vennes ...",
+      "provider": "web-ddgs",
+      "width": 1900,
+      "height": 1425,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=maisons-moyse.fr"
+    },
+    {
+      "image_url": "https://www.maisonsdulyonnais.fr/images/maison/09-melodia-modele-contemporain-maisons-bati-france.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.Nd6bTWSM36VoTlbY_lYyKgHaEc&pid=15.1",
+      "source_url": "https://www.maisonsdulyonnais.fr/modeles-maison/maison-individuelle.php?melodia-16",
+      "title": "Maison contemporaine plain-pied Melodia avec plans - Maisons du ...",
+      "provider": "web-ddgs",
+      "width": 2500,
+      "height": 1500,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=maisonsdulyonnais.fr"
+    }
+  ]
+}

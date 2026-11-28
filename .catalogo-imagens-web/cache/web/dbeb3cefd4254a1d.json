@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:17:16.824651+00:00",
+  "group_key": "arabes|lattafa|classic stone unissex lattafa",
+  "query": "\"LATTAFA CLASSIC STONE UNISSEX LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/yf/oj/VI2v694JwzmJ30gh.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.0fXcAsJ38k19wlRQ8vpRkwHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.es/perfume/Lattafa-Perfumes/Classic-Stone-107603.html",
+      "title": "Classic Stone Lattafa Perfumes fragancia - una nuevo fragancia para ...",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 2000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragrantica.es"
+    },
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/695d78b2adf38/15404248212-perfume-arabe-niche-emarati-classic-stone-lattafa-masculino-edp-100ml-2-695d78ca5c764.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.c-IQQSXt6_gUESJOzZSioAHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-niche-emarati-classic-stone-lattafa-masculino-edp-100ml/",
+      "title": "Comprar Perfume Arabe Niche Emarati Classic Stone Lattafa Masculino EDP ...",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=brandcollectionatacado.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/510/510568/produto/353269586/img_20250520_192522-e78u5yly5i.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.GjH-PtVHGofSHDm-F_RQWgHaJH&pid=15.1",
+      "source_url": "https://www.mantonshop.com.br/perfume-lattafa-classic-stone-eau-de-parfum-100ml",
+      "title": "Perfume Lattafa Classic Stone Eau De Parfum 100ml - MANTON SHOP",
+      "provider": "web-ddgs",
+      "width": 2031,
+      "height": 2500,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mantonshop.com.br"
+    },
+    {
+      "image_url": "https://imperian.co.uk/cdn/shop/files/Classic_Stone_Perfume_100ml_EDP_Niche_Emirati_By_Lattafa.png?v=1751905299&width=1346",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.Td2PMf5FNl6pR3nybs148gHaHa&pid=15.1",
+      "source_url": "https://imperian.co.uk/products/classic-stone-perfume-niche-emirati-by-lattafa",
+      "title": "Classic Stone Perfume 100ml EDP Niche Emirati By Lattafa",
+      "provider": "web-ddgs",
+      "width": 1346,
+      "height": 1346,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=imperian.co.uk"
+    }
+  ]
+}

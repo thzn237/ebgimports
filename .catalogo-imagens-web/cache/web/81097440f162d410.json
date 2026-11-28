@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:17:57.399683+00:00",
+  "group_key": "arabes|lattafa|ishq al shuyukh silver lattafa",
+  "query": "\"LATTAFA ISHQ AL SHUYUKH SILVER LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://fragarabic.com/cdn/shop/files/Mayar_Lattafa_Eau_de_Parfum_Para_Mujer_con_su_caja_d5bc1f98-15d7-4474-9899-f6eb5975ecef.webp?v=1766167189&width=2048",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.1XO5l5rBpqVwNrkzd40aJwHaHa&pid=15.1",
+      "source_url": "https://fragarabic.com/collections/lattafa",
+      "title": "Lattafa | Perfumes Árabes Originales | Comprar Online",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 2048,
+      "score": 61,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/4; domínio=fragarabic.com"
+    },
+    {
+      "image_url": "https://www.intenseoud.com/cdn/shop/files/Untitleddesign-2024-04-25T113227.436.png?v=1714062829",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.D4Mt2PzN42T7bw7KRLYSRwHaHa&pid=15.1",
+      "source_url": "https://www.intenseoud.com/blogs/news/lattafa-perfumes-scented-dreams-real-luxury",
+      "title": "Lattafa Perfumes : Scented Dreams, Real Luxury | Intense Oud",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 61,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/4; domínio=intenseoud.com"
+    },
+    {
+      "image_url": "https://i5.walmartimages.com/seo/Lattafa-Perfumes-Yara-Eau-de-Parfum-for-Women-100ml-3-4oz_ae281192-52d2-48d9-a444-d73da8054d5f.73d3f3ed2fcbe8c395688ccd366386cf.jpeg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.gKVG2PCagwCNmfHKcTxXEwHaHa&pid=15.1",
+      "source_url": "https://www.ubuy.com.ph/product/JLQB3SR0Q-yara-by-lattafa-3-4-oz-eau-de-perfume-spray-for-women",
+      "title": "Lattafa Perfumes Yara Eau de Parfum for Women 100ml Philippines | Ubuy",
+      "provider": "web-ddgs",
+      "width": 2577,
+      "height": 2577,
+      "score": 61,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/4; domínio=ubuy.com.ph"
+    },
+    {
+      "image_url": "http://allarabic.in/cdn/shop/articles/allarabic-perfumes-6571ad3b4f053.webp?v=1716542129",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.1Du1zeXmbiWTHSTHwE4ARQHaFa&pid=15.1",
+      "source_url": "https://allarabic.in/blogs/news/top-10-lattafa-fragrances-crafted-for-her",
+      "title": "Top 10 Lattafa Fragrances Crafted For Her | All Arabic",
+      "provider": "web-ddgs",
+      "width": 1920,
+      "height": 1403,
+      "score": 61,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/4; domínio=allarabic.in"
+    }
+  ]
+}

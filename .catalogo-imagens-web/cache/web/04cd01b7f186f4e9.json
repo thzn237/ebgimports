@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:35:30.963999+00:00",
+  "group_key": "importados|jean paul gaultier|scandal intense edp fem",
+  "query": "\"JEAN PAUL GAULTIER SCANDAL INTENSE EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://resource.megaeletronicos.com/uploads/Product/new/1/5/0/0/1/9/150019/1753901000_1753901000.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.SrB_vnD77Q8i9-tvvarMfQHaHa&pid=15.1",
+      "source_url": "https://www.megaeletronicos.com/producto/1500196/perfume-feminino-jean-paul-gaultier-scandal-intense-edp-80-ml",
+      "title": "Perfume Feminino Jean Paul Gaultier Scandal Intense - Mega...",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=megaeletronicos.com"
+    },
+    {
+      "image_url": "https://cdn.dooca.store/3359/products/t5h7ansxvnodqb0supkhbz2hc131xiaddwcc.jpg?v=1775072032&webp=0",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.hQWTmoxC-wZhkuSMFpljZwHaHa&pid=15.1",
+      "source_url": "https://www.lapartier.com.br/kit-perfume-feminino-scandal-intense-de-jean-paul-gaultier-edp-80ml-body-lotion-75ml",
+      "title": "Kit Perfume Feminino Scandal Intense de Jean Paul Gaultier EDP 80ml ...",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=lapartier.com.br"
+    },
+    {
+      "image_url": "https://amobeleza.vtexassets.com/arquivos/ids/333222-800-auto?v=639111685572970000&width=800&height=auto&aspect=true",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.L0QNFlgRG8NzvzURqnbrlAHaHa&pid=15.1",
+      "source_url": "https://www.amobeleza.com.br/perfume-jean-paul-gaultier-scandal-intense-feminino-eau-de-parfum-80ml/p",
+      "title": "Perfume Jean Paul Gaultier Scandal Intense 80ml | Amobeleza",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=amobeleza.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/sg-11134201-7rdwr-mdkskjt741k4f2",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP._ze10UwhxQR4R3gP9zkVwQHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Scandal-Intense-Jean-Paul-Gaultier-Edp-Feminino-80ml-i.1111499488.22594325671",
+      "title": "Perfume Scandal Intense Jean Paul Gaultier Edp Feminino 80ml | Shopee ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=shopee.com.br"
+    }
+  ]
+}

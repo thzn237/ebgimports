@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:19:02.441863+00:00",
+  "group_key": "arabes|lattafa|lattafa opulent milano pre venda",
+  "query": "\"LATTAFA LATTAFA OPULENT MILANO PRE-VENDA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/kr/t3/xQZry2i5cizVyovJ.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.EvRR5o5yBVw1Wn4sMOUxzQHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Lattafa-Perfumes/Opulent-Oud-66012.html",
+      "title": "Opulent Oud Lattafa Perfumes perfume - a fragrância Compartilhável 2018",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1600,
+      "score": 69,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/4; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/rr/vp/Xi4SUBG79h7bDD5b.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.JUX8B2WyL8DG4MVCTric7QHaFj&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Lattafa-Perfumes/Opulent-Red-75180.html",
+      "title": "Opulent Red Lattafa Perfumes perfume - a fragrância Compartilhável 2022",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1125,
+      "score": 69,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/4; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://amiraaromas.com/cdn/shop/files/511973B8-E753-4B3D-89BC-C180AE2A2379.jpg?v=1776887431&width=1445",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.RIiz-CyTcMgsWZmU5eePqQHaEK&pid=15.1",
+      "source_url": "https://amiraaromas.com/products/opulent-collection-25ml-lattafa-eau-de-parfum-4x25ml-copia",
+      "title": "Opulent Collection 25mL | Lattafa Eau de Parfum 4x25mL – Amira Aromas",
+      "provider": "web-ddgs",
+      "width": 1178,
+      "height": 663,
+      "score": 61,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/4; domínio=amiraaromas.com"
+    },
+    {
+      "image_url": "https://www.neyiessence.com/cdn/shop/files/OPULENT-COLLECTION-4X25ML2-_2.png?v=1771460729&width=1946",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.Dcdj09BdXMc1LQJF9TBFLQHaHa&pid=15.1",
+      "source_url": "https://www.neyiessence.com/products/lattafa-pack-opulent-collection-4x25ml-neyi-essence",
+      "title": "Lattafa – Pack Opulent Collection 4x25ml Eau de Parfum – Neyi Essence",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 61,
+      "token_coverage": 0.25,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=1/4; domínio=neyiessence.com"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:49:56.654025+00:00",
+  "group_key": "arabes|armaf|odyssey mandarin sky masculino armaf",
+  "query": "\"ARMAF ODYSSEY MANDARIN SKY MASCULINO ARMAF\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://down-my.img.susercontent.com/file/my-11134207-7r98u-loo41b8thuim99",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.upL6iEYf6m9PmbS5OUu3UQHaHa&pid=15.1",
+      "source_url": "https://shopee.com.my/Malaysia-Stamp-Sepang-F1-Circult-i.76486232.20186625580",
+      "title": "Malaysia Stamp - Sepang F1 Circult | Shopee Malaysia",
+      "provider": "web-ddgs",
+      "width": 640,
+      "height": 640,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=shopee.com.my"
+    },
+    {
+      "image_url": "https://down-my.img.susercontent.com/file/b9d6abc5e758320f56b134b6c13a06e7",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.udarxedYMg9WsTS2wToG5wHaHa&pid=15.1",
+      "source_url": "https://shopee.com.my/-STAMP-Limited-Presentation-Pack-Malaysia-Formula-1-F1-Circuit-Grand-Prix-Sepang-KL-MNH-SET-(ST1)-i.305772559.7462796069",
+      "title": "[STAMP] Limited Presentation Pack Malaysia Formula 1 F1 Circuit Grand ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=shopee.com.my"
+    },
+    {
+      "image_url": "https://media.karousell.com/media/photos/products/2023/9/8/malaysia_formula_1_grand_prix__1694171045_8ffe58d9.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.ekIc2PSEvvMvTpL8Hf4L7AHaFj&pid=15.1",
+      "source_url": "https://www.carousell.com.my/p/malaysia-formula-1-grand-prix-sepang-1999-history-album-1253626896/",
+      "title": "Malaysia Formula 1 Grand Prix Sepang 1999 History Album, Hobbies & Toys ...",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 810,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=carousell.com.my"
+    },
+    {
+      "image_url": "https://media.karousell.com/media/photos/products/2025/1/9/limited_edition_f1_history_roy_1736388751_c8a96981.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.0Idc5gNWw5kMjxSvQ26-PwHaJ4&pid=15.1",
+      "source_url": "https://www.carousell.com.my/p/limited-edition-f1-history-royal-selangor-sepang-commemorative-set-1346313989/",
+      "title": "Limited Edition F1 History: Royal Selangor Sepang Commemorative Set ...",
+      "provider": "web-ddgs",
+      "width": 810,
+      "height": 1080,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=carousell.com.my"
+    },
+    {
+      "image_url": "https://down-my.img.susercontent.com/file/5caadab52849cfde76cb8e9701189772",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.XKratShJz952y46XARiXcgHaHa&pid=15.1",
+      "source_url": "https://shopee.com.my/MALAYSIA-~-1999-sepang-circuit-(5-pcs)-i.299674201.13426227847",
+      "title": "MALAYSIA ~ 1999 sepang circuit (5 pcs) | Shopee Malaysia",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/3; domínio=shopee.com.my"
+    }
+  ]
+}

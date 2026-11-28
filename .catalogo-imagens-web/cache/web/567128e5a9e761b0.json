@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:31:51.637416+00:00",
+  "group_key": "importados|gabriela sabatini|gabriela sabatini edt fem",
+  "query": "\"GABRIELA SABATINI GABRIELA SABATINI EDT FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://i.pinimg.com/originals/db/81/86/db8186ee2a58a90dba08a52ab3e94ea0.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.z3zBAE_5N01KEBO0ndH_0wHaLH&pid=15.1",
+      "source_url": "https://aggieswimclub.org/spanish-slang-words-for-marijuana/",
+      "title": "Spanish Slang Words For Marijuana – XFEFY",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1800,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/1; domínio=aggieswimclub.org"
+    },
+    {
+      "image_url": "https://www.speakinglatino.com/wp-content/uploads/2016/02/Mexican-Spanish-Slang-Expressions-.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.MyTfhYAJOw1BXTNM9EE1uAHaIZ&pid=15.1",
+      "source_url": "https://guest.pb3drender.com/mexican-slang-for-marijuana-narco-cultura-mexico-s-drug-slang-enters-dictionary/",
+      "title": "Mexican Slang For Marijuana – ‘Narco-cultura’: Mexico’s drug slang ...",
+      "provider": "web-ddgs",
+      "width": 700,
+      "height": 794,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/1; domínio=guest.pb3drender.com"
+    },
+    {
+      "image_url": "https://www.tellmeinspanish.com/wp-content/uploads/2022/10/Common-Mexican-Slang-Words-Cheat-Sheet-1024x928.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.q12gHXSCPze7XaAxMPWpCQHaGt&pid=15.1",
+      "source_url": "https://stream.monsieurjo.com/spanish-slang-for-friends-60-mexican-slang-words-to-improve-your-spanish/",
+      "title": "Spanish Slang For Friends – 60 Mexican Slang Words to Improve Your ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 928,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/1; domínio=stream.monsieurjo.com"
+    },
+    {
+      "image_url": "https://www.speaklikeamexican.com.mx/wp-content/uploads/mexican-slangs-understanding-the-most-common-1024x576.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP._p8fNUQiyuw-fgg1SP7sVwHaEK&pid=15.1",
+      "source_url": "https://www.speaklikeamexican.com.mx/mexican-slangs/",
+      "title": "Mexican Slangs: The Guide For Understanding",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 576,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/1; domínio=speaklikeamexican.com.mx"
+    }
+  ]
+}

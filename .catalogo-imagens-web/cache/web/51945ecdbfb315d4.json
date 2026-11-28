@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:40:54.119929+00:00",
+  "group_key": "importados|valentino|uomo green edt masc validade ate 11 2027",
+  "query": "\"VALENTINO UOMO GREEN EDT MASC (VALIDADE ATÉ 11/2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://f.fcdn.app/imgs/baaee6/universobinario.com/ubinuy/cecf/original/catalogo/3614274024784-001_1/1920-1200/perfume-valentino-green-stravaganza-uomo-edt-50-ml-caballero-001.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.tUiOcMN8EFGgriqSIPol8AHaHa&pid=15.1",
+      "source_url": "https://universobinario.com/catalogo/perfume-valentino-green-stravaganza-uomo-edt-50-ml-caballero_3614274024784_001",
+      "title": "Perfume Valentino Green Stravaganza Uomo Edt 50 Ml CABALLERO — Universo ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 68,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=universobinario.com"
+    },
+    {
+      "image_url": "https://www.lookfantastic.ie/images?url=https://static.thcdn.com/productimg/original/15384219-8765172445165677.jpg&format=webp&auto=avif&width=985&height=985&fit=cover",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.QZtTp97neZa_EZmhoJLULgHaHa&pid=15.1",
+      "source_url": "https://www.lookfantastic.ie/p/valentino-uomo-green-eau-de-toilette-50ml-gift-set/15384219/",
+      "title": "Valentino UOMO Green Eau De Toilette 50ml Gift Set | LOOKFANTASTIC",
+      "provider": "web-ddgs",
+      "width": 985,
+      "height": 985,
+      "score": 68,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=lookfantastic.ie"
+    },
+    {
+      "image_url": "https://media-photos.depop.com/b1/270461443/2634311683_42ff6bea4bb34e2587dabd866b27f8ef/P0.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.BRYUi8IyoWHXYmZEk1PJqgHaHa&pid=15.1",
+      "source_url": "https://www.depop.com/products/rullicos-valentino-uomo-green-stravaganza-brand/",
+      "title": "Valentino Uomo green stravaganza brand new with box... | Depop",
+      "provider": "web-ddgs",
+      "width": 1280,
+      "height": 1280,
+      "score": 68,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=depop.com"
+    },
+    {
+      "image_url": "https://elsolperfumado.com/wp-content/uploads/2025/03/Valentino-Uomo-Green-Stravaganza-100ml-EDP-Mujer.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.WkFmothOlb1bO_UNZfzwLQHaHa&pid=15.1",
+      "source_url": "https://elsolperfumado.com/producto/perfume-valentino-uomo-born-in-roma-green-stravaganza-100-ml-eau-de-parfum-mujer/",
+      "title": "Valentino Uomo Green Stravaganza-100ml-EDP-Mujer",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 68,
+      "token_coverage": 0.4,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/5; domínio=elsolperfumado.com"
+    }
+  ]
+}

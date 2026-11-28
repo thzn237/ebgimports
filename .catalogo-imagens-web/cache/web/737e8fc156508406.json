@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:37:32.590830+00:00",
+  "group_key": "importados|moschino|toy boy edp masc",
+  "query": "\"MOSCHINO TOY BOY EDP MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://kassioperfumaria.vtexassets.com/arquivos/ids/253602/Moschino-20Toy-20Boy-20Eau-20de-20Parfum-20--20Perfume-20Masculino-2030ml-20-3-.jpg.jpg?v=638634880599270000",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.HXEUTZG3zj4IlYIlb-j-rwHaHa&pid=15.1",
+      "source_url": "https://www.kassioperfumaria.com.br/moschino-toy-boy-eau-de-parfum-perfume-masculino-9922815/p",
+      "title": "Moschino Toy Boy Edp - Perfume Masculino - Kassio Perfumaria",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=kassioperfumaria.com.br"
+    },
+    {
+      "image_url": "https://panvelprd.vteximg.com.br/arquivos/ids/306468",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.zf8XAuvxmxqfZsJ0UonRDAHaHa&pid=15.1",
+      "source_url": "https://www.panvel.com/panvel/kit-moschino-toy-boy-edp-perfume-masculino-100ml-body-gel-travel-spray/p-10053841",
+      "title": "Kit Moschino Toy Boy Edp Perfume Masculino 100ml + Body Gel + Travel ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=panvel.com"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2380/2380440/produto/168585102/034ceef7f7.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.BlqCo4QfOwK2DDod31GxEgHaHa&pid=15.1",
+      "source_url": "https://www.kaory.com.br/miniatura-moschino-toy-boy-masculino-eau-de-parfum-5ml-original",
+      "title": "Miniatura Moschino Toy Boy Masculino Eau De Parfum - 5ml - Original ...",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1600,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=kaory.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_607308-MLU70100713729_062023-O.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP._oc8_IXHAKAYZexoSGZ42AHaGS&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/conjunto-moschino-toy-boy-34-oncas-edp-150-ml-sg-10-ml-edp-masculino/p/MLB24093829",
+      "title": "Conjunto Moschino Toy Boy 3,4 onças Edp + 150 ml Sg + 10 ml Edp ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 425,
+      "score": 93,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=mercadolivre.com.br"
+    }
+  ]
+}

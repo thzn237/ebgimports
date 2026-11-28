@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:40:24.347723+00:00",
+  "group_key": "importados|shakira|shakira edt fem",
+  "query": "\"SHAKIRA SHAKIRA EDT FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.rollingstone.com/wp-content/uploads/2024/07/Shakira-1.jpg?w=1581&h=1054&crop=1",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.tQgamHz2ZsZSnKKxL_yQ2wHaE8&pid=15.1",
+      "source_url": "https://www.rollingstone.com/music/music-news/shakira-halftime-performance-copa-america-final-1235060161/",
+      "title": "Shakira Performs Copa América Final Halftime: Watch",
+      "provider": "web-ddgs",
+      "width": 1581,
+      "height": 1054,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/1; domínio=rollingstone.com"
+    },
+    {
+      "image_url": "https://images.thebrag.com/cdn-cgi/image/fit=crop,width=900,height=506/https://images-r2.thebrag.com/rs/uploads/2025/02/grammys-shakira-performance.jpg?resize=900,600&w=450",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.yzR0nNjMoFGD2Kp1o-E9QgHaEK&pid=15.1",
+      "source_url": "https://au.rollingstone.com/music/music-news/shakira-2025-grammys-performance-71636/",
+      "title": "Shakira Delivers First Grammys Performance in 18 Years",
+      "provider": "web-ddgs",
+      "width": 900,
+      "height": 506,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/1; domínio=au.rollingstone.com"
+    },
+    {
+      "image_url": "https://media.glamour.mx/photos/67aced999f65099979716f8f/master/w_1600,c_limit/Shakira%20(6).png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.KZcQsj53C0Ux0qj2AHox-QHaLH&pid=15.1",
+      "source_url": "https://www.glamour.mx/articulos/concierto-shakira-2025-los-outfits-que-uso",
+      "title": "Concierto Shakira 2025: Los 13 outfits de la cantante en el primer ...",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 2400,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/1; domínio=glamour.mx"
+    },
+    {
+      "image_url": "https://www.rollingstone.com/wp-content/uploads/2024/02/shakira-tracklist.jpg?crop=0px,35px,1798px,1014px&resize=1600,900",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.scTBrbJJOt8JxNGmXRrMJQHaEK&pid=15.1",
+      "source_url": "https://www.rollingstone.com/music/music-album-reviews/shakira-las-mujeres-ya-no-lloran-review-1234992723/",
+      "title": "Shakira's '‘Las Mujeres Ya No Lloran’ Review",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 900,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/1; domínio=rollingstone.com"
+    }
+  ]
+}

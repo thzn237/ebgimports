@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:32:05.157996+00:00",
+  "group_key": "importados|giorgio armani|acqua di gio intense edp masc",
+  "query": "\"GIORGIO ARMANI ACQUA DI GIO INTENSE EDP MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.samparfums.es/60474-thickbox_default/giorgio-armani-acqua-di-gio-homme-eau-de-parfum-intense-masculino.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.XEWvlISvpiX5-IZI3F97sgHaJk&pid=15.1",
+      "source_url": "https://www.samparfums.es/pt/perfumes-homens/giorgio-armani-acqua-di-gio-homme-eau-de-parfum-intense-masculino-857882.html",
+      "title": "Perfume Giorgio Armani Acqua di Gio Homme Intense: frescura marinha ...",
+      "provider": "web-ddgs",
+      "width": 1100,
+      "height": 1422,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/5; domínio=samparfums.es"
+    },
+    {
+      "image_url": "https://fragsperfumes.cr/cdn/shop/files/Acqua_di_Gio_EDP_Intense.webp?v=1779763306&width=1946",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.v3qWH9ZY-JRYE_R29z8eUwHaHa&pid=15.1",
+      "source_url": "https://fragsperfumes.cr/products/acqua-di-gio-eau-de-parfum-intense-giorgio-armani",
+      "title": "Acqua di Giò Eau de Parfum Intense Giorgio Armani | Frags Perfumes CR",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 94,
+      "token_coverage": 0.8,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/5; domínio=fragsperfumes.cr"
+    },
+    {
+      "image_url": "https://www.giorgioarmanibeauty-usa.com/dw/image/v2/AANG_PRD/on/demandware.static/-/Sites-armani-us-Library/default/dwdeb3d5ae/images/pdp/ww-00846-arm/ww-00846-arm-adg-parfum-comparison-visual.jpg?sw=850&sh=850&sm=cut&q=85",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.VbnLZ3mdPxH9J2IYIeLF4wHaHa&pid=15.1",
+      "source_url": "https://www.giorgioarmanibeauty-usa.com/fragrances/mens-cologne/acqua-di-gio/acqua-di-gio-eau-de-parfum-intense/ww-01056-arm.html",
+      "title": "Acqua Di Giò Eau de Parfum Intense Cologne - Armani Beauty",
+      "provider": "web-ddgs",
+      "width": 850,
+      "height": 850,
+      "score": 86,
+      "token_coverage": 0.8,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/5; domínio=giorgioarmanibeauty-usa.com"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1198628/promoo_kit_acqua_di_gio_edp_masc_perfume_100ml_1_20251208135348_9dda0697570f.jpeg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.F3uBXInWo9lEaHEfD7wE6wHaHa&pid=15.1",
+      "source_url": "https://www.perfumarweb.com.br/promocao/promocao-kit-acqua-di-gio-edp-masc-perfume-100ml-miniatura-15-ml-obs-envio-em-ate-5-dias-uteis",
+      "title": "Kit Acqua Di Gio EDP Masculino Giorgio Armani 100ml + Miniatura 15ml ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 86,
+      "token_coverage": 0.8,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/5; domínio=perfumarweb.com.br"
+    }
+  ]
+}

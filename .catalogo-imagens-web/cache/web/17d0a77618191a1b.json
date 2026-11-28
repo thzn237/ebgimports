@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:33:00.106895+00:00",
+  "group_key": "importados|giorgio armani|si edp fem",
+  "query": "\"GIORGIO ARMANI SI EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://photos.enjoei.com.br/frasco-vazio-e-caixa-do-si-de-giorgio-armani-100ml-140802308/828xN/czM6Ly9waG90b3MuZW5qb2VpLmNvbS5ici9wcm9kdWN0cy8xMTY5MzE3MS83ZTE0NjMzYWYxMTc3ODM1YjZjYzEzOWVlNTFkNDA0ZC5qcGc",
+      "thumbnail_url": "https://ts3.explicit.bing.net/th?id=OIP.NsgR5yFOcct7wVERDNu2VgHaJ4&pid=15.1",
+      "source_url": "https://www.enjoei.com.br/p/frasco-vazio-e-caixa-do-si-de-giorgio-armani-100ml-140802308",
+      "title": "Frasco Vazio e Caixa do Si de Giorgio Armani 100ml | Perfume Feminino ...",
+      "provider": "web-ddgs",
+      "width": 828,
+      "height": 1104,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=enjoei.com.br"
+    },
+    {
+      "image_url": "https://farmaciasaorafael.vtexassets.com/arquivos/ids/161208/armani-SI-100-ml.png?v=638556357791030000",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.RTjqU3Sm_EMy5rWZF6vNfAHaHa&pid=15.1",
+      "source_url": "https://www.farmasaorafael.com.br/perfume-feminino-giorgio-armani-si-edp---100ml/p",
+      "title": "Perfume feminino Giorgio Armani Si EDP - 100ML - São Rafael Farmácias",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=farmasaorafael.com.br"
+    },
+    {
+      "image_url": "https://soylola.com/48887-thickbox_default/edp-armani-si-fem-x-50-cc.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.kDnqK59FjRZRzcKMf4kN7QHaJk&pid=15.1",
+      "source_url": "https://soylola.com/perfumes/36892-edp-armani-si-fem-x-50-cc-3605521816580.html",
+      "title": "FRAGANCIAS SELECTIVAS GIORGIO ARMANI SI FEM EDP 50 CC",
+      "provider": "web-ddgs",
+      "width": 1100,
+      "height": 1422,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=soylola.com"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1255763/giorgio_armani_si_edp_intense_feminino_recarregavel_100ml_6445_2_1e9586fe92765be3529fd18c65cffa9b.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.HpWG_pJ2W-NSn9GMZc_6mwHaHa&pid=15.1",
+      "source_url": "https://www.aumaperfumaria.com.br/perfumes/perfumes-femininos/giorgio-armani-si-edp-intense-feminino-recarregavel-100ml",
+      "title": "Giorgio Armani - Si Eau de Parfum Intense Feminino - Auma Perfumaria I ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=aumaperfumaria.com.br"
+    }
+  ]
+}

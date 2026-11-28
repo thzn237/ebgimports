@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:17:41.144899+00:00",
+  "group_key": "arabes|lattafa|fakhar gold lattafa unissex",
+  "query": "\"LATTAFA FAKHAR GOLD LATTAFA UNISSEX\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_752397-MLA78002739632_082024-O.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.9ndNsqTlSCB2KLYCHhOYlAHaJ4&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-lattafa-fakhar-gold-extrait-edp-100ml-unissex/p/MLB32488004",
+      "title": "Perfume Lattafa Fakhar Gold Extrait EDP 100ml Unissex | MercadoLivre",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_693964-MLU74974702008_032024-P.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.IuqYJ2BMRwpvwcgLhEX6mAHaHa&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-lattafa-fakhar-gold-extrait-edp-100ml-unissex/p/MLB32488004",
+      "title": "Perfume Lattafa Fakhar Gold Extrait EDP 100ml Unissex | MercadoLivre",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/cn-11134207-820l4-mgbpbxf98b9l4e",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.JtnSTmq2zzLEcMDJPQwfxAHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Lattafa-Fakhar-Gold-Unissex-100ml-Eau-de-Parfum-Original-Com-Selo-i.1351300395.53600212246",
+      "title": "Perfume Lattafa Fakhar Gold Unissex 100ml Eau de Parfum Original Com ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m6zstfwebzg069",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.iqtU8UjBhevAnUtpACpjxAHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Lattafa-Fakhar-Gold-100ml-(Perfume-Árabe-Unissex-Original)-i.734835903.26178528475",
+      "title": "Lattafa Fakhar Gold 100ml (Perfume Árabe Unissex Original) | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=shopee.com.br"
+    }
+  ]
+}

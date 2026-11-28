@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:30:07.852874+00:00",
+  "group_key": "importados|carolina herrera|212 nyc edt masc",
+  "query": "\"CAROLINA HERRERA 212 NYC EDT MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://m.media-amazon.com/images/I/617i+SHm6-L._AC_SL1200_.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.2bkaE3ukXzbkI2oaiXLDPQHaId&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Perfume-Masculino-Carolina-Herrera-Toilette/dp/B08D7R97PV",
+      "title": "Perfume Masculino Carolina Herrera 212 NYC Men Eau de Toilette 200ml ...",
+      "provider": "web-ddgs",
+      "width": 962,
+      "height": 1098,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://static.netshoes.com.br/produtos/carolina-herrera-perfume-masculino-212-nyc-men-edt-200ml/60/L73-0029-460/L73-0029-460_zoom1.jpg?ts=1616165074",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.S1k7tWDPOE2n3UjV3aa3YQHaHa&pid=15.1",
+      "source_url": "https://www.netshoes.com.br/p/carolina-herrera-perfume-masculino-212-nyc-men-edt-200ml-incolor-L73-0029-460",
+      "title": "Carolina Herrera Perfume Masculino 212 NYC Men EDT 200ml - Incolor ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=netshoes.com.br"
+    },
+    {
+      "image_url": "https://puntotienda.com.py/wp-content/uploads/2023/02/4075929_1_1.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.INk7HkIcLLAWlbxJt-2qegHaHa&pid=15.1",
+      "source_url": "https://puntotienda.com.py/comprar/kit-carolina-herrera-nyc-masc-100ml/",
+      "title": "KIT CAROLINA HERRERA 212 NYC MASC 100ML 2PZS (CAJA ROJA) - Punto Tienda",
+      "provider": "web-ddgs",
+      "width": 616,
+      "height": 616,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=puntotienda.com.py"
+    },
+    {
+      "image_url": "https://cdn.dooca.store/3359/products/01lxvbxj8trc7lximz4yuvmkq4mpb5l9urpr.png?v=1684940754&webp=0",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.16bBSC9mtPGsWS_Zv10T7wHaHa&pid=15.1",
+      "source_url": "https://www.lapartier.com.br/perfume-masculino-212-nyc-men-carolina-herrera-edt-100-ml-after-shave-100ml",
+      "title": "Perfume Masculino 212 Nyc Men Carolina Herrera Edt 100 Ml + After Shave ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=lapartier.com.br"
+    }
+  ]
+}

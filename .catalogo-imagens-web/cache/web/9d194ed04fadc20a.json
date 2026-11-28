@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:31:49.109185+00:00",
+  "group_key": "importados|dolce and gabbana|the one edp masc",
+  "query": "\"DOLCE & GABBANA THE ONE EDP MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://caperfumes.com.py/images/products/large_2f192ef2f93bd0b6f637e00c1629b800.jpeg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.LW_x5of9mNwRTFmLXcM6mgHaHa&pid=15.1",
+      "source_url": "https://www.caperfumes.com.py/producto/dolce-and-gabbana-the-one-edt-masculino-100-ml",
+      "title": "Dolce Gabbana The One Edt Masculino",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=caperfumes.com.py"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/65c66f2fe663cd0989e4eb54b2c8cf1a",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.ZcZvL-ZjzQmJ5OtUssjPGgHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/perfume-dolce-gabbana-the-one-edt-masculino-100ml-selo-Adipec-i.404868449.3042176533",
+      "title": "perfume dolce gabbana the one edt masculino 100ml selo Adipec | Shopee ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://product-data.raiadrogasil.io/images/18959917.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.YFbQ6pTWk36ai8pMKN8UngHaHa&pid=15.1",
+      "source_url": "https://www.drogasil.com.br/perfume-masculino-the-one-dolce-gabbana-eau-de-toilette-spray-50-ml-1457631.html",
+      "title": "Perfume Masculino The One Dolce & Gabbana Eau de Toilette Spray 50 Ml ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=drogasil.com.br"
+    },
+    {
+      "image_url": "https://tfcff1.vtexassets.com/arquivos/ids/156033/15711_Embalagem.jpg?v=637696377015070000",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.Pmuoz2yo-Q4vTWJsbfHmbgHaHa&pid=15.1",
+      "source_url": "https://www.idelioui.com.br/15711-perfume-eau-de-toilette-masculino-dolce---gabbana-the-one-100-ml/p",
+      "title": "Perfume Dolce & Gabbana The One Masculino Eau De Toilette 100 Ml ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=idelioui.com.br"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T02:12:15.362641+00:00",
+  "group_key": "arabes|al wataniah|tester watani pink alwataniah",
+  "query": "\"AL WATANIAH TESTER WATANI PINK ALWATANIAH\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume-thumbs/375x500.126405.2x.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.bEp775nQ0AiSzx8y_4di2AHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.es/perfume/Al-Wataniah/Watani-Pink-126405.html",
+      "title": "Watani Pink Al Wataniah fragancia - una nuevo fragancia para Mujeres 2025",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=fragrantica.es"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/secundar/o.146998.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.jOZgXhw0ov1WE7RpgOEFOAHaJk&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Al-Wataniah/Watani-Pink-126405.html",
+      "title": "Watani Pink Al Wataniah perfume - a novo fragrância Feminino 2025",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 1034,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/secundar/o.146997.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.5ADoRaNt9XA9aWncbu1vWgHaI4&pid=15.1",
+      "source_url": "https://www.fragrantica.es/perfume/Al-Wataniah/Watani-Pink-126405.html",
+      "title": "Watani Pink Al Wataniah fragancia - una nuevo fragancia para Mujeres 2025",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 960,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=fragrantica.es"
+    },
+    {
+      "image_url": "https://brandss.com.py/index/wp-content/uploads/2026/02/WATANI-1.png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.eqzzH1chGmiJTjmeKYSzhQHaHa&pid=15.1",
+      "source_url": "https://brandss.com.py/index/producto/perfume-femenino-al-wataniah-watani-pink-edp-100ml/",
+      "title": "PERFUME FEMENINO AL WATANIAH WATANI PINK EDP 100ML – Brands",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=brandss.com.py"
+    },
+    {
+      "image_url": "https://e-perfume.ro/poze/t/50/al-wataniah-wataniah-pink-apa-de-parfum-femei-100ml-50573.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.EqSt7yyfCI1-_BVtTuC4XQHaHa&pid=15.1",
+      "source_url": "https://e-perfume.ro/preturi/al-wataniah-wataniah-pink-apa-de-parfum-femei-100ml/",
+      "title": "Al Wataniah Wataniah Pink, Apă de parfum, Femei, 100ml - 1971 produse",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=e-perfume.ro"
+    }
+  ]
+}

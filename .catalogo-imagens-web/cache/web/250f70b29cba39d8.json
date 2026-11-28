@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:28:20.559993+00:00",
+  "group_key": "importados|banderas|icon supreme edp masc",
+  "query": "\"BANDERAS ICON SUPREME EDP MASC\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22BANDERAS+ICON+SUPREME+EDP+MASC%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:40:03.554644+00:00",
+  "group_key": "importados|ralph lauren|polo blue edt masc validade ate 10 2027",
+  "query": "\"RALPH LAUREN POLO BLUE EDT MASC (VALIDADE ATÉ 10/2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_653711-MLA87344483709_072025-O.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.StbSTJ9nOqLFwkQbpdKWrwHaNJ&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-masculino-eau-de-toilette-ralph-lauren-polo-blue-125-ml/p/MLB6093095",
+      "title": "Perfume Masculino Eau de Toilette Ralph Lauren Polo Blue 125 ml ...",
+      "provider": "web-ddgs",
+      "width": 563,
+      "height": 1000,
+      "score": 85,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_753204-MLA82635225830_032025-O.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.aqcmzbrBynTfXoahC6mdgAHaJ4&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-masculino-eau-de-toilette-ralph-lauren-polo-blue-125-ml/p/MLB6093095",
+      "title": "Perfume Masculino Eau de Toilette Ralph Lauren Polo Blue 125 ml ...",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 85,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/09b029f3-d0f4-49b4-9e89-e0f1851bbbaa.__CR0,0,1464,600_PT0_SX1464_V1___.png",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.OLQATf9lrjzDB9mr_uyY9QHaDC&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Ralph-Lauren-Polo-Perfume-Masculino/dp/B0863GLLFD",
+      "title": "Ralph Lauren, Perfume Masculino, Polo Blue, Eau de Toilette, 200 ml ...",
+      "provider": "web-ddgs",
+      "width": 1464,
+      "height": 600,
+      "score": 85,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://a-static.mlcdn.com.br/undefinedxundefined/kit-ralph-lauren-polo-blue-perfume-masc-edt-125ml-mini-40ml/amobeleza/3800/23f5ac53fcdfe68b1acb13549a7d7d19.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.olQRhZd3o_EkcqnaoGrTQgHaHa&pid=15.1",
+      "source_url": "https://www.magazineluiza.com.br/kit-ralph-lauren-polo-blue-perfume-masc-edt-125ml-mini-40ml/p/jeg41gk9gg/pf/pfkp/",
+      "title": "Kit Ralph Lauren Polo Blue Perfume Masc Edt 125ml+Mini 40ml - Kit de ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 77,
+      "token_coverage": 0.6,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/5; domínio=magazineluiza.com.br"
+    }
+  ]
+}

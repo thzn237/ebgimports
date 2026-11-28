@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T02:12:03.550673+00:00",
+  "group_key": "arabes|al wataniah|shagaf al ward feminino al wataniah",
+  "query": "\"AL WATANIAH SHAGAF AL WARD FEMININO AL WATANIAH\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2811/2811466/produto/344290348/captura-de-tela-2025-03-25--s-23-37-35-nps17takjg.png",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.YU0zOv37bT_9XRhsEaWf_QHaHc&pid=15.1",
+      "source_url": "https://www.lnimportsperfumes.com.br/perfume-arabe-feminino-al-wataniah-shagaf-al-ward-eau-de-parfum-100ml",
+      "title": "Perfume Árabe Feminino Al Wataniah Shagaf Al Ward Eau De Parfum 100ml ...",
+      "provider": "web-ddgs",
+      "width": 924,
+      "height": 928,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=lnimportsperfumes.com.br"
+    },
+    {
+      "image_url": "https://cdn.dooca.store/181275/products/frasco-al-wataniah-shagaf-al-ward-100ml-edp-perfume-feminino-floral-ambar-perfumes.jpg?v=1771330347",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.rYXHDbu3Qs1wLKbOOozsAgHaHa&pid=15.1",
+      "source_url": "https://www.ambarperfumes.com.br/produtos-shagaf-al-ward-100ml-edp-feminino",
+      "title": "Shagaf Al Ward Al Wataniah EDP 100ml | Fixação que Surpreende | Ambar ...",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=ambarperfumes.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-81ztc-mkiqqsyw6tqb70",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.E1O842_JwLWjkrbiBQqZsgHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Shagaf-Al-ward-Al-Wataniah-100ml-i.1075970315.58204953659",
+      "title": "Perfume Shagaf Al ward Al Wataniah 100ml | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-81ztc-mjqwuxyfy1ohac",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.Yoc5d6_b8KI3PWOAU-tZWwHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Al-Wataniah-Shagaf-Al-Ward-Eau-de-Parfum-Feminino-100ML-i.1570705125.23599309995",
+      "title": "Perfume Al Wataniah Shagaf Al Ward Eau de Parfum Feminino 100ML ...",
+      "provider": "web-ddgs",
+      "width": 806,
+      "height": 806,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-ls1nuty7yfwt90",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.8W-8zhvGVu7yZ_Tx3eD9lwHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-árabe-Shagaf-Al-Ward-Al-Wataniah-Feminino-Eau-de-Parfum-100ml-i.846778002.23292854622",
+      "title": "Perfume árabe Shagaf Al Ward Al Wataniah Feminino - Eau de Parfum 100ml ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=shopee.com.br"
+    }
+  ]
+}

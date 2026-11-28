@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T01:15:40.383068+00:00",
+  "group_key": "arabes|al wataniah|al wataniah body mist sabah al ward",
+  "query": "\"AL WATANIAH AL WATANIAH BODY MIST SABAH AL WARD\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2380/2380440/produto/371848111/body-splash-sabah-al-ward-al-wataniah--3--6aufsnny0z.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.P34zH7m6slDhxA7MBlLuhQHaHa&pid=15.1",
+      "source_url": "https://www.kaory.com.br/body-splash-sabah-al-ward-al-wataniah-250ml",
+      "title": "Body Splash Sabah Al Ward - Al Wataniah - 250ml - Kaory Perfumaria ...",
+      "provider": "web-ddgs",
+      "width": 2048,
+      "height": 2048,
+      "score": 83,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=kaory.com.br"
+    },
+    {
+      "image_url": "https://acdn.mitiendanube.com/stores/001/167/965/products/al-wataniah-sabah-al-ward-2-0c512d893fc0e7933417204797259507-1024-1024.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.UtP2QA72Cb59yVnaTivQnwHaHa&pid=15.1",
+      "source_url": "https://www.pequiperfumes.com.br/produtos/al-wataniah-sabah-al-ward-edp-100ml/",
+      "title": "Al Wataniah Sabah al Ward EDP 100ml - Pequi Perfumes",
+      "provider": "web-ddgs",
+      "width": 640,
+      "height": 640,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=pequiperfumes.com.br"
+    },
+    {
+      "image_url": "https://cdn.notinoimg.com/detail_main_hq/al_wataniah/5055810013110_02-o/sabah-al-ward___240625.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.-uneQUPXiLP-DBHuzCaFZQHaJi&pid=15.1",
+      "source_url": "https://www.notino.at/al-wataniah/sabah-al-ward-eau-de-parfum-unisex/",
+      "title": "Al Wataniah Sabah Al Ward Eau de Parfum für Damen",
+      "provider": "web-ddgs",
+      "width": 777,
+      "height": 1000,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=notino.at"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_900544-MLA89604745026_082025-O.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.WvmCIK1lAXOwqZA29C5SqwHaHa&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/al-wataniah-tradicional-sabah-al-ward-original-feminino-eau-de-parfum-spray/up/MLBU3976568632",
+      "title": "Al wataniah Tradicional Sabah Al ward Original Feminino Eau de parfum ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://cdn.dooca.store/181275/products/caixa-original-sabah-al-ward-al-wataniah-100ml-perfume-arabe-importado-ambar_640x640+fill_ffffff.jpg?v=1771179793&webp=0",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.iuMxid9LkARfiqtnTtZ-FQHaHa&pid=15.1",
+      "source_url": "https://www.ambarperfumes.com.br/produtos-sabah-al-ward-100ml-edp-feminino",
+      "title": "Al Wataniah Sabah Al Ward EDP 100ml Feminino | Ambar Perfumes",
+      "provider": "web-ddgs",
+      "width": 640,
+      "height": 640,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/4; domínio=ambarperfumes.com.br"
+    }
+  ]
+}

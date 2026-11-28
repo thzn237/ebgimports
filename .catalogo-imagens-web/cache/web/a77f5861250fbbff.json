@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:25:00.957484+00:00",
+  "group_key": "arabes|rasasi|hawas diva rasasi",
+  "query": "\"RASASI HAWAS DIVA RASASI\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://prod.assets.earlygamecdn.com/images/Hacke-der-Champions.jpg?transform=banner2x_webp&x=0.5&y=0.5",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.sj8Ad2hx0iN3TGpiRQacHAHaEK&pid=15.1",
+      "source_url": "https://earlygame.com/axe-of-champions-fncs",
+      "title": "Fortnite FNCS Pickaxe \"Axe of Champions\" Explained & How… | EarlyGame",
+      "provider": "web-ddgs",
+      "width": 960,
+      "height": 540,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=earlygame.com"
+    },
+    {
+      "image_url": "https://cdn-0001.qstv.on.epicgames.com/MKNICbzVCvWtmMqiEA/image/landscape_comp.jpeg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.6C8xfR00Eeamm41rHzkawAHaEK&pid=15.1",
+      "source_url": "https://www.fortnite.com/@zy97/1211-2297-8493?lang=ja",
+      "title": "FNCS PICKAXE 1V1 1211-2297-8493 by zy97 - フォートナイト",
+      "provider": "web-ddgs",
+      "width": 1920,
+      "height": 1080,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=fortnite.com"
+    },
+    {
+      "image_url": "https://estnn.com/wp-content/uploads/2020/04/fnaoc.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.RMMq49w31t0k5t35B6vLAAHaEK&pid=15.1",
+      "source_url": "https://estnn.com/fortnite-fncs-champions-receive-exclusive-in-game-pickaxe/",
+      "title": "Fortnite: FNCS Champions Receive Exclusive In-Game Pickaxe",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 900,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=estnn.com"
+    },
+    {
+      "image_url": "https://prod.assets.earlygamecdn.com/images/axe-of-champions-2.0.jpg?transform=article_webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.V00nXCB0gfcj5JaAZ5NBtAHaEK&pid=15.1",
+      "source_url": "https://earlygame.com/axe-of-champions-fncs",
+      "title": "Fortnite FNCS Pickaxe \"Axe of Champions\" Explained & How… | EarlyGame",
+      "provider": "web-ddgs",
+      "width": 480,
+      "height": 270,
+      "score": -60,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=earlygame.com"
+    }
+  ]
+}

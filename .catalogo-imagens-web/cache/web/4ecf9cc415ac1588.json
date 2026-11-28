@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:28:51.944470+00:00",
+  "group_key": "importados|banderas|the secret prive edt masc",
+  "query": "\"BANDERAS THE SECRET PRIVE EDT MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/617183/8411061045275--4-.jpg?v=638557166678670000",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.QU8TxQS5cFXcFE4e1uAhwQHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/antonio-banderas-kit-masculino-the-secret-edt-100ml-deo-spray/p",
+      "title": "Coffret The Secret Banderas Kit - Perfume Masculino EDT 100ml + Deo ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=epocacosmeticos.com.br"
+    },
+    {
+      "image_url": "https://www.havan.com.br/media/catalog/product/cache/73a52df140c4d19dbec2b6c485ea6a50/p/e/perfume-the-secret-edt-antonio-banderas_317186_1.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.Bd6smwke7VE8wDcenoenfwHaHa&pid=15.1",
+      "source_url": "https://www.havan.com.br/perfume-antonio-banderas-the-secret-masculino-edt-200ml-200ml/p",
+      "title": "Perfume The Secret Edt Antonio Banderas - 200ml",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=havan.com.br"
+    },
+    {
+      "image_url": "https://a-static.mlcdn.com.br/800x560/kit-antonio-banderas-the-secret-edt-perfume-masculino-100ml-e-desodorante-150ml/amobeleza/10384/78a948d83deae53890d20659c271522d.jpeg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.HRV7-yoCYS3q-t1ozToEqQHaHa&pid=15.1",
+      "source_url": "https://www.magazineluiza.com.br/kit-antonio-banderas-the-secret-edt-perfume-masculino-100ml-e-desodorante-150ml/p/ja2c4ec3c7/pf/pfkp/",
+      "title": "Kit antonio banderas the secret edt perfume masculino 100ml e ...",
+      "provider": "web-ddgs",
+      "width": 560,
+      "height": 560,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=magazineluiza.com.br"
+    },
+    {
+      "image_url": "https://farmaciasaorafael.vtexassets.com/arquivos/ids/161299/The-Secret-Men-100ml.png?v=638563187592100000",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.MsexGKDK16ULFjmsywCNswHaHx&pid=15.1",
+      "source_url": "https://www.farmasaorafael.com.br/perfume-masculino-the-secret-antonio-banderas-edt-100ml/p",
+      "title": "Perfume Masculino The Secret Antonio Banderas EDT 100ml - São Rafael ...",
+      "provider": "web-ddgs",
+      "width": 1132,
+      "height": 1187,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=farmasaorafael.com.br"
+    }
+  ]
+}

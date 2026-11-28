@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:30:53.957437+00:00",
+  "group_key": "importados|carolina herrera|coffret 212 nyc edt masc deo stick 75gr",
+  "query": "\"CAROLINA HERRERA COFFRET 212 NYC EDT MASC + DEO STICK 75GR\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.vnda.com.br/1200x/dolcevitaperfumes/2024/10/31/16_57_33_177_16_10_3_358_layer2074.png?v=1730404653",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.51pNFDDjRvOakwvLjp9r3AHaHa&pid=15.1",
+      "source_url": "https://www.dolcevitaperfumes.com.br/produto/kit-212-men-nyc-carolina-herrera-eau-de-toilette-masculino-100ml-gel-pos-barba-100ml-12074",
+      "title": "Kit 212 Men Nyc Carolina Herrera Eau de Toilette Masculino 100ml + Gel ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1200,
+      "score": 73,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/6; domínio=dolcevitaperfumes.com.br"
+    },
+    {
+      "image_url": "https://amobeleza.vtexassets.com/arquivos/ids/342871/20086_2.jpg?v=639135203052500000",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.bgn_J4FgNIRQD3ZD7fpWrAHaHa&pid=15.1",
+      "source_url": "https://www.amobeleza.com.br/kit-perfume-carolina-herrera-212-men-nyc-masculino-eau-de-toilette-100ml-desodorante-stick-75ml/p",
+      "title": "Kit Perfume Carolina Herrera 212 Men Nyc Masculino - Eau de Toilette ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=3/6; domínio=amobeleza.com.br"
+    },
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/595169-800-800/carolina-herrera-kit-212-men-nyc-eau-de-toilette-pos-barba-gel--2-.jpg?v=638448085946470000",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.zJ07KeDHyFCLJ8s4VmCMYQHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/carolina-herrera-kit-212-men-nyc-eau-de-toilette-pos-barba-gel/p",
+      "title": "Carolina Herrera 212 Men NYC Coffret - Perfume Masculino EDT + Pós ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=3/6; domínio=epocacosmeticos.com.br"
+    },
+    {
+      "image_url": "https://res.cloudinary.com/beleza-na-web/image/upload/w_1500,f_auto,fl_progressive,q_auto:eco,w_1800,c_limit/e_trim/v1/imagens/product/20062585/f38371b7-2ced-4574-a265-ca3898ec38a6-20062585-ch-212-men-nyc-edt-100ml-pos-barba-100ml.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.m4NblqQ8ZM6feQENR5t0_wHaEF&pid=15.1",
+      "source_url": "https://www.belezanaweb.com.br/conjunto-212-men-nyc-carolina-herrera-masculino-eau-de-toilette-100ml-gel-posbarba-100ml/",
+      "title": "Conjunto 212 Men NYC Carolina Herrera Masculino | Beleza na Web",
+      "provider": "web-ddgs",
+      "width": 1679,
+      "height": 928,
+      "score": 65,
+      "token_coverage": 0.333,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=2/6; domínio=belezanaweb.com.br"
+    }
+  ]
+}

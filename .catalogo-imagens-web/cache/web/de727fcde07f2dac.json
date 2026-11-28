@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T16:06:33.755895+00:00",
+  "group_key": "arabes|french avenue|french avenue vulcan sable marrom",
+  "query": "\"FRENCH AVENUE FRENCH AVENUE VULCAN SABLE (MARROM)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://perfumedaddy.pk/cdn/shop/files/French_Avenue_Vulcan_Sable_Eau_De_Parfum_Unisex_100ml_2_5360e73a-ea22-4c3f-bfd3-16d90cd1c74f.jpg?v=1775422797&width=1946",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.yTNlLcDAPKwu1W6eAw4FAwHaHa&pid=15.1",
+      "source_url": "https://perfumedaddy.pk/products/french-avenue-vulcan-sable-eau-de-parfum-unisex-100ml",
+      "title": "Buy French Ave Sable 100ml EDP in Pakistan | PerfumeDaddy.pk",
+      "provider": "web-ddgs",
+      "width": 1946,
+      "height": 1946,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=perfumedaddy.pk"
+    },
+    {
+      "image_url": "https://m.media-amazon.com/images/I/611cZ4H78RL._AC_SY741_.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.jZ283Iw6Pwgin-FbDW9ATgHaKR&pid=15.1",
+      "source_url": "https://www.amazon.co.uk/Vulcan-Sable-Parfum-French-Avenue/dp/B0F2891HPD",
+      "title": "Vulcan Sable Eau De Parfum 100ml By French Avenue : Amazon.co.uk: Beauty",
+      "provider": "web-ddgs",
+      "width": 534,
+      "height": 741,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=amazon.co.uk"
+    },
+    {
+      "image_url": "https://ariaperfume.com/cdn/shop/files/zzmfrenchvulcansab34_1280x.jpg?v=1779576311",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.RV0h-AKzxe9S2aq7qmgxnAHaHa&pid=15.1",
+      "source_url": "https://ariaperfume.com/products/vulcan-sable-by-french-avenue",
+      "title": "Vulcan Sable By French Avenue – Aria Perfume",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=ariaperfume.com"
+    },
+    {
+      "image_url": "https://zaoud.it/cdn/shop/files/Vulcan-sable-perfume-bottle-beside-box-against-white-background.jpg?v=1743762704&width=1946",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.pMrJaqKRGvqqY_rP53bABQHaJQ&pid=15.1",
+      "source_url": "https://zaoud.it/products/french-avenue-vulcan-sable",
+      "title": "French Avenue VULCAN SABLE Edp 100ML",
+      "provider": "web-ddgs",
+      "width": 1474,
+      "height": 1844,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=zaoud.it"
+    },
+    {
+      "image_url": "https://img.ltwebstatic.com/v4/p/spmp/2026/03/17/2d/17737387442b6d7c8f9fbb0e361fab53e854b0b204_thumbnail_900x.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.FffQxg0xECBX-Put4nUx9AHaHa&pid=15.1",
+      "source_url": "https://es.shein.com/FRENCH-AVENUE-VULCAN-SABLE-100ML-EAU-DE-PARFUM-p-422838717.html",
+      "title": "French Avenue AVENIDA FRANCESA - VULCAN SABLE 100ML - EAU DE PARFUM ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=es.shein.com"
+    }
+  ]
+}

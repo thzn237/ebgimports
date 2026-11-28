@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:34:16.123304+00:00",
+  "group_key": "importados|hugo boss|boss bottled beyond edp masc",
+  "query": "\"HUGO BOSS BOSS BOTTLED BEYOND EDP MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.honestbrandreviews.com/wp-content/uploads/2024/05/HUGO-BOSS-Review-8.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.uKaXJgbaeJpkPErmrOjS6AHaHa&pid=15.1",
+      "source_url": "https://www.honestbrandreviews.com/reviews/hugo-boss-review/",
+      "title": "HUGO BOSS Review: Mastering Elegance and Edge - Must Read This Before ...",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 58,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=honestbrandreviews.com"
+    },
+    {
+      "image_url": "https://static.fibre2fashion.com/Newsresource/images/292/boss-global-campaign-springsummer2024-gisele-b-ndchen-002-original_304296.jpeg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.Jrr88ae_7ZS25tyzNo5FYQHaE6&pid=15.1",
+      "source_url": "https://www.fibre2fashion.com/news/apparel-news/german-fashion-house-hugo-boss-unveils-spring-summer-2024-campaign-292708-newsdetails.htm",
+      "title": "German fashion house Hugo Boss unveils Spring/Summer 2024 campaign ...",
+      "provider": "web-ddgs",
+      "width": 1040,
+      "height": 690,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=fibre2fashion.com"
+    },
+    {
+      "image_url": "https://group.hugoboss.com/fileadmin/_processed_/b/9/csm_HUGO_BLUE_b46350fce1.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.5xXafOqJIhqn2s0rkUKjGwHaE7&pid=15.1",
+      "source_url": "https://group.hugoboss.com/en/newsroom/news/news-detail/hugo-boss-launches-new-brand-line-hugo-blue",
+      "title": "HUGO BOSS Group: HUGO BOSS LAUNCHES NEW BRAND LINE HUGO BLUE",
+      "provider": "web-ddgs",
+      "width": 751,
+      "height": 500,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=group.hugoboss.com"
+    },
+    {
+      "image_url": "https://fashionista.com/.image/t_share/MjAxOTU0MTM4Nzk4NDMzNzk5/hugo-boss-spring-2024-collection.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.uL8K_q8QtPh_eV9b15OmNAHaE8&pid=15.1",
+      "source_url": "https://fashionista.com/2023/11/hugo-boss-q3-2023-growth",
+      "title": "Must Read: Hugo Boss Sees Double-Digit Growth, Amazon To Close Its ...",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 800,
+      "score": 50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=0/3; domínio=fashionista.com"
+    }
+  ]
+}

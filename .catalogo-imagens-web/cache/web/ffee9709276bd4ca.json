@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-11-28T16:26:29.845879+00:00",
+  "group_key": "arabes|rayhaan|rayhaan vanilla vibe",
+  "query": "\"RAYHAAN RAYHAAN VANILLA VIBE\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://dunkin-donuts-menu.com/wp-content/uploads/2025/02/Dunkin-Donuts-Donut-Menu-2025-.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.LNNRFeC3XZpvIXyD0idlLAHaEK&pid=15.1",
+      "source_url": "https://dunkin-donuts-menu.com/donuts-menu/",
+      "title": "Delight in the Exciting Dunkin Donuts Menu for 2025 Prices",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 900,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=dunkin-donuts-menu.com"
+    }
+  ]
+}

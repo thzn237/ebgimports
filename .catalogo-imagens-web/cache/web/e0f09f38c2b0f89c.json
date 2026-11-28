@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:22:04.285484+00:00",
+  "group_key": "arabes|maison al hambra|la voie feminino maison",
+  "query": "\"MAISON AL HAMBRA LA VOIE FEMININO MAISON\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://www.maisonsbatifrance.fr/images/maison/thumb3/15-wonder-modele-maisons-bati-france.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.s5pKv3Qj_U6cilsfs7wqoAHaEc&pid=15.1",
+      "source_url": "https://www.maisonsbatifrance.fr/modeles-maison/maison-etage.php",
+      "title": "Plans et modèles de maison étage - Maisons Bati-France constructeur ...",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 615,
+      "score": -28,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/2; domínio=maisonsbatifrance.fr"
+    },
+    {
+      "image_url": "https://www.demeuresdoccitanie.fr/images/maison/modele-maison-charme-3d.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.MYTBtJFysJx8XD4ttiBNlgHaES&pid=15.1",
+      "source_url": "https://lab.cycleture.de/maison-dao-maison-immobilien-berlin/",
+      "title": "Maison Dao | Maison Immobilien Berlin – WMPVD",
+      "provider": "web-ddgs",
+      "width": 2560,
+      "height": 1484,
+      "score": -28,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/2; domínio=lab.cycleture.de"
+    },
+    {
+      "image_url": "https://www.maisonsdulyonnais.fr/images/maison/09-melodia-modele-contemporain-maisons-bati-france.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.Nd6bTWSM36VoTlbY_lYyKgHaEc&pid=15.1",
+      "source_url": "https://www.maisonsdulyonnais.fr/modeles-maison/maison-individuelle.php?melodia-16",
+      "title": "Maison contemporaine plain-pied Melodia avec plans - Maisons du ...",
+      "provider": "web-ddgs",
+      "width": 2500,
+      "height": 1500,
+      "score": -28,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/2; domínio=maisonsdulyonnais.fr"
+    },
+    {
+      "image_url": "https://www.mortier-construction.fr/media/images/19659/landscape/w1600/1675247409/Maison.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.Lw03Pw0aCi--NjaYOYPSCgHaEK&pid=15.1",
+      "source_url": "https://www.mortier-construction.fr/maison-neuve/526",
+      "title": "Modèle PESSAC : Maison à étage 4 chambres avec un garage - Mortier ...",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 900,
+      "score": -28,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=1/2; domínio=mortier-construction.fr"
+    }
+  ]
+}

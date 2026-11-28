@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:32:19.094319+00:00",
+  "group_key": "importados|giorgio armani|acqua di gio profondo parfum masc validade ate 06 2027",
+  "query": "\"GIORGIO ARMANI ACQUA DI GIO PROFONDO PARFUM MASC (VALIDADE ATÉ 06/2027)\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1251682/acqua_di_gio_profondo_giorgio_armani_edp_2577_2_06a41ee375df0dac782e09b9fc609670.jpeg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.BqQe43XfDax4Lgm5_GCWcAHaHa&pid=15.1",
+      "source_url": "https://www.iconicperfumes.com.br/masculinos/acqua-di-gio-profondo-giorgio-armani-parfum",
+      "title": "Iconic Perfumes | Loja Oficial",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 90,
+      "token_coverage": 0.714,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/7; domínio=iconicperfumes.com.br"
+    },
+    {
+      "image_url": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/612521-800-800/acqua-di-gio-profundo-giorgio-armani-perfume-masculino-edp--1-.jpg?v=638525061808930000",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.XVNYotX8yQe7WeKAia6wYAHaHa&pid=15.1",
+      "source_url": "https://www.epocacosmeticos.com.br/acqua-di-gio-profundo-giorgio-armani-perfume-masculino-edp/p",
+      "title": "Perfume Acqua Di Giò Profondo Giorgio Armani - Masculino EDP - Época ...",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 82,
+      "token_coverage": 0.714,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/7; domínio=epocacosmeticos.com.br"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/611043/perfume_giorgio_armani_acqua_di_gio_profondo_eau_de_parfum_masculino_100ml_9524_1_b53c75d72a1d4636cc7ed8b17e54097a.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.tTx11yodRjbMftixflQJegHaHa&pid=15.1",
+      "source_url": "https://www.bonaticompany.com.br/higiene-e-cuidados-pessoais/beleza-e-perfumaria/perfumaria/perfume-giorgio-armani-acqua-di-gio-profondo-masculino-100ml",
+      "title": "Perfume Giorgio Armani Acqua Di Giò Profondo Masculino 100ml",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 82,
+      "token_coverage": 0.714,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/7; domínio=bonaticompany.com.br"
+    },
+    {
+      "image_url": "https://photos.enjoei.com.br/acqua-di-gio-profondo-edp-75ml-132962438/828xN/czM6Ly9waG90b3MuZW5qb2VpLmNvbS5ici9wcm9kdWN0cy80MDY0NjQ3OC9kMzkxYjE4Y2VlNDEyYmFlYzI5NmE0NTFkNTFkOWMxMS5qcGc",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.bu2HZ4WrMk9n2Llhn3jSTwHaJ4&pid=15.1",
+      "source_url": "https://www.enjoei.com.br/p/acqua-di-gio-profondo-edp-75ml-132962438",
+      "title": "Acqua Di Gio Profondo Edp 75ml | Perfume Masculino Giorgio Armani Usado ...",
+      "provider": "web-ddgs",
+      "width": 828,
+      "height": 1104,
+      "score": 82,
+      "token_coverage": 0.714,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=5/7; domínio=enjoei.com.br"
+    }
+  ]
+}

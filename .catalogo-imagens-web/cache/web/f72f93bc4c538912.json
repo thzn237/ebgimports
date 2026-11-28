@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:24:55.680632+00:00",
+  "group_key": "arabes|rasasi|hawas black rasasi",
+  "query": "\"RASASI HAWAS BLACK RASASI\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://img.freepik.com/vector-gratis/calendario-temporadas-frutas-verduras_23-2148127281.jpg?semt=ais_hybrid&w=740&q=80",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.kUYMUj1Diy37IvXmMRazmwHaHa&pid=15.1",
+      "source_url": "https://www.freepik.es/fotos-vectores-gratis/calendario-comida-2026",
+      "title": "Imágenes de Calendario comida 2026 - Descarga gratuita en Freepik",
+      "provider": "web-ddgs",
+      "width": 740,
+      "height": 740,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=freepik.es"
+    },
+    {
+      "image_url": "https://imgv2-1-f.scribdassets.com/img/document/953028014/original/4b630ff5d4/1?v=1",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.PJM8lOhj-xx5osN2yBD-CgHaHW&pid=15.1",
+      "source_url": "https://pt.scribd.com/document/953028014/Calendario-alimentar",
+      "title": "Calendário Alimentar | PDF",
+      "provider": "web-ddgs",
+      "width": 768,
+      "height": 762,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=pt.scribd.com"
+    },
+    {
+      "image_url": "https://www.notion.com/en-us/front-api/og-image/templates/calendario-de-comidas-recetario-contador-de-macros",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP._quNq2rxZzSrHoxIMilKxgHaD4&pid=15.1",
+      "source_url": "https://www.notion.com/templates/calendario-de-comidas-recetario-contador-de-macros",
+      "title": "Calendario comidas + Recetario + Macros 🍳🥗 Template | Notion Marketplace",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 630,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=notion.com"
+    },
+    {
+      "image_url": "https://imgv2-1-f.scribdassets.com/img/document/985993632/original/d7412ae6b0/1?v=1",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.BaZeZA3T7ox3glyhWkT7jQHaJ4&pid=15.1",
+      "source_url": "https://es.scribd.com/document/985993632/Comida-Real-Tu-Guia-Para-Una-Alimentacion-Consiente",
+      "title": "Guía de Comida Real y Alimentación Consciente | PDF | Alimentos | ensalada",
+      "provider": "web-ddgs",
+      "width": 768,
+      "height": 1024,
+      "score": -50,
+      "token_coverage": 0.0,
+      "accepted_by_filter": false,
+      "reason": "marca=não; modelo=0/2; domínio=es.scribd.com"
+    }
+  ]
+}

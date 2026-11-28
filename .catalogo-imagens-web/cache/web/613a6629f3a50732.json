@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T02:11:57.756065+00:00",
+  "group_key": "arabes|al wataniah|sabah al ward valentine al wataniah",
+  "query": "\"AL WATANIAH SABAH AL WARD VALENTINE AL WATANIAH\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://azperfumes.vteximg.com.br/arquivos/ids/176984-1000-1000/Sabah-Al-Ward-Valentine-Al-Wataniah-Eau-De-Parfum-Feminino.jpg?v=639094499682770000",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.dJ2wnQ4TPFbjLhg2C_XVdQHaHa&pid=15.1",
+      "source_url": "https://www.aazperfumes.com.br/sabah-al-ward-valentine-al-wataniah-eau-de-parfum-feminino/p",
+      "title": "Sabah Al Ward Valentine Al Wataniah Eau De Parfum Feminino - AZPerfumes",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=aazperfumes.com.br"
+    },
+    {
+      "image_url": "https://cdn.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/695e82b24e30f/15404377113-perfume-arabe-sabah-al-ward-valentine-al-wataniah-feminino-edp-100ml-3-695e82cca3fca_mini.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.tZCGsAhxstlsVv1EQzPxggHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-sabah-al-ward-valentine-al-wataniah-feminino-edp-100ml/",
+      "title": "Comprar Perfume Arabe Sabah Al Ward Valentine Al Wataniah Feminino EDP ...",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=brandcollectionatacado.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2667/2667788/produto/388110074/d9fc46a9bf4861c860fafdd2766b59c9-p9buvrjw68.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.9koJOGsyPZ-E-_tn-ky3RwHaHa&pid=15.1",
+      "source_url": "https://www.perfumebrandcollection.com.br/perfume-arabe-sabah-al-ward-valentine-al-wataniah-feminino-edp-100ml",
+      "title": "Perfume Arabe Sabah Al Ward Valentine Al Wataniah Feminino EDP 100ml ...",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=perfumebrandcollection.com.br"
+    },
+    {
+      "image_url": "https://brandss.com.py/index/wp-content/uploads/2026/05/VALENTINE-3.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.hpH3miKNsKANNQFuKoWZQAHaHa&pid=15.1",
+      "source_url": "https://brandss.com.py/index/producto/perfume-femenino-al-wataniah-sabah-al-ward-valentine-edp-100ml/",
+      "title": "PERFUME FEMENINO AL WATANIAH SABAH AL WARD VALENTINE EDP 100ML – Brands",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=brandss.com.py"
+    },
+    {
+      "image_url": "https://assets.sistemawbuy.com.br/arquivos/2991e0dc262d35f367db71db5650f367/produtos/695e82b24e30f/perfume-arabe-sabah-al-ward-valentine-al-wataniah-feminino-edp-100ml-4-69d7f38cd9581.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.xSDSesoB1KDOOPGaI9rwwQHaHa&pid=15.1",
+      "source_url": "https://www.brandcollectionatacado.com.br/perfume-arabe-sabah-al-ward-valentine-al-wataniah-feminino-edp-100ml/",
+      "title": "Comprar Perfume Arabe Sabah Al Ward Valentine Al Wataniah Feminino EDP ...",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=brandcollectionatacado.com.br"
+    }
+  ]
+}

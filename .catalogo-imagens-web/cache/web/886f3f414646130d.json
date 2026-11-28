@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:25:23.336706+00:00",
+  "group_key": "arabes|rasasi|hawas nautilus rasasi",
+  "query": "\"RASASI HAWAS NAUTILUS RASASI\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://ifragranceofficial.com/wp-content/uploads/2026/07/Hawas-Nautilus-Rasasi-2026.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.sy4YXYH0-ifAyiftc6AH_AHaHa&pid=15.1",
+      "source_url": "https://ifragranceofficial.com/perfumes/hawas-nautilus-rasasi/",
+      "title": "Hawas Nautilus Rasasi ~ New Fragrance 2026",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=ifragranceofficial.com"
+    },
+    {
+      "image_url": "https://www.fridaycharm.com/cdn/shop/files/NATILUS1.jpg?v=1784037332&width=900",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.BqLeHef2tEBpLEqDTUC6mQHaHa&pid=15.1",
+      "source_url": "https://www.fridaycharm.com/products/rasasi-hawas-nautilus-eau-de-parfum-for-men",
+      "title": "Rasasi Hawas Nautilus Eau De Parfum For Men – FridayCharm.com",
+      "provider": "web-ddgs",
+      "width": 900,
+      "height": 900,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fridaycharm.com"
+    },
+    {
+      "image_url": "https://ifragranceofficial.com/wp-content/uploads/2026/06/Hawas-La-Mer-Rasasi-340x340.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.MVhifnrxp4FWsKJoWXg9RwAAAA&pid=15.1",
+      "source_url": "https://ifragranceofficial.com/perfumes/hawas-nautilus-rasasi/",
+      "title": "Hawas Nautilus Rasasi ~ New Fragrance 2026",
+      "provider": "web-ddgs",
+      "width": 340,
+      "height": 340,
+      "score": 85,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=ifragranceofficial.com"
+    },
+    {
+      "image_url": "https://ifragranceofficial.com/wp-content/uploads/2025/10/hawas-diva-340x340.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.HFsLZRAY3ictzXF7xHmToQAAAA&pid=15.1",
+      "source_url": "https://ifragranceofficial.com/perfumes/hawas-nautilus-rasasi/",
+      "title": "Hawas Nautilus Rasasi ~ New Fragrance 2026",
+      "provider": "web-ddgs",
+      "width": 340,
+      "height": 340,
+      "score": 85,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=ifragranceofficial.com"
+    }
+  ]
+}

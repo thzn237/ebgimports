@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:37:19.722885+00:00",
+  "group_key": "importados|moschino|love love edt fem",
+  "query": "\"MOSCHINO LOVE LOVE EDT FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://casa-americana.b-cdn.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBenJmQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--823e088dfc0044fe5215700b34353fa04d000137/19166.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.r_G9Mc-kPpm3SMMJhFoyowHaHa&pid=15.1",
+      "source_url": "https://www.casaamericana.com.py/producto/PERFUME-FEMININO-MOSCHINO-I-LOVE-LOVE-EDT-100ML-p540209285",
+      "title": "PERFUME FEMININO MOSCHINO I LOVE LOVE EDT 100ML | Casa Americana",
+      "provider": "web-ddgs",
+      "width": 1083,
+      "height": 1083,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=casaamericana.com.py"
+    },
+    {
+      "image_url": "https://primeshop.com.py/wp-content/uploads/2024/11/perfume_moschino_i_love_love_eau_de_toilette_feminino_100ml_104307_550x550.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.WcBAzwr9sOmDVYEZsOgpFAHaHa&pid=15.1",
+      "source_url": "https://primeshop.com.py/shop/salud_y_cosmeticos/perfumes/perfume-feminino/perfume-moschino-i-love-love-eau-de-toilette-feminino-100ml/",
+      "title": "Perfume Moschino I Love Love Eau de Toilette Feminino 100ML - Prime Shop",
+      "provider": "web-ddgs",
+      "width": 550,
+      "height": 550,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=primeshop.com.py"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/sg-11134201-7rblc-lnuibgxkyh2t1d",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.c7XBBqW0f-yZRJxElzilKAHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-I-Love-Love-Moschino-EDT-Feminino-100ml-Original-i.1111499488.18999068756",
+      "title": "Perfume I Love Love Moschino EDT Feminino 100ml Original | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://www.evas.com.br/upload/produto/imagem/b_254511d9f7e4866ccb3423ef91688231.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.MMYTodqFU7nZQl9MAOBb1gHaHN&pid=15.1",
+      "source_url": "https://www.evas.com.br/perfume-feminino-moschino-i-love-love-eau-de-toilette-100ml",
+      "title": "Perfume Feminino Moschino i Love Love Eau de Toilette 100ml | Evas ...",
+      "provider": "web-ddgs",
+      "width": 616,
+      "height": 600,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=evas.com.br"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:39:13.502822+00:00",
+  "group_key": "importados|rabanne|million gold elixir edp masc",
+  "query": "\"RABANNE MILLION GOLD ELIXIR EDP MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://m.media-amazon.com/images/I/61eYsmpRlAL.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.yk7m6xTQHvgTzXNzFWgt4QHaIl&pid=15.1",
+      "source_url": "https://www.amazon.com.br/Perfume-Masculino-Million-Paco-Rabanne/dp/B09R4LDXFS",
+      "title": "Perfume Masculino 1 Million Elixir, Dourado, Paco Rabanne, 100 ml ...",
+      "provider": "web-ddgs",
+      "width": 882,
+      "height": 1023,
+      "score": 91,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=amazon.com.br"
+    },
+    {
+      "image_url": "https://fimgs.net/himg/o.rLLfJmCs782.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.4PQg5A6nlw6TCLAoZWV09AHaGl&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/novidades/Rabanne-Million-Gold-Elixir-9280.html",
+      "title": "Rabanne Million Gold Elixir ~ Novas fragrâncias",
+      "provider": "web-ddgs",
+      "width": 700,
+      "height": 622,
+      "score": 91,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://miniperfumes.cl/wp-content/uploads/2026/05/1560EDF7-EC61-4562-9988-26E1974D66C8.jpeg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.xfi8ku59olUGV-_9x7a_LAHaHa&pid=15.1",
+      "source_url": "https://miniperfumes.cl/product/million-gold-elixir-rabanne/",
+      "title": "Million Gold Elixir – Rabanne",
+      "provider": "web-ddgs",
+      "width": 2521,
+      "height": 2521,
+      "score": 91,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=miniperfumes.cl"
+    },
+    {
+      "image_url": "https://exitocol.vtexassets.com/arquivos/ids/32939618/image-3edebb2326514aa9a470f2babad02381.jpg?v=639106438939730000",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.F-jDGVviwyTdqT1dPZ_VmAHaHa&pid=15.1",
+      "source_url": "https://www.exito.com/perfume-million-gold-elixir-parfum-intense---rabanne-124171458/p",
+      "title": "exito.com | Perfume RABANNE Million Gold Elixir Parfum Intense (50 ml)",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 83,
+      "token_coverage": 0.75,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/4; domínio=exito.com"
+    }
+  ]
+}

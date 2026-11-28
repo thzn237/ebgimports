@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:37:00.965368+00:00",
+  "group_key": "importados|mont blanc|coffret explorer edp masc caneta shower gel",
+  "query": "\"MONT BLANC COFFRET EXPLORER EDP MASC + CANETA + SHOWER GEL\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1198628/promoo_kit_explorer_platinum_edp_masc_perfume_10_1_20251208161153_f45bb969a5b8.jpeg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.VcWTztKJNl90Kk_LPMVQfgHaHa&pid=15.1",
+      "source_url": "https://www.perfumarweb.com.br/promocao/promocao-kit-explorer-platinum-edp-masc-perfume-100ml-shower-gel-100ml-miniatura-7-5-ml-obs-envio-em-ate-5-dias-uteis",
+      "title": "Kit Montblanc Explorer Platinum Masculino EDP 100ml + Shower Gel 100ml ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/6; domínio=perfumarweb.com.br"
+    },
+    {
+      "image_url": "https://product-data.raiadrogasil.io/images/16825168.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.tKxl3ro8w4CWU0yNxB6gYgHaHa&pid=15.1",
+      "source_url": "https://www.drogasil.com.br/kit-montblanc-explorer-platinum-masculino-eau-de-parfum-100ml-eau-de-parfum-7-5ml-shower-gel-100ml-montblanc-1381160.html",
+      "title": "Kit Montblanc Explorer Platinum Masculino (Eau de Parfum 100Ml + Eau de ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/6; domínio=drogasil.com.br"
+    },
+    {
+      "image_url": "https://theperfumesclub.com/wp-content/uploads/2025/02/Mont-Blanc-Explorer-M-EDP-100ML7.5ML-Mini100ML-All-Over-Shower-Gel-Set.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.A76Uxg-R3OcD9zi2320gBwHaFj&pid=15.1",
+      "source_url": "https://theperfumesclub.com/product/mont-blanc-explorer-m-edp-100ml7-5ml-mini100ml-all-over-shower-gel-set/",
+      "title": "Mont Blanc Explorer (M) EDP 100ML+7.5ML Mini+100ML All Over Shower Gel ...",
+      "provider": "web-ddgs",
+      "width": 960,
+      "height": 720,
+      "score": 80,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=3/6; domínio=theperfumesclub.com"
+    },
+    {
+      "image_url": "https://resources.claroshop.com/medios-plazavip/mkt/64cc4099494c6_3386460132251-3jpg.jpg?scale=500&qlty=75",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.YyUGUAuf4FDEU2ZPOrYHMQHaHa&pid=15.1",
+      "source_url": "https://www.claroshop.com/producto/17000972/set-montblanc-explorer-edp-100ml-shower-gel-100-ml-perfumero",
+      "title": "SET MONTBLANC EXPLORER EDP 100ML + SHOWER GEL 100 ML + PERFUMERO",
+      "provider": "web-ddgs",
+      "width": 1600,
+      "height": 1600,
+      "score": 72,
+      "token_coverage": 0.5,
+      "accepted_by_filter": false,
+      "reason": "marca=sim; modelo=3/6; domínio=claroshop.com"
+    }
+  ]
+}

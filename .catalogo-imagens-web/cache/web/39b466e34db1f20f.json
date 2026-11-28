@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T02:12:39.421653+00:00",
+  "group_key": "arabes|armaf|armaf overdose club de nuit intense",
+  "query": "\"ARMAF ARMAF OVERDOSE CLUB DE NUIT INTENSE\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://media.parfumo.com/perfume_imagery/7e/7e8e13_club-de-nuit-intense-overdose-armaf_1200.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.UXuVEXkf0qLHJLxYA5gRDwHaMX&pid=15.1",
+      "source_url": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-intense-overdose",
+      "title": "Club de Nuit Intense Overdose by Armaf » Reviews & Perfume Facts",
+      "provider": "web-ddgs",
+      "width": 770,
+      "height": 1286,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=parfumo.com"
+    },
+    {
+      "image_url": "https://emiratesoud.co.uk/cdn/shop/files/Club-De-Nuit-Overdose-100ml-Extrait-De-Parfum-John-Abraham-Edition-Armaf-194350246.png?v=1783251327&width=1946",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.2C9XcWrEtCzBi2hXiOtDdQHaHa&pid=15.1",
+      "source_url": "https://emiratesoud.co.uk/products/club-de-nuit-overdose-john-abraham-edition-armaf",
+      "title": "Buy Club De Nuit Intense Overdose by Armaf 100ml: Men's EDP",
+      "provider": "web-ddgs",
+      "width": 1946,
+      "height": 1946,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=emiratesoud.co.uk"
+    },
+    {
+      "image_url": "https://armaf.com/cdn/shop/files/CDN-Overdose-john-Abraham-Edition.jpg?v=1783017358&width=1800",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.kxseB2hsv9oG3E6gk-93WQHaHa&pid=15.1",
+      "source_url": "https://armaf.com/products/club-de-nuit-intense-overdose",
+      "title": "CLUB DE NUIT INTENSE OVERDOSE",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=armaf.com"
+    },
+    {
+      "image_url": "https://emiratesoud.co.uk/cdn/shop/files/Club-De-Nuit-Overdose-100ml-Extrait-De-Parfum-John-Abraham-Edition-Armaf-194350382.png?v=1783251331&width=990",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.zUm7ImD7_YFwF4zeBJ7qeQHaHa&pid=15.1",
+      "source_url": "https://emiratesoud.co.uk/products/club-de-nuit-overdose-john-abraham-edition-armaf",
+      "title": "Buy Club De Nuit Intense Overdose by Armaf 100ml: Men's EDP",
+      "provider": "web-ddgs",
+      "width": 990,
+      "height": 990,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=emiratesoud.co.uk"
+    },
+    {
+      "image_url": "https://armaf.com/cdn/shop/files/CDN-Overdose-john-Abraham-Edition-group.jpg?v=1783017359&width=2000",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.1WbIz9rINC4jZlrP46uw4wHaHa&pid=15.1",
+      "source_url": "https://armaf.com/products/club-de-nuit-intense-overdose",
+      "title": "CLUB DE NUIT INTENSE OVERDOSE",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=4/4; domínio=armaf.com"
+    }
+  ]
+}

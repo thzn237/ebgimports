@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:32:27.707642+00:00",
+  "group_key": "importados|giorgio armani|armani code edp fem",
+  "query": "\"GIORGIO ARMANI ARMANI CODE EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/754/754482/produto/62472250/giorgio-armani-armani-code-edp-femme-75ml-078db4bf.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.ud8e11EMjBuCHrMsc_58KAHaLK&pid=15.1",
+      "source_url": "https://www.superfumaria.com.br/giorgio-armani-armani-code-edp-femme-75ml",
+      "title": "Giorgio Armani Armani Code Edp Femme 75ml - Superfumaria - Loja de ...",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 905,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=superfumaria.com.br"
+    },
+    {
+      "image_url": "https://i1.perfumesclub.com/grande/16736-2.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.guh8h8OJ0i4aqueBDOfGiAHaHa&pid=15.1",
+      "source_url": "https://www.perfumesclub.pt/pt/armani/armani-code-femme-eau-de-perfume-vaporizador/p_31050/",
+      "title": "ARMANI CODE POUR FEMME Giorgio Armani - Perfume Original",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumesclub.pt"
+    },
+    {
+      "image_url": "https://fimgs.net/photogram/p1200/o5/q6/9G8EF4ibIz3Cf1Jb.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.f242bRovgoXo2vzumeBvrQHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.com.br/perfume/Giorgio-Armani/Armani-Code-for-Women-413.html",
+      "title": "Armani Code for Women Giorgio Armani perfume - a fragrância Feminino 2006",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 1600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragrantica.com.br"
+    },
+    {
+      "image_url": "https://www.cofas.com.uy/wp-content/uploads/2025/09/609999.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.ck_JQ9Lm12l_rYet7p0nGAHaHa&pid=15.1",
+      "source_url": "https://www.cofas.com.uy/producto/perfume-giorgio-armani-code-femme-edp-50-ml/",
+      "title": "PERFUME GIORGIO ARMANI CODE FEMME EDP.50 ML - Cofas",
+      "provider": "web-ddgs",
+      "width": 1711,
+      "height": 1711,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=cofas.com.uy"
+    }
+  ]
+}

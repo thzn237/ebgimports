@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-28T16:35:41.094188+00:00",
+  "group_key": "importados|joop|joop edt masc",
+  "query": "\"JOOP JOOP EDT MASC\" perfume frasco caixa",
+  "error": "DDGSException: RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=%22JOOP+JOOP+EDT+MASC%22+perfume+frasco+caixa) > user error: malformed headers')",
+  "candidates": []
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:19:19.054539+00:00",
+  "group_key": "arabes|lattafa|lattafa teriaq rose",
+  "query": "\"LATTAFA LATTAFA TERIAQ ROSE\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mcr13agjpx4x4b",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.2HaAkOpT6qyCCWqoMtQF0AHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Teriaq-Rose-Lattafa-100Ml-i.1586765516.23598769957",
+      "title": "Perfume Teriaq Rose Lattafa - 100Ml | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 800,
+      "height": 800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://www.intenseoud.com/cdn/shop/files/TopNotes-PinkPepper_Caramel_BitterAlmondandApricotMiddleNotes-Honey_WhiteFlowers_RhubarbandRoseBaseNotes-Vanilla_Leather_Labdanum_MuskandVetiver_3_x570@2x.png?v=1774737918",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.kbi7qfQYt9LXfj3M1N9eRgHaHa&pid=15.1",
+      "source_url": "https://www.intenseoud.com/blogs/news/teriaq-lattafa",
+      "title": "Teriaq: A Fragrance That Redefines Elegance",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=intenseoud.com"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/510/510568/produto/380883566/img_20240704_202043-qt9zjkw0n4.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.UVThAujQAPyPnA4iLYOAuQHaGs&pid=15.1",
+      "source_url": "https://www.mantonshop.com.br/perfume-lattafa-teriaq-roseeau-de-parfum-100ml",
+      "title": "Perfume Lattafa Teriaq RoseEau De Parfum 100ml - MANTON SHOP",
+      "provider": "web-ddgs",
+      "width": 2500,
+      "height": 2258,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mantonshop.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/510/510568/produto/380883566/img_20240704_202246-hon7giju7d.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.ZPBXDgZNg2A7ZY6WeZeoaQHaHL&pid=15.1",
+      "source_url": "https://www.mantonshop.com.br/perfume-lattafa-teriaq-roseeau-de-parfum-100ml",
+      "title": "Perfume Lattafa Teriaq RoseEau De Parfum 100ml - MANTON SHOP",
+      "provider": "web-ddgs",
+      "width": 2499,
+      "height": 2424,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mantonshop.com.br"
+    }
+  ]
+}

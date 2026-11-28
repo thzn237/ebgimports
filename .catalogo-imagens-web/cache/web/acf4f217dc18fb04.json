@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:27:29.275388+00:00",
+  "group_key": "importados|animale|animale animale edt masc",
+  "query": "\"ANIMALE ANIMALE ANIMALE EDT MASC\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://brandss.com.py/index/wp-content/uploads/2026/03/ANIMALE-ANIMALE-4.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.xHnOCnL3hryZW5OS8aE9eQHaHa&pid=15.1",
+      "source_url": "https://brandss.com.py/index/producto/perfume-masculino-animale-animale-animale-edt-200ml/",
+      "title": "PERFUME MASCULINO ANIMALE ANIMALE ANIMALE EDT 200ML – Brands",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=brandss.com.py"
+    },
+    {
+      "image_url": "https://down-br.img.susercontent.com/file/sg-11134201-7reo4-m1pven6b38h329",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.-fPTCjf1JUfDJlgYSP0jAQHaHa&pid=15.1",
+      "source_url": "https://shopee.com.br/Perfume-Masculino-Animale-Animale-EDT-200ml-i.291225315.23697986510",
+      "title": "Perfume Masculino Animale Animale EDT 200ml | Shopee Brasil",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=shopee.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_933175-MLB83965155009_042025-O.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.qhQaxYV54JvKw_FQFYLNWwHaHm&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-animale-animale-100ml-masculino-edt-original/up/MLBU3134886325",
+      "title": "Perfume Animale Animale 100ml Masculino Edt. Original | Frete grátis",
+      "provider": "web-ddgs",
+      "width": 487,
+      "height": 500,
+      "score": 93,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_858000-MLA69984532981_062023-O.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.6Ve6FVBYI-QWawZlSczs7wAAAA&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/animale-animale-edt-200ml-para-masculino/p/MLB22571999",
+      "title": "Animale Animale EDT 200ml para masculino | Frete grátis",
+      "provider": "web-ddgs",
+      "width": 474,
+      "height": 481,
+      "score": 93,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=1/1; domínio=mercadolivre.com.br"
+    }
+  ]
+}

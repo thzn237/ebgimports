@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:49:59.388072+00:00",
+  "group_key": "arabes|armaf|odyssey vintage armaf",
+  "query": "\"ARMAF ODYSSEY VINTAGE ARMAF\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://perfumeriakorai.com/wp-content/uploads/2026/05/IMG_0967.jpeg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.mvbLjBnjaod40VdL81aFjwHaHa&pid=15.1",
+      "source_url": "https://perfumeriakorai.com/producto/a-armaf-odyssey-mandarin-sky-vintage-edp-100ml-hombre/",
+      "title": "A* ARMAF ODYSSEY MANDARÍN SKY VINTAGE EDP 100ML HOMBRE – Perfumería Korai",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumeriakorai.com"
+    },
+    {
+      "image_url": "https://cdn.notinoimg.com/detail_main_hq/armaf/6295199812075_02-o/odyssey-vintage-edition___260302.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.T4V3v-q1o6iXvB8oCRU46QHaF_&pid=15.1",
+      "source_url": "https://www.notino.co.uk/armaf/odyssey-vintage-edition-eau-de-parfum-unisex/",
+      "title": "Armaf Odyssey Vintage Edition eau de parfum unisex | notino.co.uk",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 810,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=notino.co.uk"
+    },
+    {
+      "image_url": "https://arabicaromas.com/cdn/shop/files/rn-image_picker_lib_temp_68937325-a819-46f7-b8c7-c4e182425ce6.jpg?v=1768984203&width=1445",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.ieCdoQ0QtdlPA5QfCZDtrwHaHf&pid=15.1",
+      "source_url": "https://arabicaromas.com/products/odyssey-vintage-edition-unisex-edp-100ml-3-4oz-by-armaf-new-launch",
+      "title": "ODYSSEY VINTAGE EDITION UNISEX EDP - 100ML (3.4oz) by ARMAF ( NEW LAUN ...",
+      "provider": "web-ddgs",
+      "width": 1013,
+      "height": 1024,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=arabicaromas.com"
+    },
+    {
+      "image_url": "https://cdnx.jumpseller.com/sairam/image/76142999/thumb/1500/1500?1777324504",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.nh5TllBOzWeDRUS1NOBzvQHaHa&pid=15.1",
+      "source_url": "https://sairam.cl/es/perfume-armaf-odyssey-mandarin-sky-vintage-unisex-edp-100-ml",
+      "title": "PERFUME ARMAF ODYSSEY MANDARIN SKY VINTAGE UNISEX EDP 100 ML",
+      "provider": "web-ddgs",
+      "width": 1500,
+      "height": 1500,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=sairam.cl"
+    },
+    {
+      "image_url": "https://floriaromes.com/wp-content/uploads/2026/01/Odyssey-Mandarin-Sky-Vintage-Edition-de-Armaf-1.jpeg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.GzGUU6B05QGbyiVRDZwGbwHaHV&pid=15.1",
+      "source_url": "https://floriaromes.com/product/odyssey-mandarin-sky-vintage-edition-de-armaf/",
+      "title": "Odyssey Mandarin Sky Vintage Edition de Armaf | FloriAromes - Perfumes ...",
+      "provider": "web-ddgs",
+      "width": 1204,
+      "height": 1192,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=floriaromes.com"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:31:33.907605+00:00",
+  "group_key": "importados|coach|coach woman edp fem",
+  "query": "\"COACH COACH WOMAN EDP FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://i.zst.com.br/thumbs/12/17/36/1950402649.jpg",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.u6U2fMj0Pb_ke9S7Snd-LgHaFZ&pid=15.1",
+      "source_url": "https://www.buscape.com.br/perfume/perfume-coach-woman-feminino-eau-de-parfum-90-ml",
+      "title": "Perfume Coach Woman Feminino Eau de Parfum 90 Ml em Promoção é no Buscapé",
+      "provider": "web-ddgs",
+      "width": 810,
+      "height": 590,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=buscape.com.br"
+    },
+    {
+      "image_url": "https://static.riachuelo.com.br/RCHLO/14229366001/portrait/6b8e9a1d3cad1f12beaac53871385a5d900578cc.jpg?imwidth=600",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.5zGdlFOhn1N_q7Np-2oTCAHaJP&pid=15.1",
+      "source_url": "https://www.riachuelo.com.br/perfume-woman-coach-feminino-eau-de-parfum-30ml-14229366001_sku",
+      "title": "Riachuelo | Perfume feminino Woman EDP 30ml | Coach",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 936,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=riachuelo.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_615136-MLB47601533882_092021-O.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.wEib0UQSShvf7zwYoxmlawAAAA&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/coach-woman-fem-edp-perfume-50-ml/up/MLBU1963470025",
+      "title": "Coach Woman Fem Edp Perfume 50 Ml | Frete grátis",
+      "provider": "web-ddgs",
+      "width": 398,
+      "height": 500,
+      "score": 93,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mercadolivre.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_607308-MLB49313010944_032022-O.webp",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.XZeWQF5-UNd44TyH1-gASgHaGI&pid=15.1",
+      "source_url": "https://www.mercadolivre.com.br/perfume-feminino-coach-woman-90ml-edp/up/MLBU1946395179",
+      "title": "Perfume Feminino Coach Woman 90ml Edp | Frete grátis",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 414,
+      "score": 93,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=mercadolivre.com.br"
+    }
+  ]
+}

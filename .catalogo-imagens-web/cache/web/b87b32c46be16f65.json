@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T02:12:31.133667+00:00",
+  "group_key": "arabes|armaf|armaf dunescape dubai",
+  "query": "\"ARMAF ARMAF DUNESCAPE DUBAI\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://kiisasperfumes.com/cdn/shop/files/armaf-dubai-dunescape-edp-100ml-9815531.webp?v=1770783007&width=1946",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.WTW6TM_6ebb-xSJogB0rMQHaHa&pid=15.1",
+      "source_url": "https://kiisasperfumes.com/products/armaf-dubai-dunescape-edp-100ml",
+      "title": "Armaf Dubai Dunescape EDP 100ml - KIISAS Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=kiisasperfumes.com"
+    },
+    {
+      "image_url": "https://perfumeriakorai.com/wp-content/uploads/2026/05/f7c524fb-45d4-4485-a49b-03228842adfc.a70b0dbbe129a4d49d8658fc5b1a1676-600x600.webp",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.rbD2CUmXp2hGc0ozKbdXKwHaHa&pid=15.1",
+      "source_url": "https://perfumeriakorai.com/producto/armaf-dunescape-dubai-edp-100ml-unisex/",
+      "title": "ARMAF DUNESCAPE DUBAI EDP 100ML UNISEX – Perfumería Korai",
+      "provider": "web-ddgs",
+      "width": 600,
+      "height": 600,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumeriakorai.com"
+    },
+    {
+      "image_url": "https://cdnx.jumpseller.com/nym-perfumeria/image/74661994/resize/610/610?1773428009",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.DhAns62Tkrxu_8rj6v18gwHaHa&pid=15.1",
+      "source_url": "https://perfumeriasnm.cl/dunescape-dubai-armaf-100ml-unisex-edp",
+      "title": "Dunescape Dubai Armaf 100Ml Unisex Edp",
+      "provider": "web-ddgs",
+      "width": 610,
+      "height": 610,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumeriasnm.cl"
+    },
+    {
+      "image_url": "https://productosdelujo.cl/cdn/shop/files/dunescape1.png?v=1771525862&width=1800",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.NSke_8gQDe7IncAcn0pn0gHaHa&pid=15.1",
+      "source_url": "https://productosdelujo.cl/products/dunescape-dubai-armaf-extrait-de-parfum-100ml-hombre-2",
+      "title": "Dunescape Dubai Armaf Extrait De Parfum 100Ml unisex",
+      "provider": "web-ddgs",
+      "width": 1800,
+      "height": 1800,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=productosdelujo.cl"
+    },
+    {
+      "image_url": "https://frenchfragrance.com/images/detailed/50/Armaf_Dunescape_Dubai_Extrait_De_Parfum_100m.png",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.-J7yAQiaLpZWusVnyAzYEAHaHa&pid=15.1",
+      "source_url": "https://frenchfragrance.com/perfumes/armaf-dunescape-dubai-extrait-de-parfum-100ml/",
+      "title": "Buy Armaf Dunescape Dubai Extrait De Parfum 100ml | Online UAE",
+      "provider": "web-ddgs",
+      "width": 1254,
+      "height": 1254,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=frenchfragrance.com"
+    }
+  ]
+}

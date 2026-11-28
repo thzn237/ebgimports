@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-11-28T15:50:18.338940+00:00",
+  "group_key": "arabes|aurora scents|elite vip aurora",
+  "query": "\"AURORA SCENTS ELITE VIP AURORA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://media.parfumo.com/perfume_imagery/ea/ead3af_elite-vip-aurora-scents_1200.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.3HxOLypSLIvW9peRpLlQwwHaEw&pid=15.1",
+      "source_url": "https://www.parfumo.de/Parfums/aurora-scents/elite-vip",
+      "title": "Elite VIP von Aurora Scents » Meinungen & Duftbeschreibung",
+      "provider": "web-ddgs",
+      "width": 932,
+      "height": 598,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=parfumo.de"
+    },
+    {
+      "image_url": "https://fimgs.net/mdimg/perfume-thumbs/375x500.121273.2x.jpg",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.XxJi9z5xyaI7ij8FvskZKQHaJ4&pid=15.1",
+      "source_url": "https://www.fragrantica.es/perfume/Aurora-Scents/Elite-VIP-121273.html",
+      "title": "Elite VIP Aurora Scents Colonia - una nuevo fragancia para Hombres 2025",
+      "provider": "web-ddgs",
+      "width": 750,
+      "height": 1000,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=fragrantica.es"
+    },
+    {
+      "image_url": "https://media.parfumo.com/perfume_social/3b/3bf3e4_elite-vip-aurora-scents_1200.jpg?format=jpg&quality=90",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.7b-Vu8Fb_D6BfEK77-9l0wHaD4&pid=15.1",
+      "source_url": "https://www.parfumo.de/Parfums/aurora-scents/elite-vip",
+      "title": "Elite VIP von Aurora Scents » Meinungen & Duftbeschreibung",
+      "provider": "web-ddgs",
+      "width": 1200,
+      "height": 630,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=parfumo.de"
+    },
+    {
+      "image_url": "https://www.duneperfumes.com.au/cdn/shop/files/277.png?v=1755945590&width=1445",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.jKvOn6sCiEbyiQyrBKIg5wHaHa&pid=15.1",
+      "source_url": "https://www.duneperfumes.com.au/products/elite-vip-100ml-edp-aurora-scents",
+      "title": "Elite VIP 100ml EDP - Aurora Scents – Dune Perfumes",
+      "provider": "web-ddgs",
+      "width": 1080,
+      "height": 1080,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=duneperfumes.com.au"
+    },
+    {
+      "image_url": "https://perfumegh.com/wp-content/uploads/2026/01/fsf.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.juaq4N2DMAaoVTpkTvtWOgHaHa&pid=15.1",
+      "source_url": "https://perfumegh.com/product/aurora-scents-elite-vip-men-edp-100ml/",
+      "title": "Aurora Scents Elite VIP Men EDP – 100ML – The Perfume HQ, Accra",
+      "provider": "web-ddgs",
+      "width": 747,
+      "height": 747,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=perfumegh.com"
+    }
+  ]
+}

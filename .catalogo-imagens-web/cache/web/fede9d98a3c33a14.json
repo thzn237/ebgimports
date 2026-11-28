@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:18:22.344815+00:00",
+  "group_key": "arabes|lattafa|kit asad set lattafa",
+  "query": "\"LATTAFA KIT ASAD SET LATTAFA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://acdn-us.mitiendanube.com/stores/001/167/965/products/kit-lattafa-asad-gift-set-edp-4x25ml-f20493b45d021f0c1e17701311869844-640-0.webp",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.qeVrOhlwVbStn_6RZ26A-AHaHa&pid=15.1",
+      "source_url": "https://www.pequiperfumes.com.br/produtos/kit-lattafa-asad-gift-set-edp-4x25ml-cmpil/",
+      "title": "Kit Lattafa Asad Gift Set EDP 4x25ml - Pequi Perfumes",
+      "provider": "web-ddgs",
+      "width": 640,
+      "height": 640,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=pequiperfumes.com.br"
+    },
+    {
+      "image_url": "https://paguemenos.vtexassets.com/arquivos/ids/1114936/Lattafa---Kit-Asad-Masculino---EDP-100ml---Hair-Mist-50ml---Desodorante-200ml.jpg?v=639010696753470000",
+      "thumbnail_url": "https://ts3.mm.bing.net/th?id=OIP.2Z5oC8vfguVAyQrt-O1DngHaHa&pid=15.1",
+      "source_url": "https://www.extrafarma.com.br/lattafa-kit-asad-masculino-edp-100ml-hair-mist-50ml-desodorante-200ml-r1q7652i13146690/p",
+      "title": "Lattafa - Kit Asad Masculino - EDP 100ml + Hair Mist 50ml + Desodorante ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=extrafarma.com.br"
+    },
+    {
+      "image_url": "https://cdn11.bigcommerce.com/s-2vt02okold/images/stencil/1280x1280/products/4367/9164/HLATASET3__53075.1770135562.jpg?c=1",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.ZEQoP6fKDA839Sa9Un6_4AHaHa&pid=15.1",
+      "source_url": "https://magnaperfumes.com/lattafa-asad-set-3-piezas-caballero-edp-100ml-air-freshencer-300ml-perfume-spray-200ml/",
+      "title": "Lattafa Asad SET 3 Piezas Hombre EDP 100ml | Magna Perfumes",
+      "provider": "web-ddgs",
+      "width": 1280,
+      "height": 1280,
+      "score": 88,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=magnaperfumes.com"
+    },
+    {
+      "image_url": "https://cdn2.jomashop.com/media/catalog/product/l/a/lattafa-asad-gift-set-fragrances-6290362341192.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.44ecuf1PZWcq90VllZGb8wHaHa&pid=15.1",
+      "source_url": "https://www.jomashop.com/lattafa-asad-gift-set-fragrances-6290362341192.html",
+      "title": "Lattafa Asad Gift Set Fragrances 6290362341192 - Fragrances, Asad ...",
+      "provider": "web-ddgs",
+      "width": 2000,
+      "height": 2000,
+      "score": 80,
+      "token_coverage": 0.667,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/3; domínio=jomashop.com"
+    }
+  ]
+}

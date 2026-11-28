@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:30:43.285609+00:00",
+  "group_key": "importados|carolina herrera|ch edt fem",
+  "query": "\"CAROLINA HERRERA CH EDT FEM\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1255763/kit_carolina_herrera_ch_edt_feminino_100ml_5933_1_b0079e47e529f34fade6e99eb495416e.jpg",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.sAeeR-Up80-t5umetJVBbgHaHa&pid=15.1",
+      "source_url": "https://www.aumaperfumaria.com.br/perfumes/perfumes-femininos/kit-carolina-herrera-ch-edt-feminino-100ml",
+      "title": "Kit Carolina Herrera Ch Edt Feminino - 100ml - Auma Perfumaria I As ...",
+      "provider": "web-ddgs",
+      "width": 1100,
+      "height": 1100,
+      "score": 117,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=aumaperfumaria.com.br"
+    },
+    {
+      "image_url": "https://drogariaspacheco.vteximg.com.br/arquivos/ids/1882816-1000-1000/CH-Carolina-Herrera-Perfume-Feminino-EDT-30ml.jpg?v=639057397623300000",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.n1CzQs2j-fl-dAzl4fQE0AHaHa&pid=15.1",
+      "source_url": "https://www.drogariaspacheco.com.br/ch-carolina-herrera-perfume-feminino-edt-30ml-177012m230633mj1/p",
+      "title": "CH Carolina Herrera Perfume Feminino EDT 30ml - Drogarias Pacheco",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=drogariaspacheco.com.br"
+    },
+    {
+      "image_url": "https://precosnoparaguai.s3.amazonaws.com/product_images/79bd0341-51e6-4af1-bd94-6575a07b6818.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.OKuXX485ESCp_XrQ8o7-OwHaHa&pid=15.1",
+      "source_url": "https://precosnoparaguai.com.br/produto/perfume-carolina-herrera-ch-edt-100ml-femenino-69ed20325a564",
+      "title": "Perfume Carolina Herrera CH EDT 100ml - Femenino na loja La Petisquera ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=precosnoparaguai.com.br"
+    },
+    {
+      "image_url": "https://cdn.awsli.com.br/2500x2500/2429/2429224/produto/214736191/ch-cryg159vw2.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.AZ7RWptuLNgyBWhAOu-IVQHaHa&pid=15.1",
+      "source_url": "https://www.cosmeticosdaray.com.br/produto/caixa-tester-eau-de-toilette-ch-carolina-herrera-100ml-perfume-feminino-original.html",
+      "title": "Caixa Tester Eau de Toilette CH Carolina Herrera 100ml - Perfume ...",
+      "provider": "web-ddgs",
+      "width": 1000,
+      "height": 1000,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=2/2; domínio=cosmeticosdaray.com.br"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-28T16:21:52.682616+00:00",
+  "group_key": "arabes|maison al hambra|jardin de reve maison alhambra",
+  "query": "\"MAISON AL HAMBRA JARDIN DE REVÊ MAISON ALHAMBRA\" perfume frasco caixa",
+  "error": null,
+  "candidates": [
+    {
+      "image_url": "https://tasteperfumes.com/wp-content/uploads/Maison_Alhambra_Jardin_De_Reve_EDP_100ml.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.57xOJuxvVfgIO57Tuq_QJgHaHa&pid=15.1",
+      "source_url": "https://tasteperfumes.com/kvepalai/maison-alhambra-jardin-de-reve-edp-100-ml/",
+      "title": "Taste Perfumes | Maison Alhambra Jardin De Reve EDP 100 ml",
+      "provider": "web-ddgs",
+      "width": 1300,
+      "height": 1300,
+      "score": 103,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=tasteperfumes.com"
+    },
+    {
+      "image_url": "https://cl-cenco-pim-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/3840x0/filters:quality(75)/prd-cl/product-medias/8d7ee393-0454-4202-94b1-81a71bd67507/MK7BH485IE/MK7BH485IE-1/1770237020488-MK7BH485IE-1-1.jpg",
+      "thumbnail_url": "https://ts4.mm.bing.net/th?id=OIP.2bYtXmmQjvMjuQ4t3yyBYwHaHa&pid=15.1",
+      "source_url": "https://www.paris.cl/maison-alhambra-jardin-de-reve-edp-100-ml-mujer-MK7BH485IE.html",
+      "title": "Maison Alhambra Jardin De Reve EDP 100 ML Mujer Maison Alhambra | Paris.cl",
+      "provider": "web-ddgs",
+      "width": 1024,
+      "height": 1024,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=paris.cl"
+    },
+    {
+      "image_url": "https://images.tcdn.com.br/img/img_prod/1204040/perfume_rabe_jardin_de_rve_maison_alhambra_100ml_1_20251210141922_702b87bb4b1b.png",
+      "thumbnail_url": "https://ts1.mm.bing.net/th?id=OIP.RaOPZAm2q2S-TJsOKuqA9QHaHa&pid=15.1",
+      "source_url": "https://www.emporiohk.com.br/perfumes-importados/feminino/perfume-arabe-jardin-de-reve-maison-alhambra-100ml",
+      "title": "Perfume Árabe Jardin de Rêve Maison Alhambra 100ml - Fragrância ...",
+      "provider": "web-ddgs",
+      "width": 700,
+      "height": 700,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=emporiohk.com.br"
+    },
+    {
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_692807-MLC90941899667_082025-O-perfume-maison-alhambra-jardin-de-reve-edp-100ml.webp",
+      "thumbnail_url": "https://ts2.mm.bing.net/th?id=OIP.o1uaq_kwupThgqAUUGsQSAHaHa&pid=15.1",
+      "source_url": "https://articulo.mercadolibre.cl/MLC-1680923189-perfume-maison-alhambra-jardin-de-reve-edp-100ml-_JM",
+      "title": "Perfume Maison Alhambra Jardin De Reve Edp 100ml | Cuotas sin interés",
+      "provider": "web-ddgs",
+      "width": 500,
+      "height": 500,
+      "score": 95,
+      "token_coverage": 1.0,
+      "accepted_by_filter": true,
+      "reason": "marca=sim; modelo=3/3; domínio=articulo.mercadolibre.cl"
+    }
+  ]
+}
