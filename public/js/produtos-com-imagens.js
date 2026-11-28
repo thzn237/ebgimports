@@ -1052,6 +1052,13 @@ console.log(
     criarProdutoArabe(393, "BIDAYA", "HABIBI KING MASCULINO - BIDAYA", "100 ml", 299),
     criarProdutoArabe(394, "BIDAYA", "MAKTUB LA VIE UNISSEX - BIDAYA", "100 ml", 299)
   ];
+
+  console.log(
+  "TESTE PRODUTO CRIADO:",
+  ARABES.find(produto =>
+    produto.n.includes("9AM DIVE AFNAN")
+  )
+ );
   if (ARABES.length !== 393) {
     throw new Error(`Catálogo árabe completo incompleto: ${ARABES.length} de 393 produtos carregados.`);
   }
