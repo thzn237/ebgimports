@@ -67,9 +67,21 @@ function obterFotoProduto(marca, nome) {
     ["CAROLINA HERRERA", /^212 VIP ROSE EDP FEM(?:\s|$)/, "img/importado-12-carolina-herrera-212-vip-rose.jpg"]
   ];
   const resolverFotoImportado = (marca, nome) => {
-    const encontrado = FOTOS_IMPORTADOS.find(([marcaFoto, padrao]) => marcaFoto === marca && padrao.test(nome));
-    return encontrado ? encontrado[2] : criarPlaceholder(marca, nome);
-  };
+  const fotoAutomatica = obterFotoProduto(marca, nome);
+
+  if (fotoAutomatica) {
+    return fotoAutomatica;
+  }
+
+  const encontrado = FOTOS_IMPORTADOS.find(
+    ([marcaFoto, padrao]) =>
+      marcaFoto === marca && padrao.test(nome)
+  );
+
+  return encontrado
+    ? encontrado[2]
+    : criarPlaceholder(marca, nome);
+ };
   const obterTipo = nome => {
     if (/\b(COFFRET|KIT)\b/.test(nome)) return "Kit";
     if (/EXTRAIT DE PARFUM/.test(nome)) return "Extrait de Parfum";
@@ -595,10 +607,12 @@ function obterFotoProduto(marca, nome) {
     return "Perfume árabe";
   };
   const resolverFotoArabe = (marca, nome) => {
-    /*
-     * Não depende de variável externa: evita ReferenceError durante o carregamento
-     * e mantém fotos específicas apenas quando o arquivo correspondente existe.
-     */
+      const fotoAutomatica = obterFotoProduto(marca, nome);
+
+      if (fotoAutomatica) {
+       return fotoAutomatica;
+      }
+    
     switch (`${marca}|${nome}`) {
       case "LATTAFA|FAKHAR BLACK MAN LATTAFA MASCULINO":
         return "img/arabe-01-lattafa-fakhar-lattafa-black.jpg";
