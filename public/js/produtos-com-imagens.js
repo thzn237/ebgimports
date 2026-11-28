@@ -14,6 +14,11 @@ function obterFotoProduto(marca, nome) {
   const normalizarFoto = (valor) => String(valor ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
   return FOTOS_PRODUTOS[`${normalizarFoto(marca)}|${normalizarFoto(nome)}`] || null;
 }
+
+console.log(
+  "TESTE FOTO AUTOMATICA:",
+  obterFotoProduto("AFNAN", "9AM DIVE AFNAN")
+);
 /* EBG_IMAGE_MAP_END */
 
 
