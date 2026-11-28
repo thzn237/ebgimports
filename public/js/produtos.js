@@ -557,7 +557,7 @@
     criarProdutoImportado("YVES SAINT LAURENT", "Y INTENSE MASC", "100 ml", 755),
     criarProdutoImportado("YVES SAINT LAURENT", "Y LE PARFUM MASC", "100 ml", 820)
   ];
-  /* Catálogo árabe completo: 9 anteriores + 393 linhas da planilha. */
+  /* Catálogo árabe completo: 393 produtos da planilha atual. */
   /* Catálogo árabe reconciliado linha a linha com Lista perfumes Arabe.xlsx. */
   const obterGeneroArabe = nome => {
     if (/\bUNISSEX\b/.test(nome)) return "Unissex";
