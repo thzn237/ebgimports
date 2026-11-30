@@ -577,31 +577,8 @@
     return "Perfume árabe";
   };
   const resolverFotoArabe = (marca, nome) => {
-    /*
-     * Não depende de variável externa: evita ReferenceError durante o carregamento
-     * e mantém fotos específicas apenas quando o arquivo correspondente existe.
-     */
-    switch (`${marca}|${nome}`) {
-      case "LATTAFA|FAKHAR BLACK MAN LATTAFA MASCULINO":
-        return "img/arabe-01-lattafa-fakhar-lattafa-black.jpg";
-      case "LATTAFA|ASAD PRETO LATTAFA MASCULINO":
-        return "img/arabe-02-lattafa-asad-tradicional.jpg";
-      case "LATTAFA|ASAD ELIXIR LATTAFA":
-        return "img/arabe-04-lattafa-asad-elixir.jpg";
-      case "FRENCH AVENUE|FRENCH AVENUE VULCAN FEU":
-        return "img/arabe-05-french-avenue-vulcan-feu.jpg";
-      case "FRENCH AVENUE|FRENCH AVENUE LIQUID BRUN":
-        return "img/arabe-06-french-avenue-liquid-brun.jpg";
-      case "ARMAF|CLUB DE NUIT INTENSE MAN EDT ARMAF MASCULINO":
-        return "img/arabe-07-armaf-club-de-nuit-intense-man.jpg";
-      case "ARMAF|CLUB DE NUIT ICONIC ARMAF MASCULINO":
-        return "img/arabe-08-armaf-club-de-nuit-iconic.jpg";
-      case "ARMAF|CLUB DE NUIT URBAN ARMAF MASCULINO":
-        return "img/arabe-09-armaf-club-de-nuit-urban-man-elixir.jpg";
-      default:
-        return criarPlaceholder(marca, nome);
-    }
-  };
+  return obterFotoProduto(marca, nome) || criarPlaceholder(marca, nome);
+ };
   const criarProdutoArabe = (linhaPlanilha, marca, nome, volume, preco) => {
     const nomeCatalogo = volume ? `${nome} — ${volume}` : nome;
     const tipo = obterTipoArabe(nome);
