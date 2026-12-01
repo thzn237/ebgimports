@@ -1199,3 +1199,25 @@
     iniciar();
   }
 })();
+
+const menuMobileBtn = document.querySelector(".menu-mobile-btn");
+const menuPrincipal = document.querySelector("#menu-principal");
+
+if (menuMobileBtn && menuPrincipal) {
+  menuMobileBtn.addEventListener("click", () => {
+    const aberto = menuPrincipal.classList.toggle("menu-aberto");
+
+    menuMobileBtn.classList.toggle("ativo", aberto);
+    menuMobileBtn.setAttribute("aria-expanded", String(aberto));
+  });
+
+  menuPrincipal.addEventListener("click", (event) => {
+    const link = event.target.closest("a");
+
+    if (!link || window.innerWidth > 768) return;
+
+    menuPrincipal.classList.remove("menu-aberto");
+    menuMobileBtn.classList.remove("ativo");
+    menuMobileBtn.setAttribute("aria-expanded", "false");
+  });
+}
