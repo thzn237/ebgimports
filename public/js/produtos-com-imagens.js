@@ -260,7 +260,7 @@ const FOTOS_PRODUTOS = Object.freeze({
   "carolina herrera|good girl bowtastic edp fem laco no sapato": "img/importados/carolina-herrera-good-girl-bowtastic-edp-fem-laco-no-sapato.webp",
   "carolina herrera|good girl edp fem": "img/importados/carolina-herrera-good-girl-edp-fem.webp",
   "coach|coach woman edp fem": "img/importados/coach-coach-woman-edp-fem.webp",
-  "dolce and gabbana|the one edp masc": "img/importados/dolce-and-gabbana-the-one-edp-masc.webp",
+  "dolce gabbana|the one edp masc": "img/importados/dolce-and-gabbana-the-one-edp-masc.webp",
   "giorgio armani|acqua di gio intense edp masc": "img/importados/giorgio-armani-acqua-di-gio-intense-edp-masc.webp",
   "giorgio armani|acqua di gio parfum": "img/importados/giorgio-armani-acqua-di-gio-parfum.webp",
   "giorgio armani|acqua di gio profondo edp masc": "img/importados/giorgio-armani-acqua-di-gio-profondo-edp-masc.webp",
@@ -273,8 +273,8 @@ const FOTOS_PRODUTOS = Object.freeze({
   "giorgio armani|my way edp fem validade ate 07 2027": "img/importados/giorgio-armani-my-way-edp-fem-validade-ate-07-2027.webp",
   "giorgio armani|my way edp fem validade ate 11 2027": "img/importados/giorgio-armani-my-way-edp-fem-validade-ate-11-2027.webp",
   "giorgio armani|si edp fem": "img/importados/giorgio-armani-si-edp-fem.webp",
-  "giorgio armani|si intense edp fem": "img/importados/giorgio-armani-si-intense-edp-fem.webp",
   "giorgio armani|si intense edp fem validade ate 11 2027": "img/importados/giorgio-armani-si-intense-edp-fem-validade-ate-11-2027.webp",
+  "giorgio armani|si intense edp fem": "img/importados/giorgio-armani-si-intense-edp-fem.webp",
   "giorgio armani|stronger with you parfum masc": "img/importados/giorgio-armani-stronger-with-you-parfum-masc.webp",
   "givenchy|amarige edp fem": "img/importados/givenchy-amarige-edp-fem.webp",
   "givenchy|ange ou demon edp fem": "img/importados/givenchy-ange-ou-demon-edp-fem.webp",
@@ -352,7 +352,7 @@ const FOTOS_PRODUTOS = Object.freeze({
   "yves saint laurent|libre edp fem": "img/importados/yves-saint-laurent-libre-edp-fem.webp",
   "yves saint laurent|myslf edp masc": "img/importados/yves-saint-laurent-myslf-edp-masc.webp",
   "yves saint laurent|y edt masc": "img/importados/yves-saint-laurent-y-edt-masc.webp",
-  "yves saint laurent|y intense masc": "img/importados/yves-saint-laurent-y-intense-masc.webp"
+  "yves saint laurent|y intense masc": "img/importados/yves-saint-laurent-y-intense-masc.webp",
 });
 function obterFotoProduto(marca, nome) {
   const normalizarFoto = (valor) => String(valor ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
@@ -396,24 +396,10 @@ function obterFotoProduto(marca, nome) {
     </svg>`;
     return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
   };
-  const FOTOS_IMPORTADOS = [
-    ["CAROLINA HERRERA", /^212 VIP BLACK(?:\s|$)/, "img/importado-01-carolina-herrera-212-vip-black.jpg"],
-    ["CAROLINA HERRERA", /^GOOD GIRL EDP FEM(?:\s|$)/, "img/importado-02-carolina-herrera-good-girl.jpg"],
-    ["MOSCHINO", /^TOY BOY EDP MASC(?:\s|$)/, "img/importado-03-moschino-toy-boy.jpg"],
-    ["JEAN PAUL GAULTIER", /^LE MALE LE PARFUM MASC(?:\s|$)/, "img/importado-04-jean-paul-gaultier-le-male-le-parfum.jpg"],
-    ["RABANNE", /^MILLION GOLD FOR HER EDP FEM(?:\s|$)/, "img/importado-05-rabanne-million-gold-for-her.jpg"],
-    ["JEAN PAUL GAULTIER", /^SCANDAL EDP FEM(?:\s|$)/, "img/importado-06-jean-paul-gaultier-scandal.jpg"],
-    ["JEAN PAUL GAULTIER", /^SCANDAL EDT MASC(?:\s|$)/, "img/importado-07-jean-paul-gaultier-scandal-pour-homme.jpg"],
-    ["PRADA", /^PARADOXE EDP FEM(?:\s|$)/, "img/importado-08-prada-paradoxe.jpg"],
-    ["RABANNE", /^FAME EDP FEM(?:\s|$)/, "img/importado-09-rabanne-fame.jpg"],
-    ["RABANNE", /^PHANTOM EDT MASC(?:\s|$)/, "img/importado-10-rabanne-phantom.jpg"],
-    ["CAROLINA HERRERA", /^212 VIP EDT MASC(?:\s|$)/, "img/importado-11-carolina-herrera-212-vip-men.jpg"],
-    ["CAROLINA HERRERA", /^212 VIP ROSE EDP FEM(?:\s|$)/, "img/importado-12-carolina-herrera-212-vip-rose.jpg"]
-  ];
   const resolverFotoImportado = (marca, nome) => {
-    const encontrado = FOTOS_IMPORTADOS.find(([marcaFoto, padrao]) => marcaFoto === marca && padrao.test(nome));
-    return encontrado ? encontrado[2] : criarPlaceholder(marca, nome);
-  };
+  return obterFotoProduto(marca, nome) || criarPlaceholder(marca, nome);
+ };
+
   const obterTipo = nome => {
     if (/\b(COFFRET|KIT)\b/.test(nome)) return "Kit";
     if (/EXTRAIT DE PARFUM/.test(nome)) return "Extrait de Parfum";
