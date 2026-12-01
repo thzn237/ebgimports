@@ -1291,3 +1291,32 @@ nav a span {
   }
 
 }
+
+/* ==================================
+   EBG - TRANSICAO ENTRE ABAS
+   ================================== */
+
+.aba:not([hidden]) {
+  animation: ebgEntradaAba 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes ebgEntradaAba {
+  0% {
+    opacity: 0;
+    transform: translateY(18px) scale(0.99);
+    filter: blur(3px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+/* Acessibilidade */
+@media (prefers-reduced-motion: reduce) {
+  .aba:not([hidden]) {
+    animation: none;
+  }
+}
