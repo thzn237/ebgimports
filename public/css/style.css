@@ -1321,6 +1321,10 @@ nav a span {
   }
 }
 
+/* ============================
+   MENU MOBILE EBG
+   ============================ */
+
 .menu-mobile-btn {
   display: none;
 }
@@ -1338,44 +1342,72 @@ nav a span {
     justify-content: center;
     gap: 5px;
 
-    background: transparent;
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 10px;
+    background: #0b1a2b;
+    border: 1px solid rgba(245, 196, 37, 0.45);
+    border-radius: 8px;
     cursor: pointer;
+
+    position: relative;
+    z-index: 1001;
   }
 
   .menu-mobile-btn span {
     display: block;
-    width: 100%;
+    width: 22px;
     height: 2px;
     background: #f5c425;
     border-radius: 2px;
-    transition: transform .25s ease, opacity .25s ease;
+    transition:
+      transform 0.25s ease,
+      opacity 0.25s ease;
   }
 
+  /* ESCONDE A NAVEGACAO ANTIGA NO MOBILE */
   #menu-principal {
-    display: none;
+    display: none !important;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+
     width: 100%;
+    padding: 10px 16px 16px;
+
     flex-direction: column;
     align-items: stretch;
     gap: 0;
+
+    background: #071626;
+    border-top: 1px solid rgba(245, 196, 37, 0.2);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.35);
+
     overflow: hidden;
+    z-index: 1000;
   }
 
+  /* APARECE SOMENTE QUANDO CLICAR */
   #menu-principal.menu-aberto {
-    display: flex;
-    animation: abrirMenu .25s ease;
+    display: flex !important;
+    animation: abrirMenuEBG 0.25s ease;
   }
 
   #menu-principal a {
     display: block;
     width: 100%;
-    padding: 14px 18px;
+    padding: 14px 10px;
+
+    color: #fff;
+    text-align: left;
+    white-space: normal;
 
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-
-    white-space: normal;
   }
+
+  #menu-principal a:last-child {
+    border-bottom: 0;
+  }
+
+  /* X QUANDO ABERTO */
 
   .menu-mobile-btn.ativo span:nth-child(1) {
     transform: translateY(7px) rotate(45deg);
@@ -1389,10 +1421,10 @@ nav a span {
     transform: translateY(-7px) rotate(-45deg);
   }
 
-  @keyframes abrirMenu {
+  @keyframes abrirMenuEBG {
     from {
       opacity: 0;
-      transform: translateY(-8px);
+      transform: translateY(-10px);
     }
 
     to {
