@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | EBG Imports</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #101010;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    .login-box {
+      width: 100%;
+      max-width: 400px;
+      padding: 40px 30px;
+      background: #1b1b1b;
+      border: 1px solid #333;
+      border-radius: 16px;
+    }
+
+    h1 {
+      text-align: center;
+      letter-spacing: 3px;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #aaa;
+      margin-bottom: 35px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    input {
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 20px;
+      border: 1px solid #444;
+      border-radius: 8px;
+      background: #111;
+      color: white;
+      font-size: 15px;
+    }
+
+    input:focus {
+      outline: 2px solid #c9a86a;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 8px;
+      background: #c9a86a;
+      color: #111;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover { background: #e0bd7b; }
+    button:disabled { opacity: .6; cursor: wait; }
+
+    #mensagem {
+      text-align: center;
+      margin-top: 18px;
+      color: #ff8585;
+      min-height: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="login-box">
+    <h1>EBG IMPORTS</h1>
+    <p class="subtitle">Painel Administrativo</p>
+
+    <form id="loginForm">
+      <label for="usuario">Usuário</label>
+      <input id="usuario" type="text" required autocomplete="username">
+
+      <label for="senha">Senha</label>
+      <input id="senha" type="password" required autocomplete="current-password">
+
+      <button id="entrar" type="submit">Entrar</button>
+    </form>
+
+    <p id="mensagem" role="status" aria-live="polite"></p>
+  </main>
+
+  <script>
+    const form = document.getElementById("loginForm");
+    const mensagem = document.getElementById("mensagem");
+    const botao = document.getElementById("entrar");
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+
+      mensagem.textContent = "";
+      botao.disabled = true;
+
+      try {
+        const resposta = await fetch("/api/admin/login", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          credentials: "same-origin",
+          body: JSON.stringify({
+            usuario: document.getElementById("usuario").value,
+            senha: document.getElementById("senha").value
+          })
+        });
+
+        const dados = await resposta.json();
+
+        if (!resposta.ok) {
+          throw new Error(dados.erro || "Erro ao entrar.");
+        }
+
+        window.location.href = "/admin/";
+      } catch (erro) {
+        mensagem.textContent = erro.message;
+      } finally {
+        botao.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
