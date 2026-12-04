@@ -1,3 +1,4 @@
+
 "use strict";
 /* =========================================================
    EBG IMPORTS
@@ -7,7 +8,7 @@
    - Modal de detalhes
    - Checkout Pro do Mercado Pago
 ========================================================= */
-(() => {
+(async () => {
   /* =======================================================
      1. CONFIGURAÇÕES
   ======================================================= */
@@ -15,6 +16,7 @@
     instagramUrl:
       "https://www.instagram.com/ebg_imports?utm_source=ig_web_button_share_sheet&xtok=ZDNlZDc0MzIxNw==",
     checkoutEndpoint: "/api/checkout",
+    catalogoEndpoint: "/api/catalogo",
     storageCart: "ebg_cart",
     storageOrder: "ebg_pedido"
   };
@@ -47,7 +49,28 @@
          precoPadrao: 0
        };
   ======================================================= */
-  const CATALOGO = window.EBG_CATALOGO;
+  async function carregarCatalogoAtual() {
+    try {
+      const resposta = await fetch(CONFIG.catalogoEndpoint, {
+        headers: { Accept: "application/json" },
+        cache: "no-store"
+      });
+      if (!resposta.ok) throw new Error("Catálogo indisponível");
+      const catalogo = await resposta.json();
+      if (!Array.isArray(catalogo.importados) || !Array.isArray(catalogo.arabes)) {
+        throw new Error("Formato de catálogo inválido");
+      }
+      window.EBG_CATALOGO = catalogo;
+      return catalogo;
+    } catch (erro) {
+      if (window.EBG_CATALOGO && typeof window.EBG_CATALOGO === "object") {
+        console.warn("Usando o catálogo local porque a API não respondeu.", erro);
+        return window.EBG_CATALOGO;
+      }
+      throw erro;
+    }
+  }
+  const CATALOGO = await carregarCatalogoAtual();
   if (!CATALOGO || typeof CATALOGO !== "object") {
     throw new Error(
       "O catálogo não foi carregado. Verifique se produtos.js está antes de script.js no index.html."
@@ -66,7 +89,7 @@
     const nome = String(produtoOriginal.n ?? "").trim();
     const marca = String(produtoOriginal.m ?? "").trim();
     if (!nome || !marca) return null;
-    const id = `${marca}|${nome}`;
+    const id = String(produtoOriginal.id ?? "").trim() || `${marca}|${nome}`;
     const precoInformado = Number(
       PRECOS[id] ??
         PRECOS[nome] ??
@@ -407,7 +430,6 @@
   function estaNoMobile() {
    return MEDIA_MOBILE.matches;
   }
-
   function reiniciarPaginacaoProdutos() {
    quantidadeProdutosVisiveis = PRODUTOS_POR_PAGINA_MOBILE;
   }
@@ -418,13 +440,10 @@
       : TODOS.filter(
           produto => produto.categoria === filtroAtual
         );
-
   const busca = normalizarBusca(termoBusca);
-
   if (!busca) {
     return produtosDaCategoria;
   }
-
   return produtosDaCategoria.filter(produto => {
     const conteudoPesquisavel = normalizarBusca([
       produto.m,
@@ -432,40 +451,32 @@
       produto.s,
       produto.categoria
     ].join(" "));
-
     return conteudoPesquisavel.includes(busca);
   });
  }
   function renderizarProdutos() {
   if (!elementos.produtos) return;
-
   const produtosEncontrados = produtosFiltrados();
-
   if (!produtosEncontrados.length) {
     elementos.produtos.innerHTML = `
       <div class="busca-sem-resultados">
         <h3>Nenhum perfume encontrado</h3>
-
         <p class="mut">
           Tente pesquisar por outro nome, marca ou volume.
         </p>
       </div>
     `;
-
     return;
   }
-
   const produtosExibidos = estaNoMobile()
     ? produtosEncontrados.slice(0, quantidadeProdutosVisiveis)
     : produtosEncontrados;
-
   const cardsHTML = produtosExibidos
     .map(produto => {
       const nome = escaparHTML(produto.n);
       const marca = escaparHTML(produto.m);
       const id = escaparHTML(produto.id);
       const foto = escaparHTML(produto.foto);
-
       return `
         <article class="prod">
           <img
@@ -474,16 +485,12 @@
             loading="lazy"
             decoding="async"
           >
-
           <div>
             <small>${marca}</small>
-
             <b>${nome}</b>
-
             <span class="pr">
               ${moeda(produto.preco)}
             </span>
-
             <button
               type="button"
               class="btn vazado"
@@ -491,7 +498,6 @@
             >
               Ver detalhes
             </button>
-
             <button
               type="button"
               class="btn js-add"
@@ -504,11 +510,9 @@
       `;
     })
     .join("");
-
   const aindaTemProdutos =
     estaNoMobile() &&
     produtosExibidos.length < produtosEncontrados.length;
-
   const carregarMaisHTML = aindaTemProdutos
     ? `
       <div class="carregar-mais-produtos">
@@ -516,7 +520,6 @@
           Exibindo ${produtosExibidos.length} de
           ${produtosEncontrados.length} perfumes
         </p>
-
         <button
           type="button"
           class="btn vazado"
@@ -527,7 +530,6 @@
       </div>
     `
     : "";
-
   elementos.produtos.innerHTML =
     cardsHTML + carregarMaisHTML;
  }
@@ -1037,25 +1039,19 @@
   function configurarBuscaGlobal() {
   const campoBusca =
     document.getElementById("busca-global");
-
   if (!campoBusca) return;
-
   campoBusca.addEventListener("input", evento => {
     termoBusca = evento.target.value;
-
     reiniciarPaginacaoProdutos();
     renderizarProdutos();
   });
-
   campoBusca.addEventListener("search", evento => {
     termoBusca = evento.target.value;
-
     reiniciarPaginacaoProdutos();
     renderizarProdutos();
   });
  }
-  
- 
+
   /* =======================================================
      14. EVENTOS
   ======================================================= */
@@ -1063,13 +1059,11 @@
     const alvo = evento.target instanceof Element ? evento.target : null;
     if (!alvo) return;
     const carregarMais = alvo.closest("#carregar-mais-produtos");
-
     if (carregarMais) {
       quantidadeProdutosVisiveis += PRODUTOS_POR_PAGINA_MOBILE;
       renderizarProdutos();
       return;
     }
-
     const fecharProdutoBotao = alvo.closest("#produto-modal-fechar");
     if (
       fecharProdutoBotao ||
@@ -1117,7 +1111,7 @@
           : filtro.dataset.f === "a"
             ? "arabe"
             : "todos";
-       reiniciarPaginacaoProdutos();      
+       reiniciarPaginacaoProdutos();
       document.querySelectorAll("[data-f]").forEach(botao => {
         botao.setAttribute("aria-pressed", String(botao === filtro));
       });
@@ -1198,24 +1192,24 @@
   } else {
     iniciar();
   }
-})();
-
+})().catch(erro => {
+  console.error("Não foi possível iniciar a loja:", erro);
+  const container = document.getElementById("prods");
+  if (container) {
+    container.innerHTML = "<p class=\"mut\">Não foi possível carregar o catálogo. Atualize a página em instantes.</p>";
+  }
+});
 const menuMobileBtn = document.querySelector(".menu-mobile-btn");
 const menuPrincipal = document.querySelector("#menu-principal");
-
 if (menuMobileBtn && menuPrincipal) {
   menuMobileBtn.addEventListener("click", () => {
     const aberto = menuPrincipal.classList.toggle("menu-aberto");
-
     menuMobileBtn.classList.toggle("ativo", aberto);
     menuMobileBtn.setAttribute("aria-expanded", String(aberto));
   });
-
   menuPrincipal.addEventListener("click", (event) => {
     const link = event.target.closest("a");
-
     if (!link || window.innerWidth > 768) return;
-
     menuPrincipal.classList.remove("menu-aberto");
     menuMobileBtn.classList.remove("ativo");
     menuMobileBtn.setAttribute("aria-expanded", "false");

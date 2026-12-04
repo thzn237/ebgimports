@@ -4,6 +4,9 @@ import express from "express";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { randomUUID } from "node:crypto";
+import fs from "node:fs";
+import session from "express-session";
+import adminRoutes from "./routes/adminRoutes.js";
 /* =========================================================
    EBG IMPORTS
    Servidor Node.js para Hostinger
@@ -22,7 +25,17 @@ import { randomUUID } from "node:crypto";
 const app = express();
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+try {
+  if (typeof process.loadEnvFile === "function") {
+    process.loadEnvFile(path.join(__dirname, ".env"));
+  }
+} catch {
+  // Em produção, as variáveis podem ser fornecidas diretamente pela hospedagem.
+}
 const PUBLIC_DIR = path.join(__dirname, "public");
+const CATALOGO_PATH = process.env.CATALOGO_PATH
+  ? path.resolve(process.env.CATALOGO_PATH)
+  : path.join(__dirname, "data", "produtos.json");
 const PORT = Number(process.env.PORT) || 3000;
 const MERCADO_PAGO_ORDERS_URL =
   "https://api.mercadopago.com/v1/orders";
@@ -39,7 +52,7 @@ const TIMEOUT_MERCADO_PAGO_MS = 15_000;
      "q": 1
    }
 ========================================================= */
-const CATALOGO = Object.freeze({
+const CATALOGO_PADRAO = Object.freeze({
   "ANIMALE|ANIMALE ANIMALE EDT MASC — 200 ml": Object.freeze({
     nome: "ANIMALE ANIMALE EDT MASC — 200 ml",
     marca: "ANIMALE",
@@ -2355,2758 +2368,1970 @@ const CATALOGO = Object.freeze({
     marca: "YVES SAINT LAURENT",
     preco: 820
   }),
-  
-
   "AFNAN|SUPREMACY COLLECTORS AFNAN — 100 ml": Object.freeze({
     nome: "SUPREMACY COLLECTORS AFNAN — 100 ml",
     marca: "AFNAN",
-    preco: 489,
-    linhaPlanilha: 2,
-    categoria: "Árabes"
+    preco: 489
   }),
   "AFNAN|KIT 9PM REBEL 3PCS AFNAN": Object.freeze({
     nome: "KIT 9PM REBEL 3PCS AFNAN",
     marca: "AFNAN",
-    preco: 450,
-    linhaPlanilha: 3,
-    categoria: "Árabes"
+    preco: 450
   }),
   "AFNAN|NIGHT OUT 9PM AFNAN — 100 ml": Object.freeze({
     nome: "NIGHT OUT 9PM AFNAN — 100 ml",
     marca: "AFNAN",
-    preco: 419,
-    linhaPlanilha: 4,
-    categoria: "Árabes"
+    preco: 419
   }),
   "AFNAN|REBEL 9PM AFNAN — 100 ml": Object.freeze({
     nome: "REBEL 9PM AFNAN — 100 ml",
     marca: "AFNAN",
-    preco: 379,
-    linhaPlanilha: 5,
-    categoria: "Árabes"
+    preco: 379
   }),
   "AFNAN|9AM DIVE AFNAN — 150 ml": Object.freeze({
     nome: "9AM DIVE AFNAN — 150 ml",
     marca: "AFNAN",
-    preco: 360,
-    linhaPlanilha: 6,
-    categoria: "Árabes"
+    preco: 360
   }),
   "AFNAN|9PM ELIXIR MASCULINO AFNAN — 100 ml": Object.freeze({
     nome: "9PM ELIXIR MASCULINO AFNAN — 100 ml",
     marca: "AFNAN",
-    preco: 350,
-    linhaPlanilha: 7,
-    categoria: "Árabes"
+    preco: 350
   }),
   "AFNAN|9AM POUR FEMME AFNAN — 100 ml": Object.freeze({
     nome: "9AM POUR FEMME AFNAN — 100 ml",
     marca: "AFNAN",
-    preco: 320,
-    linhaPlanilha: 8,
-    categoria: "Árabes"
+    preco: 320
   }),
   "AFNAN|9AM DIVE AFNAN UNISSEX — 100 ml": Object.freeze({
     nome: "9AM DIVE AFNAN UNISSEX — 100 ml",
     marca: "AFNAN",
-    preco: 310,
-    linhaPlanilha: 9,
-    categoria: "Árabes"
+    preco: 310
   }),
   "AFNAN|9PM POUR FEMME AFNAN — 100 ml": Object.freeze({
     nome: "9PM POUR FEMME AFNAN — 100 ml",
     marca: "AFNAN",
-    preco: 310,
-    linhaPlanilha: 10,
-    categoria: "Árabes"
+    preco: 310
   }),
   "AL WATANIAH|AL WATANIAH ELIXIR ATTAR AL WESAL — 100 ml": Object.freeze({
     nome: "AL WATANIAH ELIXIR ATTAR AL WESAL — 100 ml",
     marca: "AL WATANIAH",
-    preco: 329,
-    linhaPlanilha: 11,
-    categoria: "Árabes"
+    preco: 329
   }),
   "AL WATANIAH|AL WATANIAH GARDENIA SHAGAF AL WARD — 100 ml": Object.freeze({
     nome: "AL WATANIAH GARDENIA SHAGAF AL WARD — 100 ml",
     marca: "AL WATANIAH",
-    preco: 329,
-    linhaPlanilha: 12,
-    categoria: "Árabes"
+    preco: 329
   }),
   "AL WATANIAH|AL DAIEM AL WATANIAH — 75 ml": Object.freeze({
     nome: "AL DAIEM AL WATANIAH — 75 ml",
     marca: "AL WATANIAH",
-    preco: 310,
-    linhaPlanilha: 13,
-    categoria: "Árabes"
+    preco: 310
   }),
   "AL WATANIAH|SABAH AL WARD VALENTINE AL WATANIAH — 100 ml": Object.freeze({
     nome: "SABAH AL WARD VALENTINE AL WATANIAH — 100 ml",
     marca: "AL WATANIAH",
-    preco: 279,
-    linhaPlanilha: 14,
-    categoria: "Árabes"
+    preco: 279
   }),
   "AL WATANIAH|ATTAR AL WESAL AL WATANIAH — 100 ml": Object.freeze({
     nome: "ATTAR AL WESAL AL WATANIAH — 100 ml",
     marca: "AL WATANIAH",
-    preco: 269,
-    linhaPlanilha: 15,
-    categoria: "Árabes"
+    preco: 269
   }),
   "AL WATANIAH|SABAH DELILAH AL WARD AL WATANIAH — 100 ml": Object.freeze({
     nome: "SABAH DELILAH AL WARD AL WATANIAH — 100 ml",
     marca: "AL WATANIAH",
-    preco: 269,
-    linhaPlanilha: 16,
-    categoria: "Árabes"
+    preco: 269
   }),
   "AL WATANIAH|WATANI PINK AL WATANIAH — 100 ml": Object.freeze({
     nome: "WATANI PINK AL WATANIAH — 100 ml",
     marca: "AL WATANIAH",
-    preco: 269,
-    linhaPlanilha: 17,
-    categoria: "Árabes"
+    preco: 269
   }),
   "AL WATANIAH|SABAH AL WARD FEMININO AL WATANIAH — 100 ml": Object.freeze({
     nome: "SABAH AL WARD FEMININO AL WATANIAH — 100 ml",
     marca: "AL WATANIAH",
-    preco: 259,
-    linhaPlanilha: 18,
-    categoria: "Árabes"
+    preco: 259
   }),
   "AL WATANIAH|AL WATANIAH EQAAB — 100 ml": Object.freeze({
     nome: "AL WATANIAH EQAAB — 100 ml",
     marca: "AL WATANIAH",
-    preco: 250,
-    linhaPlanilha: 19,
-    categoria: "Árabes"
+    preco: 250
   }),
   "AL WATANIAH|OUD MISTERY INTENSE AL WATANIAH — 100 ml": Object.freeze({
     nome: "OUD MISTERY INTENSE AL WATANIAH — 100 ml",
     marca: "AL WATANIAH",
-    preco: 249,
-    linhaPlanilha: 20,
-    categoria: "Árabes"
+    preco: 249
   }),
   "AL WATANIAH|SHAGAF AL WARD FEMININO AL WATANIAH — 100 ml": Object.freeze({
     nome: "SHAGAF AL WARD FEMININO AL WATANIAH — 100 ml",
     marca: "AL WATANIAH",
-    preco: 249,
-    linhaPlanilha: 21,
-    categoria: "Árabes"
+    preco: 249
   }),
   "AL WATANIAH|WATANI AL WATANIAH FEMININO — 100 ml": Object.freeze({
     nome: "WATANI AL WATANIAH FEMININO — 100 ml",
     marca: "AL WATANIAH",
-    preco: 249,
-    linhaPlanilha: 22,
-    categoria: "Árabes"
+    preco: 249
   }),
   "AL WATANIAH|TAHAANI AL WATANIAH — 100 ml": Object.freeze({
     nome: "TAHAANI AL WATANIAH — 100 ml",
     marca: "AL WATANIAH",
-    preco: 240,
-    linhaPlanilha: 23,
-    categoria: "Árabes"
+    preco: 240
   }),
   "AL WATANIAH|AMEERATI UNISSEX AL WATANIAH — 100 ml": Object.freeze({
     nome: "AMEERATI UNISSEX AL WATANIAH — 100 ml",
     marca: "AL WATANIAH",
-    preco: 239,
-    linhaPlanilha: 24,
-    categoria: "Árabes"
+    preco: 239
   }),
   "AL WATANIAH|DURRAT AL AROOS FEMININO AL WATANIAH — 85 ml": Object.freeze({
     nome: "DURRAT AL AROOS FEMININO AL WATANIAH — 85 ml",
     marca: "AL WATANIAH",
-    preco: 229,
-    linhaPlanilha: 25,
-    categoria: "Árabes"
+    preco: 229
   }),
   "AL WATANIAH|OLEO AMEERATI AL WATANIAH — 12 ml": Object.freeze({
     nome: "OLEO AMEERATI AL WATANIAH — 12 ml",
     marca: "AL WATANIAH",
-    preco: 229,
-    linhaPlanilha: 26,
-    categoria: "Árabes"
+    preco: 229
   }),
   "AL WATANIAH|OLEO AMNIA AL WATANIAH — 12 ml": Object.freeze({
     nome: "OLEO AMNIA AL WATANIAH — 12 ml",
     marca: "AL WATANIAH",
-    preco: 229,
-    linhaPlanilha: 27,
-    categoria: "Árabes"
+    preco: 229
   }),
   "AL WATANIAH|OLEO ATTAR AL WESAL AL WATANIAH — 12 ml": Object.freeze({
     nome: "OLEO ATTAR AL WESAL AL WATANIAH — 12 ml",
     marca: "AL WATANIAH",
-    preco: 229,
-    linhaPlanilha: 28,
-    categoria: "Árabes"
+    preco: 229
   }),
   "AL WATANIAH|OLEO SHAGAF AL WARD AL WATANIAH — 12 ml": Object.freeze({
     nome: "OLEO SHAGAF AL WARD AL WATANIAH — 12 ml",
     marca: "AL WATANIAH",
-    preco: 229,
-    linhaPlanilha: 29,
-    categoria: "Árabes"
+    preco: 229
   }),
   "AL WATANIAH|TESTER ATTAR AL WESAL — 100 ml": Object.freeze({
     nome: "TESTER ATTAR AL WESAL — 100 ml",
     marca: "AL WATANIAH",
-    preco: 229,
-    linhaPlanilha: 30,
-    categoria: "Árabes"
+    preco: 229
   }),
   "AL WATANIAH|TESTER SABAH AL WARD — 100 ml": Object.freeze({
     nome: "TESTER SABAH AL WARD — 100 ml",
     marca: "AL WATANIAH",
-    preco: 229,
-    linhaPlanilha: 31,
-    categoria: "Árabes"
+    preco: 229
   }),
   "AL WATANIAH|TESTER WATANI PINK ALWATANIAH — 100 ml": Object.freeze({
     nome: "TESTER WATANI PINK ALWATANIAH — 100 ml",
     marca: "AL WATANIAH",
-    preco: 229,
-    linhaPlanilha: 32,
-    categoria: "Árabes"
+    preco: 229
   }),
   "AL WATANIAH|WATANI NOIR AL WATANIAH — 100 ml": Object.freeze({
     nome: "WATANI NOIR AL WATANIAH — 100 ml",
     marca: "AL WATANIAH",
-    preco: 220,
-    linhaPlanilha: 33,
-    categoria: "Árabes"
+    preco: 220
   }),
   "AL WATANIAH|GRAPHITE AL WATANIAH — 100 ml": Object.freeze({
     nome: "GRAPHITE AL WATANIAH — 100 ml",
     marca: "AL WATANIAH",
-    preco: 219,
-    linhaPlanilha: 34,
-    categoria: "Árabes"
+    preco: 219
   }),
   "AL WATANIAH|AL WATANIAH BODY MIST SABAH AL WARD — 250 ml": Object.freeze({
     nome: "AL WATANIAH BODY MIST SABAH AL WARD — 250 ml",
     marca: "AL WATANIAH",
-    preco: 175,
-    linhaPlanilha: 35,
-    categoria: "Árabes"
+    preco: 175
   }),
   "AL WATANIAH|BODY MIST SHAGAF AL WARD ALWATANIAH — 250 ml": Object.freeze({
     nome: "BODY MIST SHAGAF AL WARD ALWATANIAH — 250 ml",
     marca: "AL WATANIAH",
-    preco: 175,
-    linhaPlanilha: 36,
-    categoria: "Árabes"
+    preco: 175
   }),
   "AL WATANIAH|BODY MIST WATANI AL WATANIAH — 250 ml": Object.freeze({
     nome: "BODY MIST WATANI AL WATANIAH — 250 ml",
     marca: "AL WATANIAH",
-    preco: 175,
-    linhaPlanilha: 37,
-    categoria: "Árabes"
+    preco: 175
   }),
   "RAYHAAN|RAYHAAN ITALIA — 100 ml": Object.freeze({
     nome: "RAYHAAN ITALIA — 100 ml",
     marca: "RAYHAAN",
-    preco: 409,
-    linhaPlanilha: 38,
-    categoria: "Árabes"
+    preco: 409
   }),
   "RAYHAAN|RAYHAAN AMAZONICA & COLLAB JB — 100 ml": Object.freeze({
     nome: "RAYHAAN AMAZONICA & COLLAB JB — 100 ml",
     marca: "RAYHAAN",
-    preco: 349,
-    linhaPlanilha: 39,
-    categoria: "Árabes"
+    preco: 349
   }),
   "RAYHAAN|RAYHAAN VANTAGE — 100 ml": Object.freeze({
     nome: "RAYHAAN VANTAGE — 100 ml",
     marca: "RAYHAAN",
-    preco: 339,
-    linhaPlanilha: 40,
-    categoria: "Árabes"
+    preco: 339
   }),
   "RAYHAAN|RAYHAAN AQUATICA — 100 ml": Object.freeze({
     nome: "RAYHAAN AQUATICA — 100 ml",
     marca: "RAYHAAN",
-    preco: 329,
-    linhaPlanilha: 41,
-    categoria: "Árabes"
+    preco: 329
   }),
   "RAYHAAN|RAYHAAN CORIUM — 100 ml": Object.freeze({
     nome: "RAYHAAN CORIUM — 100 ml",
     marca: "RAYHAAN",
-    preco: 329,
-    linhaPlanilha: 42,
-    categoria: "Árabes"
+    preco: 329
   }),
   "RAYHAAN|RAYHAAN EQUINOX — 100 ml": Object.freeze({
     nome: "RAYHAAN EQUINOX — 100 ml",
     marca: "RAYHAAN",
-    preco: 329,
-    linhaPlanilha: 43,
-    categoria: "Árabes"
+    preco: 329
   }),
   "RAYHAAN|RAYHAAN NOCTURNO ELIXIR — 100 ml": Object.freeze({
     nome: "RAYHAAN NOCTURNO ELIXIR — 100 ml",
     marca: "RAYHAAN",
-    preco: 329,
-    linhaPlanilha: 44,
-    categoria: "Árabes"
+    preco: 329
   }),
   "RAYHAAN|RAYHAAN TROPICAL VIBE — 100 ml": Object.freeze({
     nome: "RAYHAAN TROPICAL VIBE — 100 ml",
     marca: "RAYHAAN",
-    preco: 329,
-    linhaPlanilha: 45,
-    categoria: "Árabes"
+    preco: 329
   }),
   "RAYHAAN|RAYHAAN VANILLA VIBE — 100 ml": Object.freeze({
     nome: "RAYHAAN VANILLA VIBE — 100 ml",
     marca: "RAYHAAN",
-    preco: 329,
-    linhaPlanilha: 46,
-    categoria: "Árabes"
+    preco: 329
   }),
   "RAYHAAN|RAYHAAN TERRA — 100 ml": Object.freeze({
     nome: "RAYHAAN TERRA — 100 ml",
     marca: "RAYHAAN",
-    preco: 319,
-    linhaPlanilha: 47,
-    categoria: "Árabes"
+    preco: 319
   }),
   "RAYHAAN|RAYHAAN ALOHA PACIFIC — 100 ml": Object.freeze({
     nome: "RAYHAAN ALOHA PACIFIC — 100 ml",
     marca: "RAYHAAN",
-    preco: 309,
-    linhaPlanilha: 48,
-    categoria: "Árabes"
+    preco: 309
   }),
   "RAYHAAN|RAYHAAN CRIMSON — 100 ml": Object.freeze({
     nome: "RAYHAAN CRIMSON — 100 ml",
     marca: "RAYHAAN",
-    preco: 309,
-    linhaPlanilha: 49,
-    categoria: "Árabes"
+    preco: 309
   }),
   "RAYHAAN|RAYHAAN JUNGLE VIBE — 100 ml": Object.freeze({
     nome: "RAYHAAN JUNGLE VIBE — 100 ml",
     marca: "RAYHAAN",
-    preco: 309,
-    linhaPlanilha: 50,
-    categoria: "Árabes"
+    preco: 309
   }),
   "RAYHAAN|RAYHAAN PHARAOH — 100 ml": Object.freeze({
     nome: "RAYHAAN PHARAOH — 100 ml",
     marca: "RAYHAAN",
-    preco: 309,
-    linhaPlanilha: 51,
-    categoria: "Árabes"
+    preco: 309
   }),
   "RAYHAAN|RAYHAAN TONQUIN GIZA — 100 ml": Object.freeze({
     nome: "RAYHAAN TONQUIN GIZA — 100 ml",
     marca: "RAYHAAN",
-    preco: 309,
-    linhaPlanilha: 52,
-    categoria: "Árabes"
+    preco: 309
   }),
   "RAYHAAN|RAYHAAN AZUL — 100 ml": Object.freeze({
     nome: "RAYHAAN AZUL — 100 ml",
     marca: "RAYHAAN",
-    preco: 299,
-    linhaPlanilha: 53,
-    categoria: "Árabes"
+    preco: 299
   }),
   "RAYHAAN|RAYHAAN KISS — 100 ml": Object.freeze({
     nome: "RAYHAAN KISS — 100 ml",
     marca: "RAYHAAN",
-    preco: 299,
-    linhaPlanilha: 54,
-    categoria: "Árabes"
+    preco: 299
   }),
   "RAYHAAN|RAYHAAN LION — 100 ml": Object.freeze({
     nome: "RAYHAAN LION — 100 ml",
     marca: "RAYHAAN",
-    preco: 299,
-    linhaPlanilha: 55,
-    categoria: "Árabes"
+    preco: 299
   }),
   "RAYHAAN|RAYHAAN VALHALLA — 100 ml": Object.freeze({
     nome: "RAYHAAN VALHALLA — 100 ml",
     marca: "RAYHAAN",
-    preco: 299,
-    linhaPlanilha: 56,
-    categoria: "Árabes"
+    preco: 299
   }),
   "RAYHAAN|RAYHAAN OBSIDIAN — 100 ml": Object.freeze({
     nome: "RAYHAAN OBSIDIAN — 100 ml",
     marca: "RAYHAAN",
-    preco: 289,
-    linhaPlanilha: 57,
-    categoria: "Árabes"
+    preco: 289
   }),
   "RAYHAAN|RAYHAAN ELIXIR — 100 ml": Object.freeze({
     nome: "RAYHAAN ELIXIR — 100 ml",
     marca: "RAYHAAN",
-    preco: 279,
-    linhaPlanilha: 58,
-    categoria: "Árabes"
+    preco: 279
   }),
   "RAYHAAN|RAYHAAN TIGER — 100 ml": Object.freeze({
     nome: "RAYHAAN TIGER — 100 ml",
     marca: "RAYHAAN",
-    preco: 269,
-    linhaPlanilha: 59,
-    categoria: "Árabes"
+    preco: 269
   }),
   "RASASI|HAWAS EXOTIC RASASI — 100 ml": Object.freeze({
     nome: "HAWAS EXOTIC RASASI — 100 ml",
     marca: "RASASI",
-    preco: 429,
-    linhaPlanilha: 60,
-    categoria: "Árabes"
+    preco: 429
   }),
   "RASASI|HAWAS MAJESTIC RASASI — 100 ml": Object.freeze({
     nome: "HAWAS MAJESTIC RASASI — 100 ml",
     marca: "RASASI",
-    preco: 409,
-    linhaPlanilha: 61,
-    categoria: "Árabes"
+    preco: 409
   }),
   "RASASI|HAWAS NAUTILUS RASASI — 100 ml": Object.freeze({
     nome: "HAWAS NAUTILUS RASASI — 100 ml",
     marca: "RASASI",
-    preco: 409,
-    linhaPlanilha: 62,
-    categoria: "Árabes"
+    preco: 409
   }),
   "RASASI|HAWAS CHROME RASASI — 100 ml": Object.freeze({
     nome: "HAWAS CHROME RASASI — 100 ml",
     marca: "RASASI",
-    preco: 379,
-    linhaPlanilha: 63,
-    categoria: "Árabes"
+    preco: 379
   }),
   "RASASI|HAWAS REINA RASASI — 100 ml": Object.freeze({
     nome: "HAWAS REINA RASASI — 100 ml",
     marca: "RASASI",
-    preco: 379,
-    linhaPlanilha: 64,
-    categoria: "Árabes"
+    preco: 379
   }),
   "RASASI|HAWAS VERDE RASASI — 100 ml": Object.freeze({
     nome: "HAWAS VERDE RASASI — 100 ml",
     marca: "RASASI",
-    preco: 379,
-    linhaPlanilha: 65,
-    categoria: "Árabes"
+    preco: 379
   }),
   "RASASI|HAWAS BLACK RASASI — 100 ml": Object.freeze({
     nome: "HAWAS BLACK RASASI — 100 ml",
     marca: "RASASI",
-    preco: 370,
-    linhaPlanilha: 66,
-    categoria: "Árabes"
+    preco: 370
   }),
   "RASASI|HAWAS ROUGE RASASI — 100 ml": Object.freeze({
     nome: "HAWAS ROUGE RASASI — 100 ml",
     marca: "RASASI",
-    preco: 369,
-    linhaPlanilha: 67,
-    categoria: "Árabes"
+    preco: 369
   }),
   "RASASI|HAWAS DIVA RASASI — 100 ml": Object.freeze({
     nome: "HAWAS DIVA RASASI — 100 ml",
     marca: "RASASI",
-    preco: 350,
-    linhaPlanilha: 68,
-    categoria: "Árabes"
+    preco: 350
   }),
   "RASASI|HAWAS ICE RASASI — 100 ml": Object.freeze({
     nome: "HAWAS ICE RASASI — 100 ml",
     marca: "RASASI",
-    preco: 350,
-    linhaPlanilha: 69,
-    categoria: "Árabes"
+    preco: 350
   }),
   "RASASI|HAWAS KOBRA RASASI — 100 ml": Object.freeze({
     nome: "HAWAS KOBRA RASASI — 100 ml",
     marca: "RASASI",
-    preco: 350,
-    linhaPlanilha: 70,
-    categoria: "Árabes"
+    preco: 350
   }),
   "RASASI|HAWAS TROPICAL RASASI — 100 ml": Object.freeze({
     nome: "HAWAS TROPICAL RASASI — 100 ml",
     marca: "RASASI",
-    preco: 350,
-    linhaPlanilha: 71,
-    categoria: "Árabes"
+    preco: 350
   }),
   "RASASI|HAWAS ECLAT RASASI — 100 ml": Object.freeze({
     nome: "HAWAS ECLAT RASASI — 100 ml",
     marca: "RASASI",
-    preco: 330,
-    linhaPlanilha: 72,
-    categoria: "Árabes"
+    preco: 330
   }),
   "RASASI|HAWAS FOR HIM MASCULINO RASASI — 100 ml": Object.freeze({
     nome: "HAWAS FOR HIM MASCULINO RASASI — 100 ml",
     marca: "RASASI",
-    preco: 290,
-    linhaPlanilha: 73,
-    categoria: "Árabes"
+    preco: 290
   }),
   "RASASI|HAWAS ELIXIR RASASI — 100 ml": Object.freeze({
     nome: "HAWAS ELIXIR RASASI — 100 ml",
     marca: "RASASI",
-    preco: 289,
-    linhaPlanilha: 74,
-    categoria: "Árabes"
+    preco: 289
   }),
   "LATTAFA|AFEEF UNISSEX LATTAFA — 100 ml": Object.freeze({
     nome: "AFEEF UNISSEX LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 499,
-    linhaPlanilha: 75,
-    categoria: "Árabes"
+    preco: 499
   }),
   "LATTAFA|LATTAFA KIT ASAD BOURBON 3PCS": Object.freeze({
     nome: "LATTAFA KIT ASAD BOURBON 3PCS",
     marca: "LATTAFA",
-    preco: 469,
-    linhaPlanilha: 76,
-    categoria: "Árabes"
+    preco: 469
   }),
   "LATTAFA|ATHEERI LATTAFA FEMININO — 100 ml": Object.freeze({
     nome: "ATHEERI LATTAFA FEMININO — 100 ml",
     marca: "LATTAFA",
-    preco: 459,
-    linhaPlanilha: 77,
-    categoria: "Árabes"
+    preco: 459
   }),
   "LATTAFA|LATTAFA KIT MUSAMAM WHITE 3PCS": Object.freeze({
     nome: "LATTAFA KIT MUSAMAM WHITE 3PCS",
     marca: "LATTAFA",
-    preco: 459,
-    linhaPlanilha: 78,
-    categoria: "Árabes"
+    preco: 459
   }),
   "LATTAFA|LATTAFA THARWAH GOLD LATTAFA FEMININO — 100 ml": Object.freeze({
     nome: "LATTAFA THARWAH GOLD LATTAFA FEMININO — 100 ml",
     marca: "LATTAFA",
-    preco: 459,
-    linhaPlanilha: 79,
-    categoria: "Árabes"
+    preco: 459
   }),
   "LATTAFA|LATTAFA OPULENT MILANO PRE-VENDA — 100 ml": Object.freeze({
     nome: "LATTAFA OPULENT MILANO PRE-VENDA — 100 ml",
     marca: "LATTAFA",
-    preco: 429,
-    linhaPlanilha: 80,
-    categoria: "Árabes"
+    preco: 429
   }),
   "LATTAFA|LATTAFA PETRA VIOLA — 100 ml": Object.freeze({
     nome: "LATTAFA PETRA VIOLA — 100 ml",
     marca: "LATTAFA",
-    preco: 429,
-    linhaPlanilha: 81,
-    categoria: "Árabes"
+    preco: 429
   }),
   "LATTAFA|KIT ASAD SET LATTAFA — 4x25 ml": Object.freeze({
     nome: "KIT ASAD SET LATTAFA — 4x25 ml",
     marca: "LATTAFA",
-    preco: 419,
-    linhaPlanilha: 82,
-    categoria: "Árabes"
+    preco: 419
   }),
   "LATTAFA|LATTAFA KIT ASAD PRETO 3PCS": Object.freeze({
     nome: "LATTAFA KIT ASAD PRETO 3PCS",
     marca: "LATTAFA",
-    preco: 419,
-    linhaPlanilha: 83,
-    categoria: "Árabes"
+    preco: 419
   }),
   "LATTAFA|LATTAFA KIT HER CONFESSION 3PCS": Object.freeze({
     nome: "LATTAFA KIT HER CONFESSION 3PCS",
     marca: "LATTAFA",
-    preco: 419,
-    linhaPlanilha: 84,
-    categoria: "Árabes"
+    preco: 419
   }),
   "LATTAFA|LATTAFA KIT HIS CONFESSION 3PCS": Object.freeze({
     nome: "LATTAFA KIT HIS CONFESSION 3PCS",
     marca: "LATTAFA",
-    preco: 419,
-    linhaPlanilha: 85,
-    categoria: "Árabes"
+    preco: 419
   }),
   "LATTAFA|LATTAFA KIT HAYA 3PCS": Object.freeze({
     nome: "LATTAFA KIT HAYA 3PCS",
     marca: "LATTAFA",
-    preco: 410,
-    linhaPlanilha: 86,
-    categoria: "Árabes"
+    preco: 410
   }),
   "LATTAFA|LATTAFA QUEEN OF ROSES — 100 ml": Object.freeze({
     nome: "LATTAFA QUEEN OF ROSES — 100 ml",
     marca: "LATTAFA",
-    preco: 409,
-    linhaPlanilha: 87,
-    categoria: "Árabes"
+    preco: 409
   }),
   "LATTAFA|PISA MASCULINO LATTAFA — 100 ml": Object.freeze({
     nome: "PISA MASCULINO LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 399,
-    linhaPlanilha: 88,
-    categoria: "Árabes"
+    preco: 399
   }),
   "LATTAFA|KHANJAR LATTAFA — 85 ml": Object.freeze({
     nome: "KHANJAR LATTAFA — 85 ml",
     marca: "LATTAFA",
-    preco: 390,
-    linhaPlanilha: 89,
-    categoria: "Árabes"
+    preco: 390
   }),
   "LATTAFA|KIT GIFTSET KING OF ARABIA LATTATAFA": Object.freeze({
     nome: "KIT GIFTSET KING OF ARABIA LATTATAFA",
     marca: "LATTAFA",
-    preco: 380,
-    linhaPlanilha: 90,
-    categoria: "Árabes"
+    preco: 380
   }),
   "LATTAFA|LATTAFA KIT BADEE NOBLE BLUSH 3PCS": Object.freeze({
     nome: "LATTAFA KIT BADEE NOBLE BLUSH 3PCS",
     marca: "LATTAFA",
-    preco: 379,
-    linhaPlanilha: 91,
-    categoria: "Árabes"
+    preco: 379
   }),
   "LATTAFA|LATTAFA KIT YARA TOUS 3PCS": Object.freeze({
     nome: "LATTAFA KIT YARA TOUS 3PCS",
     marca: "LATTAFA",
-    preco: 379,
-    linhaPlanilha: 92,
-    categoria: "Árabes"
+    preco: 379
   }),
   "LATTAFA|MUSAMAM WHITE INTENSE FEMININO — 100 ml": Object.freeze({
     nome: "MUSAMAM WHITE INTENSE FEMININO — 100 ml",
     marca: "LATTAFA",
-    preco: 379,
-    linhaPlanilha: 93,
-    categoria: "Árabes"
+    preco: 379
   }),
   "LATTAFA|LATTAFA KIT ECLAIRE 2PCS 100ML + 200 DEO — 100 ml": Object.freeze({
     nome: "LATTAFA KIT ECLAIRE 2PCS 100ML + 200 DEO — 100 ml",
     marca: "LATTAFA",
-    preco: 369,
-    linhaPlanilha: 94,
-    categoria: "Árabes"
+    preco: 369
   }),
   "LATTAFA|LATTAFA KIT MAYAR CHERRY 3PCS": Object.freeze({
     nome: "LATTAFA KIT MAYAR CHERRY 3PCS",
     marca: "LATTAFA",
-    preco: 360,
-    linhaPlanilha: 95,
-    categoria: "Árabes"
+    preco: 360
   }),
   "LATTAFA|MUSAMAM BLACK INTENSE LATTAFA — 100 ml": Object.freeze({
     nome: "MUSAMAM BLACK INTENSE LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 359,
-    linhaPlanilha: 96,
-    categoria: "Árabes"
+    preco: 359
   }),
   "LATTAFA|LATTAFA RAGHAD NEW — 100 ml": Object.freeze({
     nome: "LATTAFA RAGHAD NEW — 100 ml",
     marca: "LATTAFA",
-    preco: 350,
-    linhaPlanilha: 97,
-    categoria: "Árabes"
+    preco: 350
   }),
   "LATTAFA|BADEE AL OUD FUSION AMETHYST LATTAFA — 100 ml": Object.freeze({
     nome: "BADEE AL OUD FUSION AMETHYST LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 349,
-    linhaPlanilha: 98,
-    categoria: "Árabes"
+    preco: 349
   }),
   "LATTAFA|ECLAIRE LATTAFA FEMININO — 100 ml": Object.freeze({
     nome: "ECLAIRE LATTAFA FEMININO — 100 ml",
     marca: "LATTAFA",
-    preco: 349,
-    linhaPlanilha: 99,
-    categoria: "Árabes"
+    preco: 349
   }),
   "LATTAFA|LATTAFA AJWAA — 90 ml": Object.freeze({
     nome: "LATTAFA AJWAA — 90 ml",
     marca: "LATTAFA",
-    preco: 349,
-    linhaPlanilha: 100,
-    categoria: "Árabes"
+    preco: 349
   }),
   "LATTAFA|LATTAFA FAHAD — 80 ml": Object.freeze({
     nome: "LATTAFA FAHAD — 80 ml",
     marca: "LATTAFA",
-    preco: 349,
-    linhaPlanilha: 101,
-    categoria: "Árabes"
+    preco: 349
   }),
   "LATTAFA|KIT YARA CANDY 3PCS LATTAFA": Object.freeze({
     nome: "KIT YARA CANDY 3PCS LATTAFA",
     marca: "LATTAFA",
-    preco: 340,
-    linhaPlanilha: 102,
-    categoria: "Árabes"
+    preco: 340
   }),
   "LATTAFA|LATTAFA KIT KHAMRAH 3PCS": Object.freeze({
     nome: "LATTAFA KIT KHAMRAH 3PCS",
     marca: "LATTAFA",
-    preco: 340,
-    linhaPlanilha: 103,
-    categoria: "Árabes"
+    preco: 340
   }),
   "LATTAFA|LATTAFA BADEE AL OUD BLACK EXPOSED — 100 ml": Object.freeze({
     nome: "LATTAFA BADEE AL OUD BLACK EXPOSED — 100 ml",
     marca: "LATTAFA",
-    preco: 339,
-    linhaPlanilha: 104,
-    categoria: "Árabes"
+    preco: 339
   }),
   "LATTAFA|LATTAFA KIT TERIAQ ROSE 3PCS": Object.freeze({
     nome: "LATTAFA KIT TERIAQ ROSE 3PCS",
     marca: "LATTAFA",
-    preco: 339,
-    linhaPlanilha: 105,
-    categoria: "Árabes"
+    preco: 339
   }),
   "LATTAFA|KHAMRAH WAHA AZUL LATTAFA — 100 ml": Object.freeze({
     nome: "KHAMRAH WAHA AZUL LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 329,
-    linhaPlanilha: 106,
-    categoria: "Árabes"
+    preco: 329
   }),
   "LATTAFA|ASAD BOURBON LATTAFA MASCULINO — 100 ml": Object.freeze({
     nome: "ASAD BOURBON LATTAFA MASCULINO — 100 ml",
     marca: "LATTAFA",
-    preco: 329,
-    linhaPlanilha: 107,
-    categoria: "Árabes"
+    preco: 329
   }),
   "LATTAFA|BERRY ON TOP GIVE ME GOURMAND LATTAFA — 75 ml": Object.freeze({
     nome: "BERRY ON TOP GIVE ME GOURMAND LATTAFA — 75 ml",
     marca: "LATTAFA",
-    preco: 329,
-    linhaPlanilha: 108,
-    categoria: "Árabes"
+    preco: 329
   }),
   "LATTAFA|CHOCO OVERDOSE GIVE ME GOURMAND LATTAFA — 75 ml": Object.freeze({
     nome: "CHOCO OVERDOSE GIVE ME GOURMAND LATTAFA — 75 ml",
     marca: "LATTAFA",
-    preco: 329,
-    linhaPlanilha: 109,
-    categoria: "Árabes"
+    preco: 329
   }),
   "LATTAFA|COOKIE CRAVE GIVE ME GOURMAND LATTAFA — 75 ml": Object.freeze({
     nome: "COOKIE CRAVE GIVE ME GOURMAND LATTAFA — 75 ml",
     marca: "LATTAFA",
-    preco: 329,
-    linhaPlanilha: 110,
-    categoria: "Árabes"
+    preco: 329
   }),
   "LATTAFA|LATTAFA DURRAH — 100 ml": Object.freeze({
     nome: "LATTAFA DURRAH — 100 ml",
     marca: "LATTAFA",
-    preco: 329,
-    linhaPlanilha: 111,
-    categoria: "Árabes"
+    preco: 329
   }),
   "LATTAFA|LATTAFA KIT BADEE AL OUD SUBLIME 3PCS": Object.freeze({
     nome: "LATTAFA KIT BADEE AL OUD SUBLIME 3PCS",
     marca: "LATTAFA",
-    preco: 329,
-    linhaPlanilha: 112,
-    categoria: "Árabes"
+    preco: 329
   }),
   "LATTAFA|LATTAFA PEACE AND LOVE — 100 ml": Object.freeze({
     nome: "LATTAFA PEACE AND LOVE — 100 ml",
     marca: "LATTAFA",
-    preco: 329,
-    linhaPlanilha: 113,
-    categoria: "Árabes"
+    preco: 329
   }),
   "LATTAFA|PURE CRYSTAL LATTAFA — 100 ml": Object.freeze({
     nome: "PURE CRYSTAL LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 329,
-    linhaPlanilha: 114,
-    categoria: "Árabes"
+    preco: 329
   }),
   "LATTAFA|TARAF FEMININO LATTAFA — 100 ml": Object.freeze({
     nome: "TARAF FEMININO LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 329,
-    linhaPlanilha: 115,
-    categoria: "Árabes"
+    preco: 329
   }),
   "LATTAFA|TAUREAU DE COMBAT LATTAFA — 100 ml": Object.freeze({
     nome: "TAUREAU DE COMBAT LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 329,
-    linhaPlanilha: 116,
-    categoria: "Árabes"
+    preco: 329
   }),
   "LATTAFA|VANILLA FREAK GIVE ME GOURMAND LATTAFA — 75 ml": Object.freeze({
     nome: "VANILLA FREAK GIVE ME GOURMAND LATTAFA — 75 ml",
     marca: "LATTAFA",
-    preco: 329,
-    linhaPlanilha: 117,
-    categoria: "Árabes"
+    preco: 329
   }),
   "LATTAFA|WHIPPED PLEASURE GIVE ME GOURMAND LATTAFA — 75 ml": Object.freeze({
     nome: "WHIPPED PLEASURE GIVE ME GOURMAND LATTAFA — 75 ml",
     marca: "LATTAFA",
-    preco: 329,
-    linhaPlanilha: 118,
-    categoria: "Árabes"
+    preco: 329
   }),
   "LATTAFA|ART OF ARABIA (1) MASCULINO — 100 ml": Object.freeze({
     nome: "ART OF ARABIA (1) MASCULINO — 100 ml",
     marca: "LATTAFA",
-    preco: 325,
-    linhaPlanilha: 119,
-    categoria: "Árabes"
+    preco: 325
   }),
   "LATTAFA|MASA UNISSEX LATTAFA — 100 ml": Object.freeze({
     nome: "MASA UNISSEX LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 325,
-    linhaPlanilha: 120,
-    categoria: "Árabes"
+    preco: 325
   }),
   "LATTAFA|SEHR UNISSEX LATTAFA — 100 ml": Object.freeze({
     nome: "SEHR UNISSEX LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 325,
-    linhaPlanilha: 121,
-    categoria: "Árabes"
+    preco: 325
   }),
   "LATTAFA|LATTAFA KIT THE KINGDOM MAN 3PCS": Object.freeze({
     nome: "LATTAFA KIT THE KINGDOM MAN 3PCS",
     marca: "LATTAFA",
-    preco: 320,
-    linhaPlanilha: 122,
-    categoria: "Árabes"
+    preco: 320
   }),
   "LATTAFA|ASAD ELIXIR LATTAFA — 100 ml": Object.freeze({
     nome: "ASAD ELIXIR LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 319,
-    linhaPlanilha: 123,
-    categoria: "Árabes"
+    preco: 319
   }),
   "LATTAFA|CLASSIC STONE UNISSEX LATTAFA — 100 ml": Object.freeze({
     nome: "CLASSIC STONE UNISSEX LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 319,
-    linhaPlanilha: 124,
-    categoria: "Árabes"
+    preco: 319
   }),
   "LATTAFA|JOURI LATTAFA — 100 ml": Object.freeze({
     nome: "JOURI LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 319,
-    linhaPlanilha: 125,
-    categoria: "Árabes"
+    preco: 319
   }),
   "LATTAFA|KIT SET BADEE AL OUD LATTAFA — 4x25 ml": Object.freeze({
     nome: "KIT SET BADEE AL OUD LATTAFA — 4x25 ml",
     marca: "LATTAFA",
-    preco: 319,
-    linhaPlanilha: 126,
-    categoria: "Árabes"
+    preco: 319
   }),
   "LATTAFA|RANEEN LATTAFA — 100 ml": Object.freeze({
     nome: "RANEEN LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 319,
-    linhaPlanilha: 127,
-    categoria: "Árabes"
+    preco: 319
   }),
   "LATTAFA|ETERNAL VANILLE LATTAFA — 100 ml": Object.freeze({
     nome: "ETERNAL VANILLE LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 310,
-    linhaPlanilha: 128,
-    categoria: "Árabes"
+    preco: 310
   }),
   "LATTAFA|KING OF ARABIA MASCULINO LATTAFA — 100 ml": Object.freeze({
     nome: "KING OF ARABIA MASCULINO LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 310,
-    linhaPlanilha: 129,
-    categoria: "Árabes"
+    preco: 310
   }),
   "LATTAFA|BADEE AL OUD SUBLIME LATTAFA — 100 ml": Object.freeze({
     nome: "BADEE AL OUD SUBLIME LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 309,
-    linhaPlanilha: 130,
-    categoria: "Árabes"
+    preco: 309
   }),
   "LATTAFA|DYNASTY LATTAFA — 100 ml": Object.freeze({
     nome: "DYNASTY LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 309,
-    linhaPlanilha: 131,
-    categoria: "Árabes"
+    preco: 309
   }),
   "LATTAFA|FAKHAR GOLD LATTAFA UNISSEX — 100 ml": Object.freeze({
     nome: "FAKHAR GOLD LATTAFA UNISSEX — 100 ml",
     marca: "LATTAFA",
-    preco: 309,
-    linhaPlanilha: 132,
-    categoria: "Árabes"
+    preco: 309
   }),
   "LATTAFA|LATTAFA TERIAQ ROSE — 100 ml": Object.freeze({
     nome: "LATTAFA TERIAQ ROSE — 100 ml",
     marca: "LATTAFA",
-    preco: 309,
-    linhaPlanilha: 133,
-    categoria: "Árabes"
+    preco: 309
   }),
   "LATTAFA|LATTAFA WOMAN THE KINGDOM — 100 ml": Object.freeze({
     nome: "LATTAFA WOMAN THE KINGDOM — 100 ml",
     marca: "LATTAFA",
-    preco: 309,
-    linhaPlanilha: 134,
-    categoria: "Árabes"
+    preco: 309
   }),
   "LATTAFA|TERIAQ INTENSE LATTAFA — 100 ml": Object.freeze({
     nome: "TERIAQ INTENSE LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 309,
-    linhaPlanilha: 135,
-    categoria: "Árabes"
+    preco: 309
   }),
   "LATTAFA|VICTORIA FEMININO LATTAFA — 100 ml": Object.freeze({
     nome: "VICTORIA FEMININO LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 309,
-    linhaPlanilha: 136,
-    categoria: "Árabes"
+    preco: 309
   }),
   "LATTAFA|YARA ELIXIR LATTAFA — 100 ml": Object.freeze({
     nome: "YARA ELIXIR LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 309,
-    linhaPlanilha: 137,
-    categoria: "Árabes"
+    preco: 309
   }),
   "LATTAFA|AL AREEQ GOLD FEMININO LATTAFA — 100 ml": Object.freeze({
     nome: "AL AREEQ GOLD FEMININO LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 300,
-    linhaPlanilha: 138,
-    categoria: "Árabes"
+    preco: 300
   }),
   "LATTAFA|ATLAS LATTAFA — 55 ml": Object.freeze({
     nome: "ATLAS LATTAFA — 55 ml",
     marca: "LATTAFA",
-    preco: 300,
-    linhaPlanilha: 139,
-    categoria: "Árabes"
+    preco: 300
   }),
   "LATTAFA|ASAD PRETO LATTAFA MASCULINO": Object.freeze({
     nome: "ASAD PRETO LATTAFA MASCULINO",
     marca: "LATTAFA",
-    preco: 299,
-    linhaPlanilha: 140,
-    categoria: "Árabes"
+    preco: 299
   }),
   "LATTAFA|FAKHAR ROSE FEMININO LATTAFA — 100 ml": Object.freeze({
     nome: "FAKHAR ROSE FEMININO LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 299,
-    linhaPlanilha: 141,
-    categoria: "Árabes"
+    preco: 299
   }),
   "LATTAFA|HABIK FEMININO LATTAFA — 100 ml": Object.freeze({
     nome: "HABIK FEMININO LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 299,
-    linhaPlanilha: 142,
-    categoria: "Árabes"
+    preco: 299
   }),
   "LATTAFA|LATTAFA ATLAS CANYON — 55 ml": Object.freeze({
     nome: "LATTAFA ATLAS CANYON — 55 ml",
     marca: "LATTAFA",
-    preco: 299,
-    linhaPlanilha: 143,
-    categoria: "Árabes"
+    preco: 299
   }),
   "LATTAFA|LATTAFA ATLAS GLACIAL VALLEY — 55 ml": Object.freeze({
     nome: "LATTAFA ATLAS GLACIAL VALLEY — 55 ml",
     marca: "LATTAFA",
-    preco: 299,
-    linhaPlanilha: 144,
-    categoria: "Árabes"
+    preco: 299
   }),
   "LATTAFA|ISHQ AL SHUYUKH SILVER LATTAFA — 100 ml": Object.freeze({
     nome: "ISHQ AL SHUYUKH SILVER LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 290,
-    linhaPlanilha: 145,
-    categoria: "Árabes"
+    preco: 290
   }),
   "LATTAFA|NEBRAS UNISSEX LATTAFA — 100 ml": Object.freeze({
     nome: "NEBRAS UNISSEX LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 290,
-    linhaPlanilha: 146,
-    categoria: "Árabes"
+    preco: 290
   }),
   "LATTAFA|HABIK MASCULINO LATTAFA — 100 ml": Object.freeze({
     nome: "HABIK MASCULINO LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 289,
-    linhaPlanilha: 147,
-    categoria: "Árabes"
+    preco: 289
   }),
   "LATTAFA|MAAHIR HONOR BRANCO LATTAFA — 100 ml": Object.freeze({
     nome: "MAAHIR HONOR BRANCO LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 289,
-    linhaPlanilha: 148,
-    categoria: "Árabes"
+    preco: 289
   }),
   "LATTAFA|THE KINGDOM MAN LATTAFA — 100 ml": Object.freeze({
     nome: "THE KINGDOM MAN LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 289,
-    linhaPlanilha: 149,
-    categoria: "Árabes"
+    preco: 289
   }),
   "LATTAFA|YARA ROSA LATTAFA FEMININO — 100 ml": Object.freeze({
     nome: "YARA ROSA LATTAFA FEMININO — 100 ml",
     marca: "LATTAFA",
-    preco: 289,
-    linhaPlanilha: 150,
-    categoria: "Árabes"
+    preco: 289
   }),
   "LATTAFA|JASOOR LATTAFA — 100 ml": Object.freeze({
     nome: "JASOOR LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 280,
-    linhaPlanilha: 151,
-    categoria: "Árabes"
+    preco: 280
   }),
   "LATTAFA|ANGHAM LATTAFA — 100 ml": Object.freeze({
     nome: "ANGHAM LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 279,
-    linhaPlanilha: 152,
-    categoria: "Árabes"
+    preco: 279
   }),
   "LATTAFA|ECLAIRE BANNOFI LATTAFA — 100 ml": Object.freeze({
     nome: "ECLAIRE BANNOFI LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 279,
-    linhaPlanilha: 153,
-    categoria: "Árabes"
+    preco: 279
   }),
   "LATTAFA|ECLAIRE PISTACHE LATTAFA — 100 ml": Object.freeze({
     nome: "ECLAIRE PISTACHE LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 279,
-    linhaPlanilha: 154,
-    categoria: "Árabes"
+    preco: 279
   }),
   "LATTAFA|FAKHAR BLACK MAN LATTAFA MASCULINO — 100 ml": Object.freeze({
     nome: "FAKHAR BLACK MAN LATTAFA MASCULINO — 100 ml",
     marca: "LATTAFA",
-    preco: 279,
-    linhaPlanilha: 155,
-    categoria: "Árabes"
+    preco: 279
   }),
   "LATTAFA|KHAMRAH TRADICIONAL LATTAFA UNISSEX — 100 ml": Object.freeze({
     nome: "KHAMRAH TRADICIONAL LATTAFA UNISSEX — 100 ml",
     marca: "LATTAFA",
-    preco: 279,
-    linhaPlanilha: 156,
-    categoria: "Árabes"
+    preco: 279
   }),
   "LATTAFA|KIT MINI ASAD LATTAFA — 4x5 ml": Object.freeze({
     nome: "KIT MINI ASAD LATTAFA — 4x5 ml",
     marca: "LATTAFA",
-    preco: 279,
-    linhaPlanilha: 157,
-    categoria: "Árabes"
+    preco: 279
   }),
   "LATTAFA|LATTAFA ART OF WOOD — 100 ml": Object.freeze({
     nome: "LATTAFA ART OF WOOD — 100 ml",
     marca: "LATTAFA",
-    preco: 279,
-    linhaPlanilha: 158,
-    categoria: "Árabes"
+    preco: 279
   }),
   "LATTAFA|LATTAFA BRULANT RAVE — 100 ml": Object.freeze({
     nome: "LATTAFA BRULANT RAVE — 100 ml",
     marca: "LATTAFA",
-    preco: 279,
-    linhaPlanilha: 159,
-    categoria: "Árabes"
+    preco: 279
   }),
   "LATTAFA|NEBRAS ELIXIR LATTAFA — 100 ml": Object.freeze({
     nome: "NEBRAS ELIXIR LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 279,
-    linhaPlanilha: 160,
-    categoria: "Árabes"
+    preco: 279
   }),
   "LATTAFA|SECOND SONG ANGHAM LATTAFA — 100 ml": Object.freeze({
     nome: "SECOND SONG ANGHAM LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 279,
-    linhaPlanilha: 161,
-    categoria: "Árabes"
+    preco: 279
   }),
   "LATTAFA|YARA MOI FEMININO LATTAFA — 100 ml": Object.freeze({
     nome: "YARA MOI FEMININO LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 279,
-    linhaPlanilha: 162,
-    categoria: "Árabes"
+    preco: 279
   }),
   "LATTAFA|AMEERAT AL ARAB PRIVE ROSE ASDAAFBADEE FEMININO — 100 ml": Object.freeze({
     nome: "AMEERAT AL ARAB PRIVE ROSE ASDAAFBADEE FEMININO — 100 ml",
     marca: "LATTAFA",
-    preco: 270,
-    linhaPlanilha: 163,
-    categoria: "Árabes"
+    preco: 270
   }),
   "LATTAFA|AL OUD FOR GLORY PRETO LATTAFA LATTAFA UNISSEX — 100 ml": Object.freeze({
     nome: "AL OUD FOR GLORY PRETO LATTAFA LATTAFA UNISSEX — 100 ml",
     marca: "LATTAFA",
-    preco: 270,
-    linhaPlanilha: 164,
-    categoria: "Árabes"
+    preco: 270
   }),
   "LATTAFA|SUGAR CROWN AMEERAT AL ARAB LATTAFA — 100 ml": Object.freeze({
     nome: "SUGAR CROWN AMEERAT AL ARAB LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 270,
-    linhaPlanilha: 165,
-    categoria: "Árabes"
+    preco: 270
   }),
   "LATTAFA|BADEE AL OUD NOBLE BLUSH FEMININO — 100 ml": Object.freeze({
     nome: "BADEE AL OUD NOBLE BLUSH FEMININO — 100 ml",
     marca: "LATTAFA",
-    preco: 269,
-    linhaPlanilha: 166,
-    categoria: "Árabes"
+    preco: 269
   }),
   "LATTAFA|EMAAN FEMININO LATTAFA — 100 ml": Object.freeze({
     nome: "EMAAN FEMININO LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 269,
-    linhaPlanilha: 167,
-    categoria: "Árabes"
+    preco: 269
   }),
   "LATTAFA|FAKHAR PLATIN MASCULINO — 100 ml": Object.freeze({
     nome: "FAKHAR PLATIN MASCULINO — 100 ml",
     marca: "LATTAFA",
-    preco: 269,
-    linhaPlanilha: 168,
-    categoria: "Árabes"
+    preco: 269
   }),
   "LATTAFA|FIRE ON ICE UNISSEX LATTAFA — 100 ml": Object.freeze({
     nome: "FIRE ON ICE UNISSEX LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 269,
-    linhaPlanilha: 169,
-    categoria: "Árabes"
+    preco: 269
   }),
   "LATTAFA|KHAMRAH DUKHAN LATTAFA MASCULINO — 100 ml": Object.freeze({
     nome: "KHAMRAH DUKHAN LATTAFA MASCULINO — 100 ml",
     marca: "LATTAFA",
-    preco: 269,
-    linhaPlanilha: 170,
-    categoria: "Árabes"
+    preco: 269
   }),
   "LATTAFA|KHAMRAH QAHWA LATTAFA UNISSEX — 100 ml": Object.freeze({
     nome: "KHAMRAH QAHWA LATTAFA UNISSEX — 100 ml",
     marca: "LATTAFA",
-    preco: 269,
-    linhaPlanilha: 171,
-    categoria: "Árabes"
+    preco: 269
   }),
   "LATTAFA|MAAHIR BLACK LATTAFA — 100 ml": Object.freeze({
     nome: "MAAHIR BLACK LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 269,
-    linhaPlanilha: 172,
-    categoria: "Árabes"
+    preco: 269
   }),
   "LATTAFA|PETRA LATTAFA — 100 ml": Object.freeze({
     nome: "PETRA LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 269,
-    linhaPlanilha: 173,
-    categoria: "Árabes"
+    preco: 269
   }),
   "LATTAFA|SHAHEEN SILVER LATTAFA MASCULINO — 100 ml": Object.freeze({
     nome: "SHAHEEN SILVER LATTAFA MASCULINO — 100 ml",
     marca: "LATTAFA",
-    preco: 269,
-    linhaPlanilha: 174,
-    categoria: "Árabes"
+    preco: 269
   }),
   "LATTAFA|AL NOBLE AMEER (PRETO) LATTAFA — 100 ml": Object.freeze({
     nome: "AL NOBLE AMEER (PRETO) LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 260,
-    linhaPlanilha: 175,
-    categoria: "Árabes"
+    preco: 260
   }),
   "LATTAFA|AL NOBLE WAZEER (MARROM) MASCULINO — 100 ml": Object.freeze({
     nome: "AL NOBLE WAZEER (MARROM) MASCULINO — 100 ml",
     marca: "LATTAFA",
-    preco: 260,
-    linhaPlanilha: 176,
-    categoria: "Árabes"
+    preco: 260
   }),
   "LATTAFA|LATTAFA KIT ANA ABIYEDH ROUGE 2PCS": Object.freeze({
     nome: "LATTAFA KIT ANA ABIYEDH ROUGE 2PCS",
     marca: "LATTAFA",
-    preco: 260,
-    linhaPlanilha: 177,
-    categoria: "Árabes"
+    preco: 260
   }),
   "LATTAFA|MISHLAH LATTAFA — 100 ml": Object.freeze({
     nome: "MISHLAH LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 260,
-    linhaPlanilha: 178,
-    categoria: "Árabes"
+    preco: 260
   }),
   "LATTAFA|NORA RAVE RAVE — 100 ml": Object.freeze({
     nome: "NORA RAVE RAVE — 100 ml",
     marca: "LATTAFA",
-    preco: 260,
-    linhaPlanilha: 179,
-    categoria: "Árabes"
+    preco: 260
   }),
   "LATTAFA|AL NOBLE SAFEER (VERDE) LATTAFA — 100 ml": Object.freeze({
     nome: "AL NOBLE SAFEER (VERDE) LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 259,
-    linhaPlanilha: 180,
-    categoria: "Árabes"
+    preco: 259
   }),
   "LATTAFA|BADEE AL OUD AMETHYST LATTAFA — 100 ml": Object.freeze({
     nome: "BADEE AL OUD AMETHYST LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 259,
-    linhaPlanilha: 181,
-    categoria: "Árabes"
+    preco: 259
   }),
   "LATTAFA|BADEE AL OUD HONOR LATTAFA UNISSEX — 100 ml": Object.freeze({
     nome: "BADEE AL OUD HONOR LATTAFA UNISSEX — 100 ml",
     marca: "LATTAFA",
-    preco: 259,
-    linhaPlanilha: 182,
-    categoria: "Árabes"
+    preco: 259
   }),
   "LATTAFA|LATTAFA AJWAD PINK CREAMY ELIXIR — 60 ml": Object.freeze({
     nome: "LATTAFA AJWAD PINK CREAMY ELIXIR — 60 ml",
     marca: "LATTAFA",
-    preco: 259,
-    linhaPlanilha: 183,
-    categoria: "Árabes"
+    preco: 259
   }),
   "LATTAFA|LATTAFA AL NASHAMA CAPRICE — 100 ml": Object.freeze({
     nome: "LATTAFA AL NASHAMA CAPRICE — 100 ml",
     marca: "LATTAFA",
-    preco: 259,
-    linhaPlanilha: 184,
-    categoria: "Árabes"
+    preco: 259
   }),
   "LATTAFA|LATTAFA PASSION ANA ABIYEDH — 60 ml": Object.freeze({
     nome: "LATTAFA PASSION ANA ABIYEDH — 60 ml",
     marca: "LATTAFA",
-    preco: 259,
-    linhaPlanilha: 185,
-    categoria: "Árabes"
+    preco: 259
   }),
   "LATTAFA|SHAHEEN GOLD UNISSEX LATTAFA — 100 ml": Object.freeze({
     nome: "SHAHEEN GOLD UNISSEX LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 259,
-    linhaPlanilha: 186,
-    categoria: "Árabes"
+    preco: 259
   }),
   "LATTAFA|YARA TOUS LATTAFA FEMININO — 100 ml": Object.freeze({
     nome: "YARA TOUS LATTAFA FEMININO — 100 ml",
     marca: "LATTAFA",
-    preco: 259,
-    linhaPlanilha: 187,
-    categoria: "Árabes"
+    preco: 259
   }),
   "LATTAFA|NASMAAT LATTAFA — 100 ml": Object.freeze({
     nome: "NASMAAT LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 250,
-    linhaPlanilha: 188,
-    categoria: "Árabes"
+    preco: 250
   }),
   "LATTAFA|SHERIF MASCULINO LATTAFA — 100 ml": Object.freeze({
     nome: "SHERIF MASCULINO LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 250,
-    linhaPlanilha: 189,
-    categoria: "Árabes"
+    preco: 250
   }),
   "LATTAFA|AMEERAT AL ARAB VERM. ASDAAF FEMININO — 100 ml": Object.freeze({
     nome: "AMEERAT AL ARAB VERM. ASDAAF FEMININO — 100 ml",
     marca: "LATTAFA",
-    preco: 249,
-    linhaPlanilha: 190,
-    categoria: "Árabes"
+    preco: 249
   }),
   "LATTAFA|BAYAAN FEMININO LATTAFA — 100 ml": Object.freeze({
     nome: "BAYAAN FEMININO LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 249,
-    linhaPlanilha: 191,
-    categoria: "Árabes"
+    preco: 249
   }),
   "LATTAFA|MASHRABYA LATTAFA — 100 ml": Object.freeze({
     nome: "MASHRABYA LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 249,
-    linhaPlanilha: 192,
-    categoria: "Árabes"
+    preco: 249
   }),
   "LATTAFA|OPULENT DUBAI LATTAFA — 100 ml": Object.freeze({
     nome: "OPULENT DUBAI LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 249,
-    linhaPlanilha: 193,
-    categoria: "Árabes"
+    preco: 249
   }),
   "LATTAFA|TRADICIONAL ANA ABIYEDH LATTAFA — 60 ml": Object.freeze({
     nome: "TRADICIONAL ANA ABIYEDH LATTAFA — 60 ml",
     marca: "LATTAFA",
-    preco: 249,
-    linhaPlanilha: 194,
-    categoria: "Árabes"
+    preco: 249
   }),
   "LATTAFA|(PRETO) QAED AL FURSAN LATTAFA — 90 ml": Object.freeze({
     nome: "(PRETO) QAED AL FURSAN LATTAFA — 90 ml",
     marca: "LATTAFA",
-    preco: 239,
-    linhaPlanilha: 195,
-    categoria: "Árabes"
+    preco: 239
   }),
   "LATTAFA|AMEER AL ARAB IMPERIUM ASDAAF MASCULINO — 100 ml": Object.freeze({
     nome: "AMEER AL ARAB IMPERIUM ASDAAF MASCULINO — 100 ml",
     marca: "LATTAFA",
-    preco: 225,
-    linhaPlanilha: 196,
-    categoria: "Árabes"
+    preco: 225
   }),
   "LATTAFA|AMEER AL ARAB PRETO ASDAAF MASCULINO — 100 ml": Object.freeze({
     nome: "AMEER AL ARAB PRETO ASDAAF MASCULINO — 100 ml",
     marca: "LATTAFA",
-    preco: 225,
-    linhaPlanilha: 197,
-    categoria: "Árabes"
+    preco: 225
   }),
   "LATTAFA|ANA ABIYEDH ROUGE LATTAFA — 100 ml": Object.freeze({
     nome: "ANA ABIYEDH ROUGE LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 219,
-    linhaPlanilha: 198,
-    categoria: "Árabes"
+    preco: 219
   }),
   "LATTAFA|AJAYEB DUBAI PORTRAIT LATTAFA — 100 ml": Object.freeze({
     nome: "AJAYEB DUBAI PORTRAIT LATTAFA — 100 ml",
     marca: "LATTAFA",
-    preco: 209,
-    linhaPlanilha: 199,
-    categoria: "Árabes"
+    preco: 209
   }),
   "LATTAFA|LATTAFA AMEER AL OUDH — 100 ml": Object.freeze({
     nome: "LATTAFA AMEER AL OUDH — 100 ml",
     marca: "LATTAFA",
-    preco: 209,
-    linhaPlanilha: 200,
-    categoria: "Árabes"
+    preco: 209
   }),
   "LATTAFA|BODY MIST BADEE AL OUD BLUSH LATTAFA — 250 ml": Object.freeze({
     nome: "BODY MIST BADEE AL OUD BLUSH LATTAFA — 250 ml",
     marca: "LATTAFA",
-    preco: 195,
-    linhaPlanilha: 201,
-    categoria: "Árabes"
+    preco: 195
   }),
   "LATTAFA|BODY MIST FAKHAR ROSE LATTAFA — 250 ml": Object.freeze({
     nome: "BODY MIST FAKHAR ROSE LATTAFA — 250 ml",
     marca: "LATTAFA",
-    preco: 195,
-    linhaPlanilha: 202,
-    categoria: "Árabes"
+    preco: 195
   }),
   "LATTAFA|BODY MIST HAYA LATTAFA — 250 ml": Object.freeze({
     nome: "BODY MIST HAYA LATTAFA — 250 ml",
     marca: "LATTAFA",
-    preco: 195,
-    linhaPlanilha: 203,
-    categoria: "Árabes"
+    preco: 195
   }),
   "LATTAFA|BODY MIST LAYAAN LATTAFA — 250 ml": Object.freeze({
     nome: "BODY MIST LAYAAN LATTAFA — 250 ml",
     marca: "LATTAFA",
-    preco: 195,
-    linhaPlanilha: 204,
-    categoria: "Árabes"
+    preco: 195
   }),
   "LATTAFA|BODY MIST MAYAR CHERRY LATTAFA — 250 ml": Object.freeze({
     nome: "BODY MIST MAYAR CHERRY LATTAFA — 250 ml",
     marca: "LATTAFA",
-    preco: 195,
-    linhaPlanilha: 205,
-    categoria: "Árabes"
+    preco: 195
   }),
   "LATTAFA|BODY MIST MAYAR NATURAL LATTAFA — 250 ml": Object.freeze({
     nome: "BODY MIST MAYAR NATURAL LATTAFA — 250 ml",
     marca: "LATTAFA",
-    preco: 195,
-    linhaPlanilha: 206,
-    categoria: "Árabes"
+    preco: 195
   }),
   "LATTAFA|BODY MIST TERIAQ LATTAFA — 250 ml": Object.freeze({
     nome: "BODY MIST TERIAQ LATTAFA — 250 ml",
     marca: "LATTAFA",
-    preco: 195,
-    linhaPlanilha: 207,
-    categoria: "Árabes"
+    preco: 195
   }),
   "LATTAFA|BODY MIST YARA ROSA LATTAFA — 250 ml": Object.freeze({
     nome: "BODY MIST YARA ROSA LATTAFA — 250 ml",
     marca: "LATTAFA",
-    preco: 195,
-    linhaPlanilha: 208,
-    categoria: "Árabes"
+    preco: 195
   }),
   "LATTAFA|BODY MIST YARA TOUS LATTAFA — 250 ml": Object.freeze({
     nome: "BODY MIST YARA TOUS LATTAFA — 250 ml",
     marca: "LATTAFA",
-    preco: 195,
-    linhaPlanilha: 209,
-    categoria: "Árabes"
+    preco: 195
   }),
   "MAISON AL HAMBRA|LÉONIE MAISON ALHAMBRA — 100 ml": Object.freeze({
     nome: "LÉONIE MAISON ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 325,
-    linhaPlanilha: 210,
-    categoria: "Árabes"
+    preco: 325
   }),
   "MAISON AL HAMBRA|SO CANDID MASCULINO MAISON ALHAMBRA — 100 ml": Object.freeze({
     nome: "SO CANDID MASCULINO MAISON ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 325,
-    linhaPlanilha: 211,
-    categoria: "Árabes"
+    preco: 325
   }),
   "MAISON AL HAMBRA|DELILAH FEMME MAISON FEMININO — 100 ml": Object.freeze({
     nome: "DELILAH FEMME MAISON FEMININO — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 319,
-    linhaPlanilha: 212,
-    categoria: "Árabes"
+    preco: 319
   }),
   "MAISON AL HAMBRA|DETONATE FOR WOMEN MAISON ALHAMBRA — 100 ml": Object.freeze({
     nome: "DETONATE FOR WOMEN MAISON ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 319,
-    linhaPlanilha: 213,
-    categoria: "Árabes"
+    preco: 319
   }),
   "MAISON AL HAMBRA|MINDSET ALHAMBRA — 100 ml": Object.freeze({
     nome: "MINDSET ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 310,
-    linhaPlanilha: 214,
-    categoria: "Árabes"
+    preco: 310
   }),
   "MAISON AL HAMBRA|ROSE SEDUCTION VIP POUR FEMME ALHAMBRA — 100 ml": Object.freeze({
     nome: "ROSE SEDUCTION VIP POUR FEMME ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 309,
-    linhaPlanilha: 215,
-    categoria: "Árabes"
+    preco: 309
   }),
   "MAISON AL HAMBRA|AZURA GLACE MAISON ALHAMBRA — 100 ml": Object.freeze({
     nome: "AZURA GLACE MAISON ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 299,
-    linhaPlanilha: 216,
-    categoria: "Árabes"
+    preco: 299
   }),
   "MAISON AL HAMBRA|BLANC DELILAH ALHAMBRA — 100 ml": Object.freeze({
     nome: "BLANC DELILAH ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 299,
-    linhaPlanilha: 217,
-    categoria: "Árabes"
+    preco: 299
   }),
   "MAISON AL HAMBRA|IT MAISON ALHAMBRA — 100 ml": Object.freeze({
     nome: "IT MAISON ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 289,
-    linhaPlanilha: 218,
-    categoria: "Árabes"
+    preco: 289
   }),
   "MAISON AL HAMBRA|ATHENA MAISON ALHAMBRA — 100 ml": Object.freeze({
     nome: "ATHENA MAISON ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 280,
-    linhaPlanilha: 219,
-    categoria: "Árabes"
+    preco: 280
   }),
   "MAISON AL HAMBRA|FANTASME JEAN LOWE ALHAMBRA — 100 ml": Object.freeze({
     nome: "FANTASME JEAN LOWE ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 280,
-    linhaPlanilha: 220,
-    categoria: "Árabes"
+    preco: 280
   }),
   "MAISON AL HAMBRA|JARDIN DE REVÊ MAISON ALHAMBRA — 100 ml": Object.freeze({
     nome: "JARDIN DE REVÊ MAISON ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 280,
-    linhaPlanilha: 221,
-    categoria: "Árabes"
+    preco: 280
   }),
   "MAISON AL HAMBRA|AZURE JEAN LOWE ALHAMBRA — 100 ml": Object.freeze({
     nome: "AZURE JEAN LOWE ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 279,
-    linhaPlanilha: 222,
-    categoria: "Árabes"
+    preco: 279
   }),
   "MAISON AL HAMBRA|SUMMER JEAN LOWE ALHAMBRA — 100 ml": Object.freeze({
     nome: "SUMMER JEAN LOWE ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 279,
-    linhaPlanilha: 223,
-    categoria: "Árabes"
+    preco: 279
   }),
   "MAISON AL HAMBRA|VERDE AURA JEAN LOWE ALHAMBRA — 100 ml": Object.freeze({
     nome: "VERDE AURA JEAN LOWE ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 279,
-    linhaPlanilha: 224,
-    categoria: "Árabes"
+    preco: 279
   }),
   "MAISON AL HAMBRA|VIBE JEAN LOWE ALHAMBRA — 100 ml": Object.freeze({
     nome: "VIBE JEAN LOWE ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 279,
-    linhaPlanilha: 225,
-    categoria: "Árabes"
+    preco: 279
   }),
   "MAISON AL HAMBRA|BLOSSOM OLIVIA ALHAMBRA — 100 ml": Object.freeze({
     nome: "BLOSSOM OLIVIA ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 270,
-    linhaPlanilha: 226,
-    categoria: "Árabes"
+    preco: 270
   }),
   "MAISON AL HAMBRA|JEAN LOWE IMMORTEL MASCULINO ALHAMBRA — 100 ml": Object.freeze({
     nome: "JEAN LOWE IMMORTEL MASCULINO ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 270,
-    linhaPlanilha: 227,
-    categoria: "Árabes"
+    preco: 270
   }),
   "MAISON AL HAMBRA|INFINI MUSK MAISON ALHAMBRW — 100 ml": Object.freeze({
     nome: "INFINI MUSK MAISON ALHAMBRW — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 269,
-    linhaPlanilha: 228,
-    categoria: "Árabes"
+    preco: 269
   }),
   "MAISON AL HAMBRA|LA VOIE FEMININO MAISON — 100 ml": Object.freeze({
     nome: "LA VOIE FEMININO MAISON — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 269,
-    linhaPlanilha: 229,
-    categoria: "Árabes"
+    preco: 269
   }),
   "MAISON AL HAMBRA|LAST NIGHT IN MIAMI ALHAMBRA — 100 ml": Object.freeze({
     nome: "LAST NIGHT IN MIAMI ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 269,
-    linhaPlanilha: 230,
-    categoria: "Árabes"
+    preco: 269
   }),
   "MAISON AL HAMBRA|NO.2 MEN ALHAMBRA — 100 ml": Object.freeze({
     nome: "NO.2 MEN ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 260,
-    linhaPlanilha: 231,
-    categoria: "Árabes"
+    preco: 260
   }),
   "MAISON AL HAMBRA|AQUA JORGE DI PROFUMO ALHAMBRA — 100 ml": Object.freeze({
     nome: "AQUA JORGE DI PROFUMO ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 259,
-    linhaPlanilha: 232,
-    categoria: "Árabes"
+    preco: 259
   }),
   "MAISON AL HAMBRA|COEUR BLOSSOM MAISON ALHAMBRA — 100 ml": Object.freeze({
     nome: "COEUR BLOSSOM MAISON ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 259,
-    linhaPlanilha: 233,
-    categoria: "Árabes"
+    preco: 259
   }),
   "MAISON AL HAMBRA|UNK. NO IDENTITY MAISON ALHAMBRA — 100 ml": Object.freeze({
     nome: "UNK. NO IDENTITY MAISON ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 259,
-    linhaPlanilha: 234,
-    categoria: "Árabes"
+    preco: 259
   }),
   "MAISON AL HAMBRA|VICTORIOSO TRADICIONAL ALHAMBRA — 100 ml": Object.freeze({
     nome: "VICTORIOSO TRADICIONAL ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 259,
-    linhaPlanilha: 235,
-    categoria: "Árabes"
+    preco: 259
   }),
   "MAISON AL HAMBRA|BRONZE FOR MAN ALHAMBRA — 100 ml": Object.freeze({
     nome: "BRONZE FOR MAN ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 250,
-    linhaPlanilha: 236,
-    categoria: "Árabes"
+    preco: 250
   }),
   "MAISON AL HAMBRA|JORGE DEEP BLUE DI PROFUMO ALHAMBRA — 100 ml": Object.freeze({
     nome: "JORGE DEEP BLUE DI PROFUMO ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 250,
-    linhaPlanilha: 237,
-    categoria: "Árabes"
+    preco: 250
   }),
   "MAISON AL HAMBRA|JORGE DI PROFUMO MASCULINO MAISON — 100 ml": Object.freeze({
     nome: "JORGE DI PROFUMO MASCULINO MAISON — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 250,
-    linhaPlanilha: 238,
-    categoria: "Árabes"
+    preco: 250
   }),
   "MAISON AL HAMBRA|MYTH VICTORIOSO ALHAMBRA — 100 ml": Object.freeze({
     nome: "MYTH VICTORIOSO ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 250,
-    linhaPlanilha: 239,
-    categoria: "Árabes"
+    preco: 250
   }),
   "MAISON AL HAMBRA|SUMMIT ELIXIR ALHAMBRA — 100 ml": Object.freeze({
     nome: "SUMMIT ELIXIR ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 250,
-    linhaPlanilha: 240,
-    categoria: "Árabes"
+    preco: 250
   }),
   "MAISON AL HAMBRA|TRADICIONAL LA VIVACITE MAISON — 100 ml": Object.freeze({
     nome: "TRADICIONAL LA VIVACITE MAISON — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 250,
-    linhaPlanilha: 241,
-    categoria: "Árabes"
+    preco: 250
   }),
   "MAISON AL HAMBRA|GLACIER FLORA MAISON ALHAMBRA — 100 ml": Object.freeze({
     nome: "GLACIER FLORA MAISON ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 249,
-    linhaPlanilha: 242,
-    categoria: "Árabes"
+    preco: 249
   }),
   "MAISON AL HAMBRA|SO GLAM ROUGE INTENSE ALHAMBRA — 100 ml": Object.freeze({
     nome: "SO GLAM ROUGE INTENSE ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 249,
-    linhaPlanilha: 243,
-    categoria: "Árabes"
+    preco: 249
   }),
   "MAISON AL HAMBRA|INTRUDE ALHAMBRA — 100 ml": Object.freeze({
     nome: "INTRUDE ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 240,
-    linhaPlanilha: 244,
-    categoria: "Árabes"
+    preco: 240
   }),
   "MAISON AL HAMBRA|SCEPTRE AMAZONITE UNISSEX MAISON — 100 ml": Object.freeze({
     nome: "SCEPTRE AMAZONITE UNISSEX MAISON — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 240,
-    linhaPlanilha: 245,
-    categoria: "Árabes"
+    preco: 240
   }),
   "MAISON AL HAMBRA|ALIVE NOW MAISON ALHAMBRA — 100 ml": Object.freeze({
     nome: "ALIVE NOW MAISON ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 239,
-    linhaPlanilha: 246,
-    categoria: "Árabes"
+    preco: 239
   }),
   "MAISON AL HAMBRA|IN PERFECT HARMONY MAISON ALHAMBRA — 60 ml": Object.freeze({
     nome: "IN PERFECT HARMONY MAISON ALHAMBRA — 60 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 239,
-    linhaPlanilha: 247,
-    categoria: "Árabes"
+    preco: 239
   }),
   "MAISON AL HAMBRA|MAISON ALHAMBRA CORAL BLUSH — 80 ml": Object.freeze({
     nome: "MAISON ALHAMBRA CORAL BLUSH — 80 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 239,
-    linhaPlanilha: 248,
-    categoria: "Árabes"
+    preco: 239
   }),
   "MAISON AL HAMBRA|OASIS MAISON ALHAMBRA — 100 ml": Object.freeze({
     nome: "OASIS MAISON ALHAMBRA — 100 ml",
     marca: "MAISON AL HAMBRA",
-    preco: 239,
-    linhaPlanilha: 249,
-    categoria: "Árabes"
+    preco: 239
   }),
   "FRENCH AVENUE|FRENCH AVENUE LIQUID BRUN LIMITED EDITION — 150 ml": Object.freeze({
     nome: "FRENCH AVENUE LIQUID BRUN LIMITED EDITION — 150 ml",
     marca: "FRENCH AVENUE",
-    preco: 479,
-    linhaPlanilha: 250,
-    categoria: "Árabes"
+    preco: 479
   }),
   "FRENCH AVENUE|FRENCH AVENUE KIT AROMATIX SUMMER VIBES BLUE — 5x30 ml": Object.freeze({
     nome: "FRENCH AVENUE KIT AROMATIX SUMMER VIBES BLUE — 5x30 ml",
     marca: "FRENCH AVENUE",
-    preco: 469,
-    linhaPlanilha: 251,
-    categoria: "Árabes"
+    preco: 469
   }),
   "FRENCH AVENUE|FRENCH AVENUE SPECTRE GHOST — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE SPECTRE GHOST — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 399,
-    linhaPlanilha: 252,
-    categoria: "Árabes"
+    preco: 399
   }),
   "FRENCH AVENUE|FRENCH AVENUE LIQUID BRUN — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE LIQUID BRUN — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 369,
-    linhaPlanilha: 253,
-    categoria: "Árabes"
+    preco: 369
   }),
   "FRENCH AVENUE|FRENCH AVENUE MARMARA — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE MARMARA — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 369,
-    linhaPlanilha: 254,
-    categoria: "Árabes"
+    preco: 369
   }),
   "FRENCH AVENUE|FRENCH AVENUE NABATIEH — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE NABATIEH — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 369,
-    linhaPlanilha: 255,
-    categoria: "Árabes"
+    preco: 369
   }),
   "FRENCH AVENUE|FRENCH AVENUE SAFARI BREEZE — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE SAFARI BREEZE — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 369,
-    linhaPlanilha: 256,
-    categoria: "Árabes"
+    preco: 369
   }),
   "FRENCH AVENUE|FRENCH AVENUE ATLANTIS EXTRAIT — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE ATLANTIS EXTRAIT — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 349,
-    linhaPlanilha: 257,
-    categoria: "Árabes"
+    preco: 349
   }),
   "FRENCH AVENUE|FRENCH AVENUE GRECIA — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE GRECIA — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 349,
-    linhaPlanilha: 258,
-    categoria: "Árabes"
+    preco: 349
   }),
   "FRENCH AVENUE|FRENCH AVENUE IRIDA — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE IRIDA — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 349,
-    linhaPlanilha: 259,
-    categoria: "Árabes"
+    preco: 349
   }),
   "FRENCH AVENUE|FRENCH AVENUE VULCAN FEU — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE VULCAN FEU — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 349,
-    linhaPlanilha: 260,
-    categoria: "Árabes"
+    preco: 349
   }),
   "FRENCH AVENUE|FRENCH AVENUE VENENO BIANCO — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE VENENO BIANCO — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 339,
-    linhaPlanilha: 261,
-    categoria: "Árabes"
+    preco: 339
   }),
   "FRENCH AVENUE|FRENCH AVENUE CHAOS — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE CHAOS — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 329,
-    linhaPlanilha: 262,
-    categoria: "Árabes"
+    preco: 329
   }),
   "FRENCH AVENUE|FRENCH AVENUE DELLA — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE DELLA — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 329,
-    linhaPlanilha: 263,
-    categoria: "Árabes"
+    preco: 329
   }),
   "FRENCH AVENUE|FRENCH AVENUE HAYDAN — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE HAYDAN — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 329,
-    linhaPlanilha: 264,
-    categoria: "Árabes"
+    preco: 329
   }),
   "FRENCH AVENUE|FRENCH AVENUE LE FALCON — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE LE FALCON — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 329,
-    linhaPlanilha: 265,
-    categoria: "Árabes"
+    preco: 329
   }),
   "FRENCH AVENUE|FRENCH AVENUE OLENA — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE OLENA — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 329,
-    linhaPlanilha: 266,
-    categoria: "Árabes"
+    preco: 329
   }),
   "FRENCH AVENUE|FRENCH AVENUE VENENO SCARLET — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE VENENO SCARLET — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 329,
-    linhaPlanilha: 267,
-    categoria: "Árabes"
+    preco: 329
   }),
   "FRENCH AVENUE|FRENCH AVENUE AZZURE AOUD — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE AZZURE AOUD — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 319,
-    linhaPlanilha: 268,
-    categoria: "Árabes"
+    preco: 319
   }),
   "FRENCH AVENUE|GENESIS GEMINI FRENCH — 100 ml": Object.freeze({
     nome: "GENESIS GEMINI FRENCH — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 319,
-    linhaPlanilha: 269,
-    categoria: "Árabes"
+    preco: 319
   }),
   "FRENCH AVENUE|GENESIS LEO FRENCH — 100 ml": Object.freeze({
     nome: "GENESIS LEO FRENCH — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 319,
-    linhaPlanilha: 270,
-    categoria: "Árabes"
+    preco: 319
   }),
   "FRENCH AVENUE|GENESIS PISCES FRENCG — 100 ml": Object.freeze({
     nome: "GENESIS PISCES FRENCG — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 319,
-    linhaPlanilha: 271,
-    categoria: "Árabes"
+    preco: 319
   }),
   "FRENCH AVENUE|GENESIS TAURUS FRENCH — 100 ml": Object.freeze({
     nome: "GENESIS TAURUS FRENCH — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 319,
-    linhaPlanilha: 272,
-    categoria: "Árabes"
+    preco: 319
   }),
   "FRENCH AVENUE|FRENCH AVENUE VULCAN BAIE (ROSA) — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE VULCAN BAIE (ROSA) — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 309,
-    linhaPlanilha: 273,
-    categoria: "Árabes"
+    preco: 309
   }),
   "FRENCH AVENUE|FRENCH AVENUE VULCAN SABLE (MARROM) — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE VULCAN SABLE (MARROM) — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 299,
-    linhaPlanilha: 274,
-    categoria: "Árabes"
+    preco: 299
   }),
   "FRENCH AVENUE|FRENCH AVENUE COCOA MORADO — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE COCOA MORADO — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 280,
-    linhaPlanilha: 275,
-    categoria: "Árabes"
+    preco: 280
   }),
   "FRENCH AVENUE|FRENCH AVENUE SWEET PARADISE — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE SWEET PARADISE — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 269,
-    linhaPlanilha: 276,
-    categoria: "Árabes"
+    preco: 269
   }),
   "FRENCH AVENUE|FRENCH AVENUE TROPICAL KISS — 100 ml": Object.freeze({
     nome: "FRENCH AVENUE TROPICAL KISS — 100 ml",
     marca: "FRENCH AVENUE",
-    preco: 269,
-    linhaPlanilha: 277,
-    categoria: "Árabes"
+    preco: 269
   }),
   "AURORA SCENTS|AURORA SCENTS SUMMER — 100 ml": Object.freeze({
     nome: "AURORA SCENTS SUMMER — 100 ml",
     marca: "AURORA SCENTS",
-    preco: 409,
-    linhaPlanilha: 278,
-    categoria: "Árabes"
+    preco: 409
   }),
   "AURORA SCENTS|CHERRY IN THE WOODS AURORA — 100 ml": Object.freeze({
     nome: "CHERRY IN THE WOODS AURORA — 100 ml",
     marca: "AURORA SCENTS",
-    preco: 409,
-    linhaPlanilha: 279,
-    categoria: "Árabes"
+    preco: 409
   }),
   "AURORA SCENTS|LA BETE DU GEVAUDAN AURORA SCENTS — 100 ml": Object.freeze({
     nome: "LA BETE DU GEVAUDAN AURORA SCENTS — 100 ml",
     marca: "AURORA SCENTS",
-    preco: 409,
-    linhaPlanilha: 280,
-    categoria: "Árabes"
+    preco: 409
   }),
   "AURORA SCENTS|GEMINI & GEMINI BLOOM AURORA — 2x50 ml": Object.freeze({
     nome: "GEMINI & GEMINI BLOOM AURORA — 2x50 ml",
     marca: "AURORA SCENTS",
-    preco: 400,
-    linhaPlanilha: 281,
-    categoria: "Árabes"
+    preco: 400
   }),
   "AURORA SCENTS|DECIDUOUS WINTER AURORA — 100 ml": Object.freeze({
     nome: "DECIDUOUS WINTER AURORA — 100 ml",
     marca: "AURORA SCENTS",
-    preco: 390,
-    linhaPlanilha: 282,
-    categoria: "Árabes"
+    preco: 390
   }),
   "AURORA SCENTS|MOON DUST AURORA — 100 ml": Object.freeze({
     nome: "MOON DUST AURORA — 100 ml",
     marca: "AURORA SCENTS",
-    preco: 379,
-    linhaPlanilha: 283,
-    categoria: "Árabes"
+    preco: 379
   }),
   "AURORA SCENTS|RAGE OF THE OCEAN AURORA — 100 ml": Object.freeze({
     nome: "RAGE OF THE OCEAN AURORA — 100 ml",
     marca: "AURORA SCENTS",
-    preco: 379,
-    linhaPlanilha: 284,
-    categoria: "Árabes"
+    preco: 379
   }),
   "AURORA SCENTS|ROYAL GREEN AURORA — 100 ml": Object.freeze({
     nome: "ROYAL GREEN AURORA — 100 ml",
     marca: "AURORA SCENTS",
-    preco: 379,
-    linhaPlanilha: 285,
-    categoria: "Árabes"
+    preco: 379
   }),
   "AURORA SCENTS|SAFFRON EXTRAIT AURORA — 100 ml": Object.freeze({
     nome: "SAFFRON EXTRAIT AURORA — 100 ml",
     marca: "AURORA SCENTS",
-    preco: 379,
-    linhaPlanilha: 286,
-    categoria: "Árabes"
+    preco: 379
   }),
   "AURORA SCENTS|AURA GOLD AURORA — 100 ml": Object.freeze({
     nome: "AURA GOLD AURORA — 100 ml",
     marca: "AURORA SCENTS",
-    preco: 370,
-    linhaPlanilha: 287,
-    categoria: "Árabes"
+    preco: 370
   }),
   "AURORA SCENTS|NOIR GEMINI & GEMINI AURORA — 2x50 ml": Object.freeze({
     nome: "NOIR GEMINI & GEMINI AURORA — 2x50 ml",
     marca: "AURORA SCENTS",
-    preco: 370,
-    linhaPlanilha: 288,
-    categoria: "Árabes"
+    preco: 370
   }),
   "AURORA SCENTS|ELITE VIP AURORA — 100 ml": Object.freeze({
     nome: "ELITE VIP AURORA — 100 ml",
     marca: "AURORA SCENTS",
-    preco: 360,
-    linhaPlanilha: 289,
-    categoria: "Árabes"
+    preco: 360
   }),
   "AURORA SCENTS|HABANERA BLACK AURORA — 80 ml": Object.freeze({
     nome: "HABANERA BLACK AURORA — 80 ml",
     marca: "AURORA SCENTS",
-    preco: 359,
-    linhaPlanilha: 290,
-    categoria: "Árabes"
+    preco: 359
   }),
   "AURORA SCENTS|HABANERA RED AURORA — 80 ml": Object.freeze({
     nome: "HABANERA RED AURORA — 80 ml",
     marca: "AURORA SCENTS",
-    preco: 359,
-    linhaPlanilha: 291,
-    categoria: "Árabes"
+    preco: 359
   }),
   "AURORA SCENTS|HABANERA WHITE AURORA — 80 ml": Object.freeze({
     nome: "HABANERA WHITE AURORA — 80 ml",
     marca: "AURORA SCENTS",
-    preco: 359,
-    linhaPlanilha: 292,
-    categoria: "Árabes"
+    preco: 359
   }),
   "AURORA SCENTS|CLEOPATRA AURORA SCENTS — 100 ml": Object.freeze({
     nome: "CLEOPATRA AURORA SCENTS — 100 ml",
     marca: "AURORA SCENTS",
-    preco: 350,
-    linhaPlanilha: 293,
-    categoria: "Árabes"
+    preco: 350
   }),
   "AURORA SCENTS|PHARAOH AURORA — 100 ml": Object.freeze({
     nome: "PHARAOH AURORA — 100 ml",
     marca: "AURORA SCENTS",
-    preco: 350,
-    linhaPlanilha: 294,
-    categoria: "Árabes"
+    preco: 350
   }),
   "AURORA SCENTS|TRADICIONAL ELITE AURORA — 100 ml": Object.freeze({
     nome: "TRADICIONAL ELITE AURORA — 100 ml",
     marca: "AURORA SCENTS",
-    preco: 349,
-    linhaPlanilha: 295,
-    categoria: "Árabes"
+    preco: 349
   }),
   "AURORA SCENTS|AURORA SCENTS OLIBANUM — 100 ml": Object.freeze({
     nome: "AURORA SCENTS OLIBANUM — 100 ml",
     marca: "AURORA SCENTS",
-    preco: 329,
-    linhaPlanilha: 296,
-    categoria: "Árabes"
+    preco: 329
   }),
   "AURORA SCENTS|ILLICIT AURORA — 100 ml": Object.freeze({
     nome: "ILLICIT AURORA — 100 ml",
     marca: "AURORA SCENTS",
-    preco: 329,
-    linhaPlanilha: 297,
-    categoria: "Árabes"
+    preco: 329
   }),
   "MAISON ASRAR|MUHARIB ASRAR — 100 ml": Object.freeze({
     nome: "MUHARIB ASRAR — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 529,
-    linhaPlanilha: 298,
-    categoria: "Árabes"
+    preco: 529
   }),
   "MAISON ASRAR|VANGUARD ASRAR — 100 ml": Object.freeze({
     nome: "VANGUARD ASRAR — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 529,
-    linhaPlanilha: 299,
-    categoria: "Árabes"
+    preco: 529
   }),
   "MAISON ASRAR|REGENT ASRAR — 100 ml": Object.freeze({
     nome: "REGENT ASRAR — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 489,
-    linhaPlanilha: 300,
-    categoria: "Árabes"
+    preco: 489
   }),
   "MAISON ASRAR|THRILLER MAISON ASRAR — 100 ml": Object.freeze({
     nome: "THRILLER MAISON ASRAR — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 489,
-    linhaPlanilha: 301,
-    categoria: "Árabes"
+    preco: 489
   }),
   "MAISON ASRAR|FARIS AL ARAB ASRAR — 100 ml": Object.freeze({
     nome: "FARIS AL ARAB ASRAR — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 470,
-    linhaPlanilha: 302,
-    categoria: "Árabes"
+    preco: 470
   }),
   "MAISON ASRAR|TREASURE MAISON ASRAR — 100 ml": Object.freeze({
     nome: "TREASURE MAISON ASRAR — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 470,
-    linhaPlanilha: 303,
-    categoria: "Árabes"
+    preco: 470
   }),
   "MAISON ASRAR|VANILLA VOYAGE FEMININO ASRAR — 100 ml": Object.freeze({
     nome: "VANILLA VOYAGE FEMININO ASRAR — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 419,
-    linhaPlanilha: 304,
-    categoria: "Árabes"
+    preco: 419
   }),
   "MAISON ASRAR|LEGACY ASRAR — 100 ml": Object.freeze({
     nome: "LEGACY ASRAR — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 409,
-    linhaPlanilha: 305,
-    categoria: "Árabes"
+    preco: 409
   }),
   "MAISON ASRAR|ROSÉ ASRAR — 100 ml": Object.freeze({
     nome: "ROSÉ ASRAR — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 390,
-    linhaPlanilha: 306,
-    categoria: "Árabes"
+    preco: 390
   }),
   "MAISON ASRAR|SILVER ELIXIR UNISSEX ASRAR — 100 ml": Object.freeze({
     nome: "SILVER ELIXIR UNISSEX ASRAR — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 370,
-    linhaPlanilha: 307,
-    categoria: "Árabes"
+    preco: 370
   }),
   "MAISON ASRAR|MAISON ASRAR INFINA — 100 ml": Object.freeze({
     nome: "MAISON ASRAR INFINA — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 359,
-    linhaPlanilha: 308,
-    categoria: "Árabes"
+    preco: 359
   }),
   "MAISON ASRAR|MAISON ASRAR LIBRAE — 100 ml": Object.freeze({
     nome: "MAISON ASRAR LIBRAE — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 359,
-    linhaPlanilha: 309,
-    categoria: "Árabes"
+    preco: 359
   }),
   "MAISON ASRAR|AURA VANILLA ASRAR — 100 ml": Object.freeze({
     nome: "AURA VANILLA ASRAR — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 349,
-    linhaPlanilha: 310,
-    categoria: "Árabes"
+    preco: 349
   }),
   "MAISON ASRAR|MAISON ASRAR LEO — 100 ml": Object.freeze({
     nome: "MAISON ASRAR LEO — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 329,
-    linhaPlanilha: 311,
-    categoria: "Árabes"
+    preco: 329
   }),
   "MAISON ASRAR|REY UNISSEX ASRAR — 100 ml": Object.freeze({
     nome: "REY UNISSEX ASRAR — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 329,
-    linhaPlanilha: 312,
-    categoria: "Árabes"
+    preco: 329
   }),
   "MAISON ASRAR|THRONE ECLIPSE ASRAR — 100 ml": Object.freeze({
     nome: "THRONE ECLIPSE ASRAR — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 329,
-    linhaPlanilha: 313,
-    categoria: "Árabes"
+    preco: 329
   }),
   "MAISON ASRAR|GOLD NOIR ASRAR — 100 ml": Object.freeze({
     nome: "GOLD NOIR ASRAR — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 320,
-    linhaPlanilha: 314,
-    categoria: "Árabes"
+    preco: 320
   }),
   "MAISON ASRAR|OH HONEY ASRAR — 100 ml": Object.freeze({
     nome: "OH HONEY ASRAR — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 319,
-    linhaPlanilha: 315,
-    categoria: "Árabes"
+    preco: 319
   }),
   "MAISON ASRAR|ASRAR MOHRA — 100 ml": Object.freeze({
     nome: "ASRAR MOHRA — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 279,
-    linhaPlanilha: 316,
-    categoria: "Árabes"
+    preco: 279
   }),
   "MAISON ASRAR|MAISON ASRAR ASEEL — 100 ml": Object.freeze({
     nome: "MAISON ASRAR ASEEL — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 279,
-    linhaPlanilha: 317,
-    categoria: "Árabes"
+    preco: 279
   }),
   "MAISON ASRAR|FLAIR MAISON ASRAR — 100 ml": Object.freeze({
     nome: "FLAIR MAISON ASRAR — 100 ml",
     marca: "MAISON ASRAR",
-    preco: 269,
-    linhaPlanilha: 318,
-    categoria: "Árabes"
+    preco: 269
   }),
   "MAISON ASRAR|SUNSET IN CAPRI ASRAR — 90 ml": Object.freeze({
     nome: "SUNSET IN CAPRI ASRAR — 90 ml",
     marca: "MAISON ASRAR",
-    preco: 259,
-    linhaPlanilha: 319,
-    categoria: "Árabes"
+    preco: 259
   }),
   "ORIENTICA|NARDO OUD UNISSEX LUXURY ORIENTICA — 80 ml": Object.freeze({
     nome: "NARDO OUD UNISSEX LUXURY ORIENTICA — 80 ml",
     marca: "ORIENTICA",
-    preco: 629,
-    linhaPlanilha: 320,
-    categoria: "Árabes"
+    preco: 629
   }),
   "ORIENTICA|GIFTSET ROYAL AMBER 80ML+7,5ML+2X10ML — 80 ml": Object.freeze({
     nome: "GIFTSET ROYAL AMBER 80ML+7,5ML+2X10ML — 80 ml",
     marca: "ORIENTICA",
-    preco: 599,
-    linhaPlanilha: 321,
-    categoria: "Árabes"
+    preco: 599
   }),
   "ORIENTICA|ORIENTICA AZURE FANTASY - UNISSEX — 80 ml": Object.freeze({
     nome: "ORIENTICA AZURE FANTASY - UNISSEX — 80 ml",
     marca: "ORIENTICA",
-    preco: 589,
-    linhaPlanilha: 322,
-    categoria: "Árabes"
+    preco: 589
   }),
   "ORIENTICA|ORIENTICA IMPERIAL JADE — 80 ml": Object.freeze({
     nome: "ORIENTICA IMPERIAL JADE — 80 ml",
     marca: "ORIENTICA",
-    preco: 589,
-    linhaPlanilha: 323,
-    categoria: "Árabes"
+    preco: 589
   }),
   "ORIENTICA|ROYAL CROWN ORIENTICA — 80 ml": Object.freeze({
     nome: "ROYAL CROWN ORIENTICA — 80 ml",
     marca: "ORIENTICA",
-    preco: 589,
-    linhaPlanilha: 324,
-    categoria: "Árabes"
+    preco: 589
   }),
   "ORIENTICA|ROYAL DYNASTY LUXURY UNISSEX ORIENTICA — 80 ml": Object.freeze({
     nome: "ROYAL DYNASTY LUXURY UNISSEX ORIENTICA — 80 ml",
     marca: "ORIENTICA",
-    preco: 589,
-    linhaPlanilha: 325,
-    categoria: "Árabes"
+    preco: 589
   }),
   "ORIENTICA|ROYAL MONARCH ORIENTICA — 80 ml": Object.freeze({
     nome: "ROYAL MONARCH ORIENTICA — 80 ml",
     marca: "ORIENTICA",
-    preco: 589,
-    linhaPlanilha: 326,
-    categoria: "Árabes"
+    preco: 589
   }),
   "ORIENTICA|DANIA LUXURY FEMININO ORIENTICA — 80 ml": Object.freeze({
     nome: "DANIA LUXURY FEMININO ORIENTICA — 80 ml",
     marca: "ORIENTICA",
-    preco: 579,
-    linhaPlanilha: 327,
-    categoria: "Árabes"
+    preco: 579
   }),
   "ORIENTICA|ROSE ECLAT ORIENTICA — 80 ml": Object.freeze({
     nome: "ROSE ECLAT ORIENTICA — 80 ml",
     marca: "ORIENTICA",
-    preco: 559,
-    linhaPlanilha: 328,
-    categoria: "Árabes"
+    preco: 559
   }),
   "ORIENTICA|ROYAL NOBLE LUXURY UNISSEX ORIENTICA — 80 ml": Object.freeze({
     nome: "ROYAL NOBLE LUXURY UNISSEX ORIENTICA — 80 ml",
     marca: "ORIENTICA",
-    preco: 549,
-    linhaPlanilha: 329,
-    categoria: "Árabes"
+    preco: 549
   }),
   "ORIENTICA|ROYAL VICTORY ORIENTICA — 80 ml": Object.freeze({
     nome: "ROYAL VICTORY ORIENTICA — 80 ml",
     marca: "ORIENTICA",
-    preco: 549,
-    linhaPlanilha: 330,
-    categoria: "Árabes"
+    preco: 549
   }),
   "ORIENTICA|CAFE ARABICA ORIENTICA — 80 ml": Object.freeze({
     nome: "CAFE ARABICA ORIENTICA — 80 ml",
     marca: "ORIENTICA",
-    preco: 519,
-    linhaPlanilha: 331,
-    categoria: "Árabes"
+    preco: 519
   }),
   "ORIENTICA|GIFTSET BAG AMBER NOIR 80ML+7,5ML+ATOMIZER ORIENTICA — 80 ml": Object.freeze({
     nome: "GIFTSET BAG AMBER NOIR 80ML+7,5ML+ATOMIZER ORIENTICA — 80 ml",
     marca: "ORIENTICA",
-    preco: 519,
-    linhaPlanilha: 332,
-    categoria: "Árabes"
+    preco: 519
   }),
   "ORIENTICA|GIFTSET BAG AMBER ROUGE 80ML+7,5ML+ATOMIZER — 80 ml": Object.freeze({
     nome: "GIFTSET BAG AMBER ROUGE 80ML+7,5ML+ATOMIZER — 80 ml",
     marca: "ORIENTICA",
-    preco: 519,
-    linhaPlanilha: 333,
-    categoria: "Árabes"
+    preco: 519
   }),
   "ORIENTICA|PISTACHE ABSOLU ORIENTICA — 80 ml": Object.freeze({
     nome: "PISTACHE ABSOLU ORIENTICA — 80 ml",
     marca: "ORIENTICA",
-    preco: 519,
-    linhaPlanilha: 334,
-    categoria: "Árabes"
+    preco: 519
   }),
   "ORIENTICA|GIFT BLEU+ROYAL AMB+AMBER 3X30ML ORIENTICA — 3x30 ml": Object.freeze({
     nome: "GIFT BLEU+ROYAL AMB+AMBER 3X30ML ORIENTICA — 3x30 ml",
     marca: "ORIENTICA",
-    preco: 509,
-    linhaPlanilha: 335,
-    categoria: "Árabes"
+    preco: 509
   }),
   "ORIENTICA|GIFT OUD SAFFRON+ROYAL AMB+AMBER ROUGE 3X30ML ORIENTICA — 3x30 ml": Object.freeze({
     nome: "GIFT OUD SAFFRON+ROYAL AMB+AMBER ROUGE 3X30ML ORIENTICA — 3x30 ml",
     marca: "ORIENTICA",
-    preco: 509,
-    linhaPlanilha: 336,
-    categoria: "Árabes"
+    preco: 509
   }),
   "ORIENTICA|SOLEIL ORIENTICA — 80 ml": Object.freeze({
     nome: "SOLEIL ORIENTICA — 80 ml",
     marca: "ORIENTICA",
-    preco: 509,
-    linhaPlanilha: 337,
-    categoria: "Árabes"
+    preco: 509
   }),
   "ORIENTICA|AMBER NOIR UNISSEX ORIENTICA — 80 ml": Object.freeze({
     nome: "AMBER NOIR UNISSEX ORIENTICA — 80 ml",
     marca: "ORIENTICA",
-    preco: 490,
-    linhaPlanilha: 338,
-    categoria: "Árabes"
+    preco: 490
   }),
   "ORIENTICA|ROYAL AMBER ORIENTICA — 80 ml": Object.freeze({
     nome: "ROYAL AMBER ORIENTICA — 80 ml",
     marca: "ORIENTICA",
-    preco: 490,
-    linhaPlanilha: 339,
-    categoria: "Árabes"
+    preco: 490
   }),
   "ORIENTICA|VELVET GOLD UNISSEX ORIENTICA — 80 ml": Object.freeze({
     nome: "VELVET GOLD UNISSEX ORIENTICA — 80 ml",
     marca: "ORIENTICA",
-    preco: 490,
-    linhaPlanilha: 340,
-    categoria: "Árabes"
+    preco: 490
   }),
   "ORIENTICA|AMBER ROUGE ORIENTICA — 80 ml": Object.freeze({
     nome: "AMBER ROUGE ORIENTICA — 80 ml",
     marca: "ORIENTICA",
-    preco: 429,
-    linhaPlanilha: 341,
-    categoria: "Árabes"
+    preco: 429
   }),
   "ORIENTICA|AMBER ROUGE ORIENTICA — 30 ml": Object.freeze({
     nome: "AMBER ROUGE ORIENTICA — 30 ml",
     marca: "ORIENTICA",
-    preco: 379,
-    linhaPlanilha: 342,
-    categoria: "Árabes"
+    preco: 379
   }),
   "ORIENTICA|ROYAL AMBER ORIENTICA — 30 ml": Object.freeze({
     nome: "ROYAL AMBER ORIENTICA — 30 ml",
     marca: "ORIENTICA",
-    preco: 379,
-    linhaPlanilha: 343,
-    categoria: "Árabes"
+    preco: 379
   }),
   "ARMAF|CLUB DE NUIT INTENSE EDP MAN ARMAF — 200 ml": Object.freeze({
     nome: "CLUB DE NUIT INTENSE EDP MAN ARMAF — 200 ml",
     marca: "ARMAF",
-    preco: 469,
-    linhaPlanilha: 344,
-    categoria: "Árabes"
+    preco: 469
   }),
   "ARMAF|ARMAF CLUB DE NUIT INTENSO FUEGO — 105 ml": Object.freeze({
     nome: "ARMAF CLUB DE NUIT INTENSO FUEGO — 105 ml",
     marca: "ARMAF",
-    preco: 469,
-    linhaPlanilha: 345,
-    categoria: "Árabes"
+    preco: 469
   }),
   "ARMAF|KIT CLUB DE NUIT MALEKA 4PCS": Object.freeze({
     nome: "KIT CLUB DE NUIT MALEKA 4PCS",
     marca: "ARMAF",
-    preco: 450,
-    linhaPlanilha: 346,
-    categoria: "Árabes"
+    preco: 450
   }),
   "ARMAF|ARMAF OVERDOSE CLUB DE NUIT INTENSE — 100 ml": Object.freeze({
     nome: "ARMAF OVERDOSE CLUB DE NUIT INTENSE — 100 ml",
     marca: "ARMAF",
-    preco: 429,
-    linhaPlanilha: 347,
-    categoria: "Árabes"
+    preco: 429
   }),
   "ARMAF|KIT CLUB DE NUIT INTENSE MAN 4PCS ARMAF": Object.freeze({
     nome: "KIT CLUB DE NUIT INTENSE MAN 4PCS ARMAF",
     marca: "ARMAF",
-    preco: 429,
-    linhaPlanilha: 348,
-    categoria: "Árabes"
+    preco: 429
   }),
   "ARMAF|KIT CLUB DE NUIT WOMAN 4PCS ARMAF": Object.freeze({
     nome: "KIT CLUB DE NUIT WOMAN 4PCS ARMAF",
     marca: "ARMAF",
-    preco: 420,
-    linhaPlanilha: 349,
-    categoria: "Árabes"
+    preco: 420
   }),
   "ARMAF|ARMAF INFINITY SILVER — 100 ml": Object.freeze({
     nome: "ARMAF INFINITY SILVER — 100 ml",
     marca: "ARMAF",
-    preco: 410,
-    linhaPlanilha: 350,
-    categoria: "Árabes"
+    preco: 410
   }),
   "ARMAF|ARMAF CLUB DE NUIT ELITE — 105 ml": Object.freeze({
     nome: "ARMAF CLUB DE NUIT ELITE — 105 ml",
     marca: "ARMAF",
-    preco: 399,
-    linhaPlanilha: 351,
-    categoria: "Árabes"
+    preco: 399
   }),
   "ARMAF|ARMAF DUNESCAPE DUBAI — 105 ml": Object.freeze({
     nome: "ARMAF DUNESCAPE DUBAI — 105 ml",
     marca: "ARMAF",
-    preco: 380,
-    linhaPlanilha: 352,
-    categoria: "Árabes"
+    preco: 380
   }),
   "ARMAF|KIT ODYSSEY CANDEE GIFTSET ARMAF": Object.freeze({
     nome: "KIT ODYSSEY CANDEE GIFTSET ARMAF",
     marca: "ARMAF",
-    preco: 379,
-    linhaPlanilha: 353,
-    categoria: "Árabes"
+    preco: 379
   }),
   "ARMAF|KIT ODYSSEY LIMONI 4PCS GIFTSET ARMAF": Object.freeze({
     nome: "KIT ODYSSEY LIMONI 4PCS GIFTSET ARMAF",
     marca: "ARMAF",
-    preco: 379,
-    linhaPlanilha: 354,
-    categoria: "Árabes"
+    preco: 379
   }),
   "ARMAF|KIT ODYSSEY SPECTRA 4PCS GIFTSET ARMAF": Object.freeze({
     nome: "KIT ODYSSEY SPECTRA 4PCS GIFTSET ARMAF",
     marca: "ARMAF",
-    preco: 379,
-    linhaPlanilha: 355,
-    categoria: "Árabes"
+    preco: 379
   }),
   "ARMAF|KIT ODYSSEY WHITE HOMME 4PCS GIFTSET ARMAF": Object.freeze({
     nome: "KIT ODYSSEY WHITE HOMME 4PCS GIFTSET ARMAF",
     marca: "ARMAF",
-    preco: 379,
-    linhaPlanilha: 356,
-    categoria: "Árabes"
+    preco: 379
   }),
   "ARMAF|KIT ODYSSEY TYRANT 4PCS GIFTSET ARMAF": Object.freeze({
     nome: "KIT ODYSSEY TYRANT 4PCS GIFTSET ARMAF",
     marca: "ARMAF",
-    preco: 359,
-    linhaPlanilha: 357,
-    categoria: "Árabes"
+    preco: 359
   }),
   "ARMAF|LIONHEART MAN CLUB DE NUIT ARMAF": Object.freeze({
     nome: "LIONHEART MAN CLUB DE NUIT ARMAF",
     marca: "ARMAF",
-    preco: 350,
-    linhaPlanilha: 358,
-    categoria: "Árabes"
+    preco: 350
   }),
   "ARMAF|ARMAF ELIXIR ODYSSEY MANDARIN SKY — 100 ml": Object.freeze({
     nome: "ARMAF ELIXIR ODYSSEY MANDARIN SKY — 100 ml",
     marca: "ARMAF",
-    preco: 349,
-    linhaPlanilha: 359,
-    categoria: "Árabes"
+    preco: 349
   }),
   "ARMAF|CLUB DE NUIT URBAN ARMAF MASCULINO — 100 ml": Object.freeze({
     nome: "CLUB DE NUIT URBAN ARMAF MASCULINO — 100 ml",
     marca: "ARMAF",
-    preco: 349,
-    linhaPlanilha: 360,
-    categoria: "Árabes"
+    preco: 349
   }),
   "ARMAF|CLUB DE NUIT ICONIC ARMAF MASCULINO — 100 ml": Object.freeze({
     nome: "CLUB DE NUIT ICONIC ARMAF MASCULINO — 100 ml",
     marca: "ARMAF",
-    preco: 339,
-    linhaPlanilha: 361,
-    categoria: "Árabes"
+    preco: 339
   }),
   "ARMAF|CLUB DE NUIT UNTOLD ARMAF FEMININO — 100 ml": Object.freeze({
     nome: "CLUB DE NUIT UNTOLD ARMAF FEMININO — 100 ml",
     marca: "ARMAF",
-    preco: 339,
-    linhaPlanilha: 362,
-    categoria: "Árabes"
+    preco: 339
   }),
   "ARMAF|CLUB DE NUIT INTENSE MAN EDT ARMAF MASCULINO — 105 ml": Object.freeze({
     nome: "CLUB DE NUIT INTENSE MAN EDT ARMAF MASCULINO — 105 ml",
     marca: "ARMAF",
-    preco: 329,
-    linhaPlanilha: 363,
-    categoria: "Árabes"
+    preco: 329
   }),
   "ARMAF|CLUB DE NUIT MALEKA ARMAF — 105 ml": Object.freeze({
     nome: "CLUB DE NUIT MALEKA ARMAF — 105 ml",
     marca: "ARMAF",
-    preco: 329,
-    linhaPlanilha: 364,
-    categoria: "Árabes"
+    preco: 329
   }),
   "ARMAF|ISLAND BLISS ARMAF — 100 ml": Object.freeze({
     nome: "ISLAND BLISS ARMAF — 100 ml",
     marca: "ARMAF",
-    preco: 329,
-    linhaPlanilha: 365,
-    categoria: "Árabes"
+    preco: 329
   }),
   "ARMAF|ODYSSEY VINTAGE ARMAF — 100 ml": Object.freeze({
     nome: "ODYSSEY VINTAGE ARMAF — 100 ml",
     marca: "ARMAF",
-    preco: 329,
-    linhaPlanilha: 366,
-    categoria: "Árabes"
+    preco: 329
   }),
   "ARMAF|CLUB DE NUIT SILLAGE ARMAF MASCULINO — 100 ml": Object.freeze({
     nome: "CLUB DE NUIT SILLAGE ARMAF MASCULINO — 100 ml",
     marca: "ARMAF",
-    preco: 319,
-    linhaPlanilha: 367,
-    categoria: "Árabes"
+    preco: 319
   }),
   "ARMAF|MISS ARMAF DAZZLING — 100 ml": Object.freeze({
     nome: "MISS ARMAF DAZZLING — 100 ml",
     marca: "ARMAF",
-    preco: 310,
-    linhaPlanilha: 368,
-    categoria: "Árabes"
+    preco: 310
   }),
   "ARMAF|MISS ARMAF GRANDEUR — 100 ml": Object.freeze({
     nome: "MISS ARMAF GRANDEUR — 100 ml",
     marca: "ARMAF",
-    preco: 310,
-    linhaPlanilha: 369,
-    categoria: "Árabes"
+    preco: 310
   }),
   "ARMAF|CLUB DE NUIT MILESTONE ARMAF FEMININO — 100 ml": Object.freeze({
     nome: "CLUB DE NUIT MILESTONE ARMAF FEMININO — 100 ml",
     marca: "ARMAF",
-    preco: 309,
-    linhaPlanilha: 370,
-    categoria: "Árabes"
+    preco: 309
   }),
   "ARMAF|ODYSSEY GO MANGO ARMAF — 100 ml": Object.freeze({
     nome: "ODYSSEY GO MANGO ARMAF — 100 ml",
     marca: "ARMAF",
-    preco: 299,
-    linhaPlanilha: 371,
-    categoria: "Árabes"
+    preco: 299
   }),
   "ARMAF|ODYSSEY MANDARIN SKY MASCULINO ARMAF — 100 ml": Object.freeze({
     nome: "ODYSSEY MANDARIN SKY MASCULINO ARMAF — 100 ml",
     marca: "ARMAF",
-    preco: 299,
-    linhaPlanilha: 372,
-    categoria: "Árabes"
+    preco: 299
   }),
   "ARMAF|ODYSSEY CANDEE FEMININO ARMAF — 100 ml": Object.freeze({
     nome: "ODYSSEY CANDEE FEMININO ARMAF — 100 ml",
     marca: "ARMAF",
-    preco: 270,
-    linhaPlanilha: 373,
-    categoria: "Árabes"
+    preco: 270
   }),
   "ARMAF|ODYSSEY LIMONI UNISSEX ARMAF — 100 ml": Object.freeze({
     nome: "ODYSSEY LIMONI UNISSEX ARMAF — 100 ml",
     marca: "ARMAF",
-    preco: 269,
-    linhaPlanilha: 374,
-    categoria: "Árabes"
+    preco: 269
   }),
   "ARMAF|ODYSSEY DUBAI CHOCOLATE UNISSEX ARMAF — 100 ml": Object.freeze({
     nome: "ODYSSEY DUBAI CHOCOLATE UNISSEX ARMAF — 100 ml",
     marca: "ARMAF",
-    preco: 229,
-    linhaPlanilha: 375,
-    categoria: "Árabes"
+    preco: 229
   }),
   "ARMAF|ARMAF SPLASH CELESTIAL — 250 ml": Object.freeze({
     nome: "ARMAF SPLASH CELESTIAL — 250 ml",
     marca: "ARMAF",
-    preco: 195,
-    linhaPlanilha: 376,
-    categoria: "Árabes"
+    preco: 195
   }),
   "ARMAF|ARMAF SPLASH EBA — 250 ml": Object.freeze({
     nome: "ARMAF SPLASH EBA — 250 ml",
     marca: "ARMAF",
-    preco: 195,
-    linhaPlanilha: 377,
-    categoria: "Árabes"
+    preco: 195
   }),
   "ARMAF|ARMAF SPLASH ELIXIR OF THE WILD — 250 ml": Object.freeze({
     nome: "ARMAF SPLASH ELIXIR OF THE WILD — 250 ml",
     marca: "ARMAF",
-    preco: 195,
-    linhaPlanilha: 378,
-    categoria: "Árabes"
+    preco: 195
   }),
   "ARMAF|ARMAF SPLASH ENIGMA — 250 ml": Object.freeze({
     nome: "ARMAF SPLASH ENIGMA — 250 ml",
     marca: "ARMAF",
-    preco: 195,
-    linhaPlanilha: 379,
-    categoria: "Árabes"
+    preco: 195
   }),
   "ARMAF|ARMAF SPLASH FROZEN — 250 ml": Object.freeze({
     nome: "ARMAF SPLASH FROZEN — 250 ml",
     marca: "ARMAF",
-    preco: 195,
-    linhaPlanilha: 380,
-    categoria: "Árabes"
+    preco: 195
   }),
   "ARMAF|ARMAF SPLASH KAYA — 250 ml": Object.freeze({
     nome: "ARMAF SPLASH KAYA — 250 ml",
     marca: "ARMAF",
-    preco: 195,
-    linhaPlanilha: 381,
-    categoria: "Árabes"
+    preco: 195
   }),
   "ARMAF|ARMAF SPLASH LEGACY — 250 ml": Object.freeze({
     nome: "ARMAF SPLASH LEGACY — 250 ml",
     marca: "ARMAF",
-    preco: 195,
-    linhaPlanilha: 382,
-    categoria: "Árabes"
+    preco: 195
   }),
   "ARMAF|ARMAF SPLASH LYNA — 250 ml": Object.freeze({
     nome: "ARMAF SPLASH LYNA — 250 ml",
     marca: "ARMAF",
-    preco: 195,
-    linhaPlanilha: 383,
-    categoria: "Árabes"
+    preco: 195
   }),
   "BIDAYA|BIDAYA COMBO GRIS+HABIBI PRINCE 2X100ML — 2x100 ml": Object.freeze({
     nome: "BIDAYA COMBO GRIS+HABIBI PRINCE 2X100ML — 2x100 ml",
     marca: "BIDAYA",
-    preco: 529,
-    linhaPlanilha: 384,
-    categoria: "Árabes"
+    preco: 529
   }),
   "BIDAYA|BIDAYA BLIND ECSTASY — 100 ml": Object.freeze({
     nome: "BIDAYA BLIND ECSTASY — 100 ml",
     marca: "BIDAYA",
-    preco: 329,
-    linhaPlanilha: 385,
-    categoria: "Árabes"
+    preco: 329
   }),
   "BIDAYA|ELLIUR BIDAYA — 100 ml": Object.freeze({
     nome: "ELLIUR BIDAYA — 100 ml",
     marca: "BIDAYA",
-    preco: 329,
-    linhaPlanilha: 386,
-    categoria: "Árabes"
+    preco: 329
   }),
   "BIDAYA|GOLD MAKTUB BIDAYA — 100 ml": Object.freeze({
     nome: "GOLD MAKTUB BIDAYA — 100 ml",
     marca: "BIDAYA",
-    preco: 329,
-    linhaPlanilha: 387,
-    categoria: "Árabes"
+    preco: 329
   }),
   "BIDAYA|S*X ON THE ROCKS BIDAYA — 100 ml": Object.freeze({
     nome: "S*X ON THE ROCKS BIDAYA — 100 ml",
     marca: "BIDAYA",
-    preco: 329,
-    linhaPlanilha: 388,
-    categoria: "Árabes"
+    preco: 329
   }),
   "BIDAYA|AYAT BIDAYA — 100 ml": Object.freeze({
     nome: "AYAT BIDAYA — 100 ml",
     marca: "BIDAYA",
-    preco: 309,
-    linhaPlanilha: 389,
-    categoria: "Árabes"
+    preco: 309
   }),
   "BIDAYA|BIDAYA AISHA PRINCESS — 100 ml": Object.freeze({
     nome: "BIDAYA AISHA PRINCESS — 100 ml",
     marca: "BIDAYA",
-    preco: 309,
-    linhaPlanilha: 390,
-    categoria: "Árabes"
+    preco: 309
   }),
   "BIDAYA|HABIBI PRINCE BIDAYA — 100 ml": Object.freeze({
     nome: "HABIBI PRINCE BIDAYA — 100 ml",
     marca: "BIDAYA",
-    preco: 309,
-    linhaPlanilha: 391,
-    categoria: "Árabes"
+    preco: 309
   }),
   "BIDAYA|AISHA QUEEN FEMININO - BIDAYA — 100 ml": Object.freeze({
     nome: "AISHA QUEEN FEMININO - BIDAYA — 100 ml",
     marca: "BIDAYA",
-    preco: 299,
-    linhaPlanilha: 392,
-    categoria: "Árabes"
+    preco: 299
   }),
   "BIDAYA|HABIBI KING MASCULINO - BIDAYA — 100 ml": Object.freeze({
     nome: "HABIBI KING MASCULINO - BIDAYA — 100 ml",
     marca: "BIDAYA",
-    preco: 299,
-    linhaPlanilha: 393,
-    categoria: "Árabes"
+    preco: 299
   }),
   "BIDAYA|MAKTUB LA VIE UNISSEX - BIDAYA — 100 ml": Object.freeze({
     nome: "MAKTUB LA VIE UNISSEX - BIDAYA — 100 ml",
     marca: "BIDAYA",
-    preco: 299,
-    linhaPlanilha: 394,
-    categoria: "Árabes"
+    preco: 299
   })
 });
 /* =========================================================
@@ -5119,6 +4344,23 @@ app.disable("x-powered-by");
  * domínio e protocolo original.
  */
 app.set("trust proxy", 1);
+if (!process.env.SESSION_SECRET) {
+  throw new Error("Configure SESSION_SECRET antes de iniciar o servidor.");
+}
+app.use(
+  session({
+    name: "ebg.admin.sid",
+    secret: process.env.SESSION_SECRET,
+    resave: false,
+    saveUninitialized: false,
+    cookie: {
+      httpOnly: true,
+      secure: process.env.NODE_ENV === "production",
+      sameSite: "lax",
+      maxAge: 1000 * 60 * 60 * 2
+    }
+  })
+);
 app.use(
   express.json({
     limit: "30kb",
@@ -5145,6 +4387,63 @@ app.use((request, response, next) => {
 /* =========================================================
    FUNÇÕES AUXILIARES
 ========================================================= */
+function idProdutoCatalogo(produto) {
+  const id = typeof produto?.id === "string" ? produto.id.trim() : "";
+  if (id) return id.slice(0, 180);
+  return `${String(produto?.m ?? "").trim()}|${String(produto?.n ?? "").trim()}`.slice(0, 180);
+}
+function carregarCatalogoEditavel() {
+  const catalogo = JSON.parse(fs.readFileSync(CATALOGO_PATH, "utf8"));
+  if (!Array.isArray(catalogo.importados) || !Array.isArray(catalogo.arabes)) {
+    throw new Error("O arquivo data/produtos.json possui formato inválido.");
+  }
+  if (!catalogo.precos || typeof catalogo.precos !== "object" || Array.isArray(catalogo.precos)) {
+    catalogo.precos = {};
+  }
+  return catalogo;
+}
+function catalogoPublico() {
+  const catalogo = carregarCatalogoEditavel();
+  const precos = {};
+  const preparar = produto => {
+    const id = idProdutoCatalogo(produto);
+    const chaveAntiga = `${String(produto.m ?? "").trim()}|${String(produto.n ?? "").trim()}`;
+    const preco = Number(
+      catalogo.precos[id] ??
+      catalogo.precos[chaveAntiga] ??
+      produto.precoPlanilha ??
+      produto.preco ??
+      catalogo.precoPadrao ??
+      0
+    );
+    precos[id] = Number.isFinite(preco) ? preco : 0;
+    return { ...produto, id };
+  };
+  return {
+    importados: catalogo.importados.map(preparar),
+    arabes: catalogo.arabes.map(preparar),
+    precos,
+    precoPadrao: Number(catalogo.precoPadrao) || 0
+  };
+}
+function catalogoCheckout() {
+  try {
+    const publico = catalogoPublico();
+    return Object.fromEntries(
+      [...publico.importados, ...publico.arabes].map(produto => [
+        produto.id,
+        {
+          nome: String(produto.n ?? "").trim(),
+          marca: String(produto.m ?? "").trim(),
+          preco: Number(publico.precos[produto.id])
+        }
+      ])
+    );
+  } catch (erro) {
+    console.error("Falha ao ler o catálogo editável; usando catálogo original:", erro.message);
+    return CATALOGO_PADRAO;
+  }
+}
 function textoSeguro(valor, limite = 120) {
   if (typeof valor !== "string") {
     return "";
@@ -5160,12 +4459,7 @@ function valorEmReais(valor) {
 }
 function precosParaFrontend() {
   return Object.fromEntries(
-    Object.entries(CATALOGO).map(
-      ([id, produto]) => [
-        id,
-        produto.preco
-      ]
-    )
+    Object.entries(catalogoCheckout()).map(([id, produto]) => [id, produto.preco])
   );
 }
 function obterAccessToken() {
@@ -5233,6 +4527,7 @@ function urlRetorno(siteUrl, status) {
   return url.toString();
 }
 function normalizarItens(itensRecebidos) {
+  const catalogoAtual = catalogoCheckout();
   if (
     !Array.isArray(itensRecebidos) ||
     itensRecebidos.length === 0
@@ -5262,7 +4557,7 @@ function normalizarItens(itensRecebidos) {
     }
     const id = textoSeguro(item.k, 180);
     const quantidade = Number(item.q);
-    if (!Object.hasOwn(CATALOGO, id)) {
+    if (!Object.hasOwn(catalogoAtual, id)) {
       throw new Error(
         `Produto não encontrado no catálogo: ${
           id || "sem código"
@@ -5275,7 +4570,7 @@ function normalizarItens(itensRecebidos) {
       quantidade > LIMITE_POR_PRODUTO
     ) {
       throw new Error(
-        `Quantidade inválida para ${CATALOGO[id].nome}. ` +
+        `Quantidade inválida para ${catalogoAtual[id].nome}. ` +
         `Use de 1 a ${LIMITE_POR_PRODUTO}.`
       );
     }
@@ -5287,7 +4582,7 @@ function normalizarItens(itensRecebidos) {
       LIMITE_POR_PRODUTO
     ) {
       throw new Error(
-        `A quantidade total de ${CATALOGO[id].nome} excede ` +
+        `A quantidade total de ${catalogoAtual[id].nome} excede ` +
         `o limite de ${LIMITE_POR_PRODUTO}.`
       );
     }
@@ -5313,7 +4608,7 @@ function normalizarItens(itensRecebidos) {
   }
   return [...quantidadesPorId.entries()].map(
     ([id, quantidade]) => {
-      const produto = CATALOGO[id];
+      const produto = catalogoAtual[id];
       return {
         id,
         nome: produto.nome,
@@ -5503,6 +4798,14 @@ async function enviarParaMercadoPago(
 app.get(
   "/api/health",
   (request, response) => {
+    const catalogoAtual = catalogoCheckout();
+    let contagens = { importados: null, arabes: null };
+    try {
+      const publico = catalogoPublico();
+      contagens = { importados: publico.importados.length, arabes: publico.arabes.length };
+    } catch {
+      // Mantém o health check disponível com o catálogo original.
+    }
     response.status(200).json({
       sucesso: true,
       servico: "EBG Imports",
@@ -5511,15 +4814,24 @@ app.get(
         "production",
       mercadoPagoConfigurado:
         Boolean(obterAccessToken()),
-      produtosNoCatalogo: Object.keys(CATALOGO).length,
-      produtosImportados: 463,
-      produtosArabes: 402,
-      produtosArabesPlanilha: 393,
-      produtosArabesPreservados: 9,
+      produtosNoCatalogo: Object.keys(catalogoAtual).length,
+      produtosImportados: contagens.importados,
+      produtosArabes: contagens.arabes,
       data: new Date().toISOString()
     });
   }
 );
+/* =========================================================
+   CATÁLOGO PÚBLICO DA LOJA
+========================================================= */
+app.get("/api/catalogo", (request, response) => {
+  try {
+    response.status(200).json(catalogoPublico());
+  } catch (erro) {
+    console.error("Erro ao carregar catálogo público:", erro);
+    response.status(500).json({ erro: "Não foi possível carregar o catálogo." });
+  }
+});
 /* =========================================================
    PREÇOS
 ========================================================= */
@@ -5757,6 +5069,10 @@ app.post(
    Pix e cartão serão apresentados dentro do
    Checkout Pro do Mercado Pago.
 ========================================================= */
+/* =========================================================
+   PAINEL ADMINISTRATIVO
+========================================================= */
+app.use("/api/admin", adminRoutes);
 /* =========================================================
    ARQUIVOS ESTÁTICOS
 ========================================================= */
