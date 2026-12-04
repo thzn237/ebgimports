@@ -29,10 +29,15 @@ try {
 } catch {
   // Em produção, as variáveis podem ser fornecidas diretamente pela hospedagem.
 }
-const [{ default: pool }, { default: adminRoutes }] = await Promise.all([
-  import("./config/database.js"),
-  import("./routes/adminRoutes.js")
-]);
+/*
+ * O servidor precisa começar a escutar antes de abrir conexões externas.
+ * Em ambientes com inicialização sob demanda (como a prévia da Hostinger),
+ * bloquear a avaliação do módulo com top-level await pode deixar o proxy sem
+ * um processo disponível e resultar em 503 antes de o Express responder.
+ */
+let pool = null;
+let adminRoutes = null;
+let erroDeInicializacao = null;
 const PUBLIC_DIR = path.join(__dirname, "public");
 const PORT = Number(process.env.PORT) || 3000;
 const MERCADO_PAGO_ORDERS_URL =
@@ -105,21 +110,18 @@ function erroDeCatalogo(mensagem, codigo = "CATALOGO_INVALIDO") {
   erro.codigoInterno = codigo;
   return erro;
 }
-
 function numeroPositivo(valor) {
   const numero = Number(valor);
   return Number.isFinite(numero) && numero > 0 && numero <= LIMITE_PRECO
     ? Math.round(numero * 100) / 100
     : null;
 }
-
 function produtoDoBanco(registro) {
   const id = textoSeguro(String(registro?.codigo ?? ""), 180);
   const nome = textoSeguro(String(registro?.nome ?? ""), 180);
   const marca = textoSeguro(String(registro?.marca ?? ""), 100);
   const categoria = textoSeguro(String(registro?.categoria ?? ""), 20).toLowerCase();
   const preco = numeroPositivo(registro?.preco);
-
   if (!id || !nome || !marca) {
     throw erroDeCatalogo(
       "Há um produto sem código, nome ou marca no banco de dados."
@@ -135,7 +137,6 @@ function produtoDoBanco(registro) {
       `O produto ${id} possui um preço inválido.`
     );
   }
-
   return {
     id,
     n: nome,
@@ -153,7 +154,6 @@ function produtoDoBanco(registro) {
     categoria
   };
 }
-
 async function carregarProdutosDoBanco({ incluirDetalhes = false } = {}) {
   let registros;
   try {
@@ -173,13 +173,11 @@ async function carregarProdutosDoBanco({ incluirDetalhes = false } = {}) {
     erro.cause = causa;
     throw erro;
   }
-
   if (!Array.isArray(registros) || registros.length === 0) {
     throw erroDeCatalogo(
       "O catálogo do banco de dados está vazio."
     );
   }
-
   const produtos = registros.map(produtoDoBanco);
   const codigos = new Set();
   for (const produto of produtos) {
@@ -192,7 +190,6 @@ async function carregarProdutosDoBanco({ incluirDetalhes = false } = {}) {
   }
   return produtos;
 }
-
 function criarAliasesLegados(produtos) {
   const contagem = new Map();
   for (const produto of produtos) {
@@ -201,20 +198,17 @@ function criarAliasesLegados(produtos) {
   }
   return contagem;
 }
-
 function catalogoPublicoAPartirDosProdutos(produtos) {
   const precos = {};
   const aliases = criarAliasesLegados(produtos);
   const importados = [];
   const arabes = [];
-
   for (const produto of produtos) {
     const alias = `${produto.m}|${produto.n}`;
     precos[produto.id] = produto.preco;
     if (aliases.get(alias) === 1) {
       precos[alias] = produto.preco;
     }
-
     const publico = {
       id: produto.id,
       n: produto.n,
@@ -229,7 +223,6 @@ function catalogoPublicoAPartirDosProdutos(produtos) {
     };
     (produto.categoria === "arabe" ? arabes : importados).push(publico);
   }
-
   return {
     importados,
     arabes,
@@ -237,16 +230,13 @@ function catalogoPublicoAPartirDosProdutos(produtos) {
     precoPadrao: 0
   };
 }
-
 async function catalogoPublico() {
   const produtos = await carregarProdutosDoBanco({ incluirDetalhes: true });
   return catalogoPublicoAPartirDosProdutos(produtos);
 }
-
 function indiceCheckout(produtos) {
   const aliases = criarAliasesLegados(produtos);
   const indice = Object.create(null);
-
   for (const produto of produtos) {
     const item = {
       id: produto.id,
@@ -255,7 +245,6 @@ function indiceCheckout(produtos) {
       preco: produto.preco
     };
     indice[produto.id] = item;
-
     const alias = `${produto.m}|${produto.n}`;
     if (aliases.get(alias) === 1) {
       indice[alias] = item;
@@ -263,12 +252,10 @@ function indiceCheckout(produtos) {
   }
   return indice;
 }
-
 async function catalogoCheckout() {
   const produtos = await carregarProdutosDoBanco();
   return indiceCheckout(produtos);
 }
-
 function textoSeguro(valor, limite = 120) {
   if (typeof valor !== "string") {
     return "";
@@ -624,6 +611,18 @@ async function enviarParaMercadoPago(
    HEALTH CHECK
 ========================================================= */
 app.get(
+  "/api/live",
+  (request, response) => {
+    return response.status(200).json({
+      sucesso: true,
+      servico: "EBG Imports",
+      processo: "disponivel",
+      dependenciasCarregadas: Boolean(pool && adminRoutes),
+      data: new Date().toISOString()
+    });
+  }
+);
+app.get(
   "/api/health",
   async (request, response) => {
     try {
@@ -632,7 +631,6 @@ app.get(
         (produto) => produto.categoria === "importado"
       ).length;
       const arabes = produtos.length - importados;
-
       return response.status(200).json({
         sucesso: true,
         servico: "EBG Imports",
@@ -935,7 +933,16 @@ app.post(
 /* =========================================================
    PAINEL ADMINISTRATIVO
 ========================================================= */
-app.use("/api/admin", adminRoutes);
+app.use("/api/admin", (request, response, next) => {
+  if (adminRoutes) {
+    return adminRoutes(request, response, next);
+  }
+  return response.status(503).json({
+    erro: erroDeInicializacao
+      ? "O painel não conseguiu carregar as dependências."
+      : "O painel está iniciando. Tente novamente em alguns segundos."
+  });
+});
 /* =========================================================
    ARQUIVOS ESTÁTICOS
 ========================================================= */
@@ -1026,7 +1033,38 @@ app.use(
 /* =========================================================
    INICIALIZAÇÃO
 ========================================================= */
-app.listen(
+async function carregarDependencias() {
+  try {
+    const moduloBanco = await import("./config/database.js");
+    pool = moduloBanco.default;
+    console.log("Módulo do MySQL carregado.");
+  } catch (erro) {
+    erroDeInicializacao = erro;
+    console.error("Não foi possível carregar o módulo do MySQL:", erro);
+    return;
+  }
+
+  try {
+    const moduloAdmin = await import("./routes/adminRoutes.js");
+    adminRoutes = moduloAdmin.default;
+    console.log("Rotas administrativas carregadas.");
+  } catch (erro) {
+    erroDeInicializacao = erro;
+    console.error("Não foi possível carregar as rotas administrativas:", erro);
+  }
+
+  try {
+    await pool.query("SELECT 1");
+    console.log("Conexão com o MySQL verificada.");
+  } catch (erro) {
+    console.error(
+      "Não foi possível conectar ao MySQL:",
+      erro?.code || erro?.message || erro
+    );
+  }
+}
+
+const servidor = app.listen(
   PORT,
   "0.0.0.0",
   () => {
@@ -1050,10 +1088,11 @@ app.listen(
         "O servidor tentará detectar o domínio automaticamente."
       );
     }
-    pool.query("SELECT 1")
-      .then(() => console.log("Conexão com o MySQL verificada."))
-      .catch((erro) => {
-        console.error("Não foi possível conectar ao MySQL:", erro.code || erro.message);
-      });
+    void carregarDependencias();
   }
 );
+
+servidor.on("error", (erro) => {
+  console.error("Falha ao iniciar o servidor HTTP:", erro);
+  process.exitCode = 1;
+});
